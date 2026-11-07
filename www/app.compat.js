@@ -1,7 +1,109 @@
-"use strict";
-var _a;
-const $ = (s) => document.querySelector(s);
-const ICONS = {
+// www/pinyin.json
+var pinyin_default = {
+  syllables: [
+    ["b", "a", "b\u0101", "\u516B"],
+    ["p", "a", "p\u0101", "\u8DB4"],
+    ["m", "a", "m\u0101", "\u5988"],
+    ["m", "a", "m\xE1", "\u9EBB"],
+    ["m", "a", "m\u01CE", "\u9A6C"],
+    ["m", "a", "m\xE0", "\u9A82"],
+    ["f", "a", "f\u0101", "\u53D1"],
+    ["d", "a", "d\u0101", "\u642D"],
+    ["t", "a", "t\u0101", "\u4ED6"],
+    ["n", "a", "n\xE1", "\u62FF"],
+    ["l", "a", "l\u0101", "\u62C9"],
+    ["g", "e", "g\u0113", "\u54E5"],
+    ["k", "e", "k\u0113", "\u79D1"],
+    ["h", "e", "h\u0113", "\u559D"],
+    ["j", "i", "j\u012B", "\u9E21"],
+    ["q", "i", "q\u012B", "\u4E03"],
+    ["x", "i", "x\u012B", "\u897F"],
+    ["zh", "ao", "zh\u0101o", "\u62DB"],
+    ["ch", "ao", "ch\u0101o", "\u8D85"],
+    ["sh", "ao", "sh\u0101o", "\u70E7"],
+    ["r", "en", "r\xE9n", "\u4EBA"],
+    ["z", "ao", "z\u0101o", "\u7CDF"],
+    ["c", "ao", "c\u0101o", "\u64CD"],
+    ["s", "ao", "s\u0101o", "\u9A9A"],
+    ["", "a", "\u0101", "\u963F"],
+    ["", "o", "\u014D", "\u5594"],
+    ["", "e", "\xE9", "\u9E45"],
+    ["", "i", "y\u012B", "\u8863"],
+    ["", "u", "w\u016B", "\u4E4C"],
+    ["", "\xFC", "y\u016B", "\u8FC2"],
+    ["", "ai", "\u0101i", "\u54C0"],
+    ["b", "ei", "b\u0113i", "\u676F"],
+    ["", "ao", "\u0101o", "\u51F9"],
+    ["", "ou", "\u014Du", "\u6B27"],
+    ["", "er", "\xE9r", "\u513F"],
+    ["", "ia", "y\u0101", "\u9E2D"],
+    ["", "ie", "y\u0113", "\u6930"],
+    ["", "iao", "y\u0101o", "\u8170"],
+    ["", "iou", "y\u014Du", "\u4F18"],
+    ["", "ua", "w\u0101", "\u86D9"],
+    ["", "uo", "w\u014D", "\u7A9D"],
+    ["", "uai", "w\u0101i", "\u6B6A"],
+    ["", "uei", "w\u0113i", "\u5A01"],
+    ["", "\xFCe", "yu\u0113", "\u7EA6"],
+    ["b", "an", "b\u0101n", "\u73ED"],
+    ["b", "ang", "b\u0101ng", "\u5E2E"],
+    ["f", "en", "f\u0113n", "\u5206"],
+    ["f", "eng", "f\u0113ng", "\u98CE"],
+    ["x", "in", "x\u012Bn", "\u5FC3"],
+    ["x", "ing", "x\u012Bng", "\u661F"],
+    ["", "ian", "y\u0101n", "\u70DF"],
+    ["", "iang", "y\u0101ng", "\u592E"],
+    ["", "uan", "w\u0101n", "\u5F2F"],
+    ["", "uen", "w\u0113n", "\u6E29"],
+    ["", "uang", "w\u0101ng", "\u6C6A"],
+    ["", "ueng", "w\u0113ng", "\u7FC1"],
+    ["d", "ong", "d\u014Dng", "\u4E1C"],
+    ["", "iong", "y\u014Dng", "\u96CD"],
+    ["", "\xFCan", "yu\u0101n", "\u51A4"],
+    ["", "\xFCn", "y\u016Bn", "\u6655"],
+    ["l", "u", "l\xF9", "\u8DEF"],
+    ["l", "\xFC", "l\u01DC", "\u7EFF"],
+    ["j", "\xFC", "j\u016B", "\u5C45"],
+    ["q", "\xFC", "q\u016B", "\u533A"],
+    ["x", "\xFC", "x\u016B", "\u865A"],
+    ["l", "\xFCe", "l\xFC\xE8", "\u7565"],
+    ["l", "iou", "li\xFA", "\u6D41"],
+    ["t", "uei", "tu\u012B", "\u63A8"],
+    ["l", "uen", "l\xF9n", "\u8BBA"]
+  ],
+  initialGroups: [
+    ["Hai m\xF4i v\xE0 m\xF4i\u2013r\u0103ng", "V\u1EDBi b v\xE0 p, kh\xE9p hai m\xF4i r\u1ED3i m\u1EDF. \u0110\u1EB7t gi\u1EA5y tr\u01B0\u1EDBc mi\u1EC7ng \u0111\u1EC3 c\u1EA3m nh\u1EADn lu\u1ED3ng h\u01A1i m\u1EA1nh h\u01A1n khi \u0111\u1ECDc p. V\u1EDBi m, h\u01A1i \u0111i qua m\u0169i. V\u1EDBi f, m\xF4i d\u01B0\u1EDBi ch\u1EA1m nh\u1EB9 r\u0103ng tr\xEAn.", "b p m f"],
+    ["\u0110\u1EA7u l\u01B0\u1EE1i", "\u0110\u1EB7t \u0111\u1EA7u l\u01B0\u1EE1i s\xE1t l\u1EE3i tr\xEAn. t b\u1EADt h\u01A1i m\u1EA1nh h\u01A1n d. n tho\xE1t h\u01A1i qua m\u0169i, l tho\xE1t h\u01A1i hai b\xEAn l\u01B0\u1EE1i.", "d t n l"],
+    ["G\u1ED1c l\u01B0\u1EE1i", "N\xE2ng ph\u1EA7n sau l\u01B0\u1EE1i v\u1EC1 ph\xEDa ng\u1EA1c m\u1EC1m. k b\u1EADt h\u01A1i m\u1EA1nh h\u01A1n g. V\u1EDBi h, \u0111\u1EC3 h\u01A1i \u0111i qua khe h\u1EB9p ph\xEDa sau l\u01B0\u1EE1i.", "g k h"],
+    ["M\u1EB7t l\u01B0\u1EE1i", "Gi\u1EEF \u0111\u1EA7u l\u01B0\u1EE1i g\u1EA7n r\u0103ng d\u01B0\u1EDBi v\xE0 n\xE2ng m\u1EB7t l\u01B0\u1EE1i v\u1EC1 ph\xEDa ng\u1EA1c c\u1EE9ng. q b\u1EADt h\u01A1i m\u1EA1nh h\u01A1n j. V\u1EDBi x, \u0111\u1EC3 h\u01A1i \u0111i qua khe h\u1EB9p.", "j q x"],
+    ["Cong \u0111\u1EA7u l\u01B0\u1EE1i", "N\xE2ng v\xE0 h\u01A1i cong \u0111\u1EA7u l\u01B0\u1EE1i v\u1EC1 ph\xEDa sau l\u1EE3i tr\xEAn. ch b\u1EADt h\u01A1i m\u1EA1nh h\u01A1n zh.", "zh ch sh r"],
+    ["\u0110\u1EA7u l\u01B0\u1EE1i tr\u01B0\u1EDBc", "Gi\u1EEF \u0111\u1EA7u l\u01B0\u1EE1i g\u1EA7n m\u1EB7t trong r\u0103ng tr\xEAn, kh\xF4ng cong ra sau. c b\u1EADt h\u01A1i m\u1EA1nh h\u01A1n z.", "z c s"]
+  ],
+  finalGroups: [
+    ["\xC2m \u0111\u01A1n", "Gi\u1EEF kh\u1EA9u h\xECnh \u1ED5n \u0111\u1ECBnh. \u0110\u1EC3 \u0111\u1ECDc \xFC, gi\u1EEF v\u1ECB tr\xED l\u01B0\u1EE1i nh\u01B0 khi \u0111\u1ECDc i r\u1ED3i tr\xF2n m\xF4i nh\u01B0 u.", "a o e i u \xFC"],
+    ["\xC2m gh\xE9p", "Chuy\u1EC3n kh\u1EA9u h\xECnh li\u1EC1n m\u1EA1ch trong m\u1ED9t \xE2m ti\u1EBFt. Sau thanh m\u1EABu, iou, uei v\xE0 uen \u0111\u01B0\u1EE3c vi\u1EBFt g\u1ECDn th\xE0nh iu, ui v\xE0 un.", "ai ei ao ou ia ie iao iou ua uo uai uei \xFCe"],
+    ["\xC2m m\u0169i", "V\u1EDBi \u0111u\xF4i n, \u0111\u1EA7u l\u01B0\u1EE1i ch\u1EA1m l\u1EE3i tr\xEAn. V\u1EDBi \u0111u\xF4i ng, ph\u1EA7n sau l\u01B0\u1EE1i n\xE2ng l\xEAn ph\xEDa ng\u1EA1c m\u1EC1m.", "an en in uen \xFCn ian uan \xFCan ang eng ing ong iang uang ueng iong"],
+    ["\xC2m cu\u1ED1n l\u01B0\u1EE1i", "V\u1EDBi er, h\u01A1i cong \u0111\u1EA7u l\u01B0\u1EE1i l\xEAn trong khi gi\u1EEF nguy\xEAn \xE2m.", "er"]
+  ],
+  pairs: [
+    ["\u516B", "\u8DB4"],
+    ["\u642D", "\u4ED6"],
+    ["\u54E5", "\u79D1"],
+    ["\u9E21", "\u4E03"],
+    ["\u7CDF", "\u62DB"],
+    ["\u64CD", "\u8D85"],
+    ["\u9A9A", "\u70E7"],
+    ["\u8DEF", "\u7EFF"],
+    ["\u73ED", "\u5E2E"],
+    ["\u5206", "\u98CE"],
+    ["\u5FC3", "\u661F"]
+  ],
+  tones: ["\u5988", "\u9EBB", "\u9A6C", "\u9A82"]
+};
+
+// www/app.js
+var $ = (s) => document.querySelector(s);
+var ICONS = {
   book: '<path d="M12 7c-3-3-7-3-10-2v14c3-1 7-1 10 2 3-3 7-3 10-2V5c-3-1-7-1-10 2zm0 0v14"/>',
   home: '<path d="m3 10 9-7 9 7v11h-6v-7H9v7H3z"/>',
   layers: '<path d="m12 3 10 6-10 6L2 9zM2 14l10 6 10-6M2 19l10 6 10-6"/>',
@@ -29,23 +131,104 @@ function icon(name, cls = "") {
 function esc(value) {
   return String(value != null ? value : "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 }
-const LESSONS = DATA.lessons;
-const WORDS = DATA.words;
-const SPOKEN_BOOKS = [["spoken-upper", "Nh\u1EADp m\xF4n \xB7 T\u1EADp tr\xEAn"], ["spoken-lower", "Nh\u1EADp m\xF4n \xB7 T\u1EADp d\u01B0\u1EDBi"], ["spoken-basic-upper", "C\u01A1 s\u1EDF \xB7 T\u1EADp tr\xEAn"], ["spoken-basic-lower", "C\u01A1 s\u1EDF \xB7 T\u1EADp d\u01B0\u1EDBi"], ["spoken-intermediate", "Trung c\u1EA5p"], ["spoken-advanced", "N\xE2ng cao \xB7 \u63D0\u9AD8\u7BC7"]];
-const HSK30_BOOKS = [["hsk30-1", "C\u1EA5p 1"], ["hsk30-2", "C\u1EA5p 2"], ["hsk30-3", "C\u1EA5p 3"], ["hsk30-4.1", "C\u1EA5p 4 \xB7 T\u1EADp 1"], ["hsk30-4.2", "C\u1EA5p 4 \xB7 T\u1EADp 2"]];
-const HAN_BOOKS = Array.from({ length: 6 }, (_, i) => ["han-" + (i + 1), "Quy\u1EC3n " + (i + 1)]);
-const OFFICE_BOOKS = [["office-standard", "Ti\u1EBFng Trung c\xF4ng s\u1EDF"]];
-const INTENSIVE_BOOKS = [...new Map(LESSONS.filter((l) => l.level === "intensive5").map((l) => [l.course, l.courseTitle || l.course])).entries()];
-const BOYA_BOOKS = [["boya-1", "S\u01A1 c\u1EA5p \xB7 T\u1EADp 1"], ["boya-2", "S\u01A1 c\u1EA5p \xB7 T\u1EADp 2"], ["boya-3", "Tr\u01B0\u1EDBc trung c\u1EA5p \xB7 T\u1EADp 1"], ["boya-4", "Tr\u01B0\u1EDBc trung c\u1EA5p \xB7 T\u1EADp 2"], ["boya-5", "Cao c\u1EA5p \xB7 T\u1EADp 1"], ["boya-6", "Cao c\u1EA5p \xB7 T\u1EADp 2"]];
-const BYID = WORDS.reduce((map, w) => {
+var LESSONS = DATA.lessons;
+var WORDS = DATA.words;
+var SPOKEN_BOOKS = [["spoken-upper", "Nh\u1EADp m\xF4n \xB7 T\u1EADp tr\xEAn"], ["spoken-lower", "Nh\u1EADp m\xF4n \xB7 T\u1EADp d\u01B0\u1EDBi"], ["spoken-basic-upper", "C\u01A1 s\u1EDF \xB7 T\u1EADp tr\xEAn"], ["spoken-basic-lower", "C\u01A1 s\u1EDF \xB7 T\u1EADp d\u01B0\u1EDBi"], ["spoken-intermediate", "Trung c\u1EA5p"], ["spoken-advanced", "N\xE2ng cao \xB7 \u63D0\u9AD8\u7BC7"]];
+var HSK30_BOOKS = [["hsk30-1", "C\u1EA5p 1"], ["hsk30-2", "C\u1EA5p 2"], ["hsk30-3", "C\u1EA5p 3"], ["hsk30-4.1", "C\u1EA5p 4 \xB7 T\u1EADp 1"], ["hsk30-4.2", "C\u1EA5p 4 \xB7 T\u1EADp 2"]];
+var HAN_BOOKS = Array.from({ length: 6 }, (_, i) => ["han-" + (i + 1), "Quy\u1EC3n " + (i + 1)]);
+var OFFICE_BOOKS = [["office-standard", "Ti\u1EBFng Trung c\xF4ng s\u1EDF"]];
+var INTENSIVE_BOOKS = [...new Map(LESSONS.filter((l) => l.level === "intensive5").map((l) => [l.course, l.courseTitle || l.course])).entries()];
+var BOYA_BOOKS = [["boya-1", "S\u01A1 c\u1EA5p \xB7 T\u1EADp 1"], ["boya-2", "S\u01A1 c\u1EA5p \xB7 T\u1EADp 2"], ["boya-3", "Tr\u01B0\u1EDBc trung c\u1EA5p \xB7 T\u1EADp 1"], ["boya-4", "Tr\u01B0\u1EDBc trung c\u1EA5p \xB7 T\u1EADp 2"], ["boya-5", "Cao c\u1EA5p \xB7 T\u1EADp 1"], ["boya-6", "Cao c\u1EA5p \xB7 T\u1EADp 2"]];
+var BYID = WORDS.reduce((map, w) => {
   map[w.id] = w;
   return map;
 }, /* @__PURE__ */ Object.create(null));
-const defaults = () => ({ schema: 1, progress: {}, mistakes: {}, favorites: [], last: {}, lastCourses: {}, daily: {}, settings: { dark: false, slow: false, goal: 15 } });
-let state = defaults(), page = "home", lang = "en", enGrade = 7, hskLevel = 4, hskBook = "legacy", hsk5Book = "5.1", hsk6Book = "6.1", spokenBook = "spoken-upper", hsk30Book = "hsk30-1", boyaBook = "boya-1", hanBook = "han-1", intensiveBook = ((_a = INTENSIVE_BOOKS[0]) == null ? void 0 : _a[0]) || "", lastLegacyLevel = 4, spokenSection = "vocabulary", lessonId = null, currentWord = null, section = "units", study = null, search = "", wordFilter = "all", lastDetail = "lesson", saveError = false;
-let browserAudio = null;
-let mistakeScope = "all", mistakeStatus = "active", mistakeSelection = [], mistakeSearch = "", mistakeMode = "meaning";
-const QUIZ_MODES = ["meaning", "reverse", "listening", "typing"];
+var PINYIN_SAMPLES = pinyin_default.syllables.map(([initial, final, sound, hanzi]) => ({
+  initial,
+  final,
+  sound,
+  hanzi,
+  id: "py-" + hanzi.charCodeAt(0).toString(16)
+}));
+var PINYIN_AUDIO = new Set(PINYIN_SAMPLES.map((sample) => sample.id));
+var PINYIN_BY_CHAR = new Map(PINYIN_SAMPLES.map((sample) => [sample.hanzi, sample]));
+var PINYIN_PAIRS = [...pinyin_default.pairs, pinyin_default.tones].map(
+  (group) => group.map((character) => PINYIN_BY_CHAR.get(character))
+);
+var PINYIN_TABS = [["initial", "Thanh m\u1EABu"], ["final", "V\u1EADn m\u1EABu"], ["blend", "Gh\xE9p \xE2m"], ["listen", "Luy\u1EC7n nghe"]];
+var pinyinTab = "initial";
+var pinyinInitial = "m";
+var pinyinRound = null;
+function pinyinEntry() {
+  return '<button class="secondary pinyin-entry" data-action="open-pinyin">'.concat(icon("sound"), "<span><strong>Ph\xE1t \xE2m Pinyin</strong><small>Thanh m\u1EABu \xB7 V\u1EADn m\u1EABu \xB7 Gh\xE9p \xE2m</small></span>").concat(icon("chevron"), "</button>");
+}
+function pinyinSample(sample, label = sample.sound) {
+  return '<button class="secondary pinyin-sample" data-action="audio" data-id="'.concat(sample.id, '" aria-label="Nghe ').concat(sample.sound, '">\n <strong>').concat(label, "</strong><span>").concat(sample.sound, " \xB7 ").concat(sample.hanzi, "</span>").concat(icon("sound"), "</button>");
+}
+function pinyinGroups(kind) {
+  const groups = kind === "initial" ? pinyin_default.initialGroups : pinyin_default.finalGroups;
+  return groups.map(([title, note, sounds]) => '<section class="card pinyin-group"><h2>'.concat(title, "</h2><p>").concat(note, '</p>\n <div class="pinyin-grid">').concat(sounds.split(" ").map((sound) => pinyinSample(PINYIN_SAMPLES.find((sample) => sample[kind] === sound), sound)).join(""), "</div></section>")).join("");
+}
+function pinyinBlend() {
+  const initials = [...new Set(PINYIN_SAMPLES.map((sample) => sample.initial))];
+  const samples = PINYIN_SAMPLES.filter((sample) => sample.initial === pinyinInitial);
+  return '<section class="card pinyin-group"><h2>Ch\u1ECDn thanh m\u1EABu</h2>\n <select id="pinyin-initial" aria-label="Thanh m\u1EABu \u0111\u1EC3 gh\xE9p">'.concat(initials.map((initial) => '<option value="'.concat(initial, '" ').concat(initial === pinyinInitial ? "selected" : "", ">").concat(initial || "Kh\xF4ng c\xF3 thanh m\u1EABu", "</option>")).join(""), '</select>\n <p>B\u1EA5m t\u1ED5 h\u1EE3p m\u1EABu \u0111\u1EC3 nghe. Khi \u0111\u1EE9ng ri\xEAng, i, u, \xFC \u0111\u01B0\u1EE3c vi\u1EBFt l\xE0 yi, wu, yu. V\u1EDBi j, q, x, ch\u1EEF u trong ju, qu, xu bi\u1EC3u th\u1ECB v\u1EADn m\u1EABu \xFC. V\u1EDBi n v\xE0 l, gi\u1EEF d\u1EA5u hai ch\u1EA5m, nh\u01B0 trong l\u01DC.</p>\n <div class="pinyin-grid">').concat(samples.map((sample) => pinyinSample(sample, pinyinInitial ? "".concat(pinyinInitial, " + ").concat(sample.final) : sample.final)).join(""), "</div></section>");
+}
+function pinyinPage() {
+  const tabs = PINYIN_TABS.map(([id, label]) => '<button class="pill '.concat(pinyinTab === id ? "active" : "", '" data-action="pinyin-tab" data-tab="').concat(id, '" aria-pressed="').concat(pinyinTab === id, '">').concat(label, "</button>")).join("");
+  let body;
+  if (pinyinTab === "blend") body = pinyinBlend();
+  else if (pinyinTab === "listen") {
+    body = '<button class="primary" data-action="pinyin-start">'.concat(icon("sound"), 'B\u1EAFt \u0111\u1EA7u luy\u1EC7n nghe</button>\n  <section class="card pinyin-group"><h2>Nghe v\xE0 so s\xE1nh</h2><p>B\u1EA5m hai \xE2m c\u1EA1nh nhau \u0111\u1EC3 nghe \u0111i\u1EC3m kh\xE1c bi\u1EC7t. V\u1EDBi m\u0101, m\xE1, m\u01CE, m\xE0, h\xE3y ch\xFA \xFD gi\u1ECDng ngang cao, \u0111i l\xEAn, h\u1EA1 th\u1EA5p r\u1ED3i nh\u1EA5c l\xEAn khi \u0111\u1ECDc ri\xEAng, v\xE0 \u0111i xu\u1ED1ng.</p>\n  ').concat(PINYIN_PAIRS.map((group) => '<div class="pinyin-grid pinyin-compare">'.concat(group.map((sample) => pinyinSample(sample)).join(""), "</div>")).join(""), "</section>");
+  } else body = pinyinGroups(pinyinTab);
+  return '<div class="page-head">'.concat(backButton("Ti\u1EBFng Hoa"), '<h1>Ph\xE1t \xE2m Pinyin</h1><p>Nghe \xE2m ti\u1EBFt m\u1EABu b\u1EB1ng ti\u1EBFng Ph\u1ED5 th\xF4ng, k\u1EC3 c\u1EA3 khi ngo\u1EA1i tuy\u1EBFn.</p></div>\n <div class="pillbar pinyin-tabs" aria-label="B\xE0i ph\xE1t \xE2m">').concat(tabs, '</div><div class="stack">').concat(body, "</div>");
+}
+function startPinyinRound(questions) {
+  pinyinRound = { questions, index: 0, choice: null, wrong: [] };
+  page = "pinyin-quiz";
+  render();
+}
+function pinyinQuiz() {
+  const { questions, index, choice, wrong } = pinyinRound;
+  const question = questions[index];
+  if (!question) {
+    return '<div class="done"><div class="big-symbol">'.concat(icon("trophy"), "</div><h1>K\u1EBFt qu\u1EA3 luy\u1EC7n nghe</h1>\n  <p>\u0110\xFAng ").concat(questions.length - wrong.length, "/").concat(questions.length, ' c\xE2u</p></div>\n  <div class="stack">').concat(wrong.length ? '<h2>\xC2m v\u1EEBa nghe sai</h2><div class="pinyin-grid">'.concat(wrong.map(({ target: target2 }) => pinyinSample(target2)).join(""), '</div>\n  <button class="primary" data-action="pinyin-retry">Luy\u1EC7n l\u1EA1i c\xE2u sai</button>') : "", "\n  ").concat(backButton("V\u1EC1 b\xE0i ph\xE1t \xE2m"), "</div>");
+  }
+  const { target, options } = question;
+  return '<div class="study-top">'.concat(backButton("Tho\xE1t"), "<span>Luy\u1EC7n nghe Pinyin</span><b>").concat(index + 1, "/").concat(questions.length, '</b></div>\n <div class="progress"><i style="width:').concat(percentage(index + 1, questions.length), '%"></i></div>\n <div class="card pinyin-group pinyin-quiz-card"><h1>Ch\u1ECDn \xE2m b\u1EA1n nghe \u0111\u01B0\u1EE3c</h1><button class="secondary" data-action="audio" data-id="').concat(target.id, '">').concat(icon("sound"), 'Nghe \xE2m</button></div>\n <div class="stack">').concat(options.map((sample) => '<button class="choice '.concat(choice ? sample === target ? "correct" : choice === sample.id ? "wrong" : "" : "", '" data-action="pinyin-answer" data-id="').concat(sample.id, '" ').concat(choice ? "disabled" : "", ">").concat(sample.sound, "</button>")).join(""), "\n ").concat(choice ? '<div class="feedback"><b>'.concat(choice === target.id ? "Ch\xEDnh x\xE1c!" : "\u0110\xE1p \xE1n \u0111\xFAng l\xE0 ".concat(target.sound), '</b></div>\n <button class="primary" data-action="pinyin-next">').concat(index + 1 === questions.length ? "Xem k\u1EBFt qu\u1EA3" : "C\xE2u ti\u1EBFp theo", "</button>") : "", "</div>");
+}
+var defaults = () => ({ schema: 1, progress: {}, mistakes: {}, favorites: [], last: {}, lastCourses: {}, daily: {}, settings: { dark: false, slow: false, goal: 15 } });
+var state = defaults();
+var page = "home";
+var lang = "en";
+var enGrade = 7;
+var hskLevel = 4;
+var hskBook = "legacy";
+var hsk5Book = "5.1";
+var hsk6Book = "6.1";
+var spokenBook = "spoken-upper";
+var hsk30Book = "hsk30-1";
+var boyaBook = "boya-1";
+var hanBook = "han-1";
+var _a;
+var intensiveBook = ((_a = INTENSIVE_BOOKS[0]) == null ? void 0 : _a[0]) || "";
+var lastLegacyLevel = 4;
+var spokenSection = "vocabulary";
+var lessonId = null;
+var currentWord = null;
+var section = "units";
+var study = null;
+var search = "";
+var wordFilter = "all";
+var lastDetail = "lesson";
+var saveError = false;
+var browserAudio = null;
+var mistakeScope = "all";
+var mistakeStatus = "active";
+var mistakeSelection = [];
+var mistakeSearch = "";
+var mistakeMode = "meaning";
+var QUIZ_MODES = ["meaning", "reverse", "listening", "typing"];
 function readState() {
   try {
     const raw = window.Android ? Android.load() : localStorage.getItem("lingo-state");
@@ -277,7 +460,7 @@ function stopAudio() {
   }
 }
 function playWord(id) {
-  if (!BYID[id]) return;
+  if (!BYID[id] && !PINYIN_AUDIO.has(id)) return;
   if (window.Android) {
     Android.play(id, state.settings.slow);
     return;
@@ -317,7 +500,7 @@ function lessonTile(l) {
 }
 function library() {
   const filtered = LESSONS.filter((l) => inCourse(l) && l.kind === ({ units: "unit", review: "review", tests: "test" }[section] || "unit"));
-  return '<div class="page-head">'.concat(backButton("Trang ch\u1EE7"), "<h1>").concat(languageName(lang), "</h1><p>").concat(lang === "en" ? "T\u1EEB v\u1EF1ng theo s\xE1ch Global Success l\u1EDBp ".concat(enGrade) : hskLevel === "intensive5" ? "HSK 5 \xB7 Luy\u1EC7n chuy\xEAn s\xE2u \xB7 T\u1EEB v\u1EF1ng theo s\xE1ch" : hskLevel === "han" ? "Gi\xE1o tr\xECnh H\xE1n ng\u1EEF \xB7 ".concat(HAN_BOOKS.find(([id]) => id === hanBook)[1], " \xB7 T\u1EEB v\u1EF1ng theo b\xE0i") : hskLevel === "office" ? "Gi\xE1o tr\xECnh chu\u1EA9n ti\u1EBFng Trung c\xF4ng s\u1EDF \xB7 T\u1EEB v\u1EF1ng theo b\xE0i" : hskLevel === "boya" ? "Boya \xB7 ".concat(BOYA_BOOKS.find(([id]) => id === boyaBook)[1], " \xB7 T\u1EEB v\u1EF1ng theo b\xE0i") : hskLevel === "hsk30" ? "New HSK Course \xB7 HSK 3.0 \xB7 ".concat(HSK30_BOOKS.find(([id]) => id === hsk30Book)[1], " \xB7 T\u1EEB v\u1EF1ng theo b\xE0i") : hskLevel === "spoken" ? "H\xE1n ng\u1EEF kh\u1EA9u ng\u1EEF c\u1EA5p t\u1ED1c \xB7 T\u1EEB v\u1EF1ng v\xE0 m\u1EABu c\xE2u theo b\xE0i" : selectedBook() === "legacy" ? "B\xE0i h\u1ECDc bi\xEAn so\u1EA1n t\u1EEB 13 \u0111\u1EC1 HSK 4" : "Gi\xE1o tr\xECnh chu\u1EA9n HSK ".concat(selectedBook(), " \xB7 T\u1EEB m\u1EDBi theo t\u1EEBng b\xE0i"), "</p></div>").concat(languagePills()).concat(coursePills()).concat(bookPills()).concat(courseNotice()).concat(state.lastCourses[courseKey()] ? '<button class="secondary" style="margin-bottom:16px" data-action="lesson" data-id="'.concat(esc(state.lastCourses[courseKey()]), '">').concat(icon("arrow"), "H\u1ECDc ti\u1EBFp ").concat(esc(LESSONS.find((l) => l.id === state.lastCourses[courseKey()]).short), "</button>") : "", '<div class="pillbar"><button class="pill ').concat(section === "units" ? "active" : "", '" data-action="section" data-section="units">').concat(lang === "en" ? "12 Unit" : hskLevel !== 4 || hskBook !== "legacy" ? "Theo b\xE0i gi\xE1o tr\xECnh" : "Theo ch\u1EE7 \u0111\u1EC1", "</button>").concat(lang === "zh" && (hskLevel !== 4 || hskBook !== "legacy") ? "" : '<button class="pill '.concat(section === (lang === "en" ? "review" : "tests") ? "active" : "", '" data-action="section" data-section="').concat(lang === "en" ? "review" : "tests", '">').concat(lang === "en" ? "\xD4n t\u1EADp Review" : "Theo \u0111\u1EC1 HSK", "</button>"), '</div><div class="stack">').concat(filtered.map(lessonTile).join(""), "</div>");
+  return '<div class="page-head">'.concat(backButton("Trang ch\u1EE7"), "<h1>").concat(languageName(lang), "</h1><p>").concat(lang === "en" ? "T\u1EEB v\u1EF1ng theo s\xE1ch Global Success l\u1EDBp ".concat(enGrade) : hskLevel === "intensive5" ? "HSK 5 \xB7 Luy\u1EC7n chuy\xEAn s\xE2u \xB7 T\u1EEB v\u1EF1ng theo s\xE1ch" : hskLevel === "han" ? "Gi\xE1o tr\xECnh H\xE1n ng\u1EEF \xB7 ".concat(HAN_BOOKS.find(([id]) => id === hanBook)[1], " \xB7 T\u1EEB v\u1EF1ng theo b\xE0i") : hskLevel === "office" ? "Gi\xE1o tr\xECnh chu\u1EA9n ti\u1EBFng Trung c\xF4ng s\u1EDF \xB7 T\u1EEB v\u1EF1ng theo b\xE0i" : hskLevel === "boya" ? "Boya \xB7 ".concat(BOYA_BOOKS.find(([id]) => id === boyaBook)[1], " \xB7 T\u1EEB v\u1EF1ng theo b\xE0i") : hskLevel === "hsk30" ? "New HSK Course \xB7 HSK 3.0 \xB7 ".concat(HSK30_BOOKS.find(([id]) => id === hsk30Book)[1], " \xB7 T\u1EEB v\u1EF1ng theo b\xE0i") : hskLevel === "spoken" ? "H\xE1n ng\u1EEF kh\u1EA9u ng\u1EEF c\u1EA5p t\u1ED1c \xB7 T\u1EEB v\u1EF1ng v\xE0 m\u1EABu c\xE2u theo b\xE0i" : selectedBook() === "legacy" ? "B\xE0i h\u1ECDc bi\xEAn so\u1EA1n t\u1EEB 13 \u0111\u1EC1 HSK 4" : "Gi\xE1o tr\xECnh chu\u1EA9n HSK ".concat(selectedBook(), " \xB7 T\u1EEB m\u1EDBi theo t\u1EEBng b\xE0i"), "</p></div>").concat(languagePills()).concat(lang === "zh" ? pinyinEntry() : "").concat(coursePills()).concat(bookPills()).concat(courseNotice()).concat(state.lastCourses[courseKey()] ? '<button class="secondary" style="margin-bottom:16px" data-action="lesson" data-id="'.concat(esc(state.lastCourses[courseKey()]), '">').concat(icon("arrow"), "H\u1ECDc ti\u1EBFp ").concat(esc(LESSONS.find((l) => l.id === state.lastCourses[courseKey()]).short), "</button>") : "", '<div class="pillbar"><button class="pill ').concat(section === "units" ? "active" : "", '" data-action="section" data-section="units">').concat(lang === "en" ? "12 Unit" : hskLevel !== 4 || hskBook !== "legacy" ? "Theo b\xE0i gi\xE1o tr\xECnh" : "Theo ch\u1EE7 \u0111\u1EC1", "</button>").concat(lang === "zh" && (hskLevel !== 4 || hskBook !== "legacy") ? "" : '<button class="pill '.concat(section === (lang === "en" ? "review" : "tests") ? "active" : "", '" data-action="section" data-section="').concat(lang === "en" ? "review" : "tests", '">').concat(lang === "en" ? "\xD4n t\u1EADp Review" : "Theo \u0111\u1EC1 HSK", "</button>"), '</div><div class="stack">').concat(filtered.map(lessonTile).join(""), "</div>");
 }
 function wordRow(w) {
   const p = state.progress[w.id];
@@ -436,7 +619,7 @@ function statsPage() {
   return '<div class="page-head"><div class="eyebrow">T\xEDch l\u0169y t\u1EEBng ng\xE0y</div><h1>Ti\u1EBFn \u0111\u1ED9 c\u1EE7a b\u1EA1n</h1><p>'.concat(streak(), " ng\xE0y h\u1ECDc li\xEAn ti\u1EBFp \xB7 ").concat(todayCount(), " l\u01B0\u1EE3t \xF4n h\xF4m nay</p></div>").concat(languagePills()).concat(coursePills()).concat(bookPills()).concat(courseNotice(), '<div class="stats-grid">').concat([[n, "T\u1EEB \u0111\xE3 h\u1ECDc", "book"], [due, "T\u1EEB \u0111\u1EBFn h\u1EA1n \xF4n", "clock"], [words.length - n, "T\u1EEB ch\u01B0a h\u1ECDc", "layers"], [percentage(n, words.length) + "%", "Ti\u1EBFn \u0111\u1ED9 h\u1ECDc t\u1EEB", "chart"]].map(([v, t, i]) => '<div class="card stat">'.concat(icon(i), "<strong>").concat(v, "</strong><span>").concat(t, "</span></div>")).join(""), '</div><div class="card"><h3>7 ng\xE0y g\u1EA7n \u0111\xE2y</h3><p class="small muted">L\u01B0\u1EE3t \xF4n c\u1EE7a c\u1EA3 hai ng\xF4n ng\u1EEF</p><div class="daily-bars">').concat(days.map((x) => '<div class="day-bar"><b>'.concat(x.value, '</b><i style="height:').concat(Math.max(4, x.value / max * 65), 'px"></i><span>').concat(x.label, "</span></div>")).join(""), "</div></div>").concat(due ? '<button class="primary" style="margin-top:18px" data-action="review" data-lang="'.concat(lang, '">\xD4n ').concat(due, " t\u1EEB \u0111\u1EBFn h\u1EA1n ").concat(icon("arrow"), "</button>") : "", '<div class="section-head"><h2>Theo b\xE0i h\u1ECDc</h2></div><div class="stack">').concat(LESSONS.filter((l) => inCourse(l) && l.kind === "unit").map(lessonTile).join(""), "</div>");
 }
 function settingsPage() {
-  return '<div class="page-head"><div class="eyebrow">Theo c\xE1ch c\u1EE7a b\u1EA1n</div><h1>C\xE0i \u0111\u1EB7t</h1><p>M\u1ED9t kh\xF4ng gian h\u1ECDc tho\u1EA3i m\xE1i v\xE0 ri\xEAng t\u01B0.</p></div><div class="card"><div class="setting-row"><div><b>Giao di\u1EC7n t\u1ED1i</b><p>D\u1ECBu m\u1EAFt khi h\u1ECDc bu\u1ED5i t\u1ED1i</p></div><button class="toggle '.concat(state.settings.dark ? "on" : "", '" data-action="dark" aria-label="Giao di\u1EC7n t\u1ED1i" aria-pressed="').concat(state.settings.dark, '"><span></span></button></div><div class="setting-row"><div><b>\u0110\u1ECDc ch\u1EADm</b><p>Gi\u1EA3m t\u1ED1c \u0111\u1ED9, gi\u1EEF nguy\xEAn cao \u0111\u1ED9 gi\u1ECDng</p></div><button class="toggle ').concat(state.settings.slow ? "on" : "", '" data-action="slow" aria-label="\u0110\u1ECDc ch\u1EADm" aria-pressed="').concat(state.settings.slow, '"><span></span></button></div><div class="setting-row"><div><b>M\u1EE5c ti\xEAu m\u1ED7i ng\xE0y</b><p>S\u1ED1 l\u01B0\u1EE3t \xF4n t\u1EEB v\u1EF1ng</p></div><select id="daily-goal" aria-label="M\u1EE5c ti\xEAu m\u1ED7i ng\xE0y">').concat([5, 10, 15, 20, 30].map((n) => '<option value="'.concat(n, '" ').concat(state.settings.goal === n ? "selected" : "", ">").concat(n, " l\u01B0\u1EE3t</option>")).join(""), '</select></div></div><div class="section-head"><h2>Sao l\u01B0u ti\u1EBFn \u0111\u1ED9</h2></div><div class="stack"><button class="secondary" data-action="export">').concat(icon("download"), 'Xu\u1EA5t b\u1EA3n sao l\u01B0u</button><button class="secondary" data-action="import">').concat(icon("upload"), 'Kh\xF4i ph\u1EE5c t\u1EEB b\u1EA3n sao l\u01B0u</button></div><div class="notice">B\u1EA3n sao l\u01B0u g\u1ED3m ti\u1EBFn \u0111\u1ED9, t\u1EEB \u0111\xE3 l\u01B0u, l\u1ECBch s\u1EED tr\u1EA3 l\u1EDDi sai v\xE0 c\xE0i \u0111\u1EB7t. Kh\xF4i ph\u1EE5c s\u1EBD thay th\u1EBF ti\u1EBFn \u0111\u1ED9 hi\u1EC7n t\u1EA1i sau khi b\u1EA1n x\xE1c nh\u1EADn. N\xEAn sao l\u01B0u tr\u01B0\u1EDBc khi \u0111\u1ED5i \u0111i\u1EC7n tho\u1EA1i ho\u1EB7c g\u1EE1 app.</div><div class="section-head"><h2>V\u1EC1 Lingo</h2><span>Phi\xEAn b\u1EA3n 1.13.0</span></div><div class="card stack"><div><b>Ti\u1EBFng Anh</b><p class="small muted">T\u1EEB tr\u1ECDng t\xE2m theo Glossary c\u1EE7a s\xE1ch Global Success l\u1EDBp 6, 7, 8 v\xE0 9. L\u1EDBp 6 g\u1ED9p hai t\u1EADp th\xE0nh 12 Unit. C\xE2u v\xED d\u1EE5 l\u1EDBp 7 \u0111\u01B0\u1EE3c bi\xEAn so\u1EA1n b\u1ED5 sung; c\xE1c l\u1EDBp m\u1EDBi ch\u01B0a c\xF3 c\xE2u v\xED d\u1EE5.</p></div><div><b>Ti\u1EBFng Hoa</b><p class="small muted">Ch\u1EEF gi\u1EA3n th\u1EC3, pinyin v\xE0 ngh\u0129a ti\u1EBFng Vi\u1EC7t. HSK 5 \xB7 Luy\u1EC7n chuy\xEAn s\xE2u \u0111\xE3 c\xF3 81 Unit t\u1EEB v\u1EF1ng c\u1EE7a s\xE1ch \u8BCD\u6C47\u7CBE\u8BB2\u7CBE\u7EC3; c\xE1c s\xE1ch c\xF2n l\u1EA1i \u0111ang x\u1EED l\xFD. H\xE1n ng\u1EEF g\u1ED3m 6 quy\u1EC3n, C\xF4ng s\u1EDF g\u1ED3m 22 b\xE0i; t\u1EEB v\u1EF1ng chia theo b\xE0i, c\xF3 trang ngu\u1ED3n v\xE0 gi\u1ECDng \u0111\u1ECDc ngo\u1EA1i tuy\u1EBFn. C\xE1c m\u1EE5c m\u1EDBi ch\u01B0a c\xF3 c\xE2u v\xED d\u1EE5. Boya c\xF3 nh\xF3m ri\xEAng g\u1ED3m S\u01A1 c\u1EA5p, Tr\u01B0\u1EDBc trung c\u1EA5p v\xE0 Cao c\u1EA5p, m\u1ED7i b\u1ED9 hai t\u1EADp; t\u1EEB v\u1EF1ng chia theo b\xE0i v\xE0 l\u01B0u ti\u1EBFn \u0111\u1ED9 ri\xEAng. Cao c\u1EA5p t\u1EADp 2 c\xF3 d\u1EEF li\u1EC7u m\u1ED9t ph\u1EA7n do PDF h\u1ECFng ch\u1EEF. HSK 3.0 c\xF3 nh\xF3m ri\xEAng g\u1ED3m c\u1EA5p 1, 2, 3 v\xE0 hai t\u1EADp c\u1EA5p 4 theo New HSK Course; ti\u1EBFn \u0111\u1ED9 \u0111\u01B0\u1EE3c l\u01B0u ri\xEAng v\u1EDBi b\u1ED9 s\xE1ch \u0111ang c\xF3. T\u1EEB v\xE0 c\xE2u ngu\u1ED3n \u0111\u01B0\u1EE3c \u0111\u1ED1i chi\u1EBFu v\u1EDBi 13 PDF \u0111\u1EC1 HSK 4 \u0111\xE3 cung c\u1EA5p; \u0111\xE2y kh\xF4ng ph\u1EA3i danh s\xE1ch \u0111\u1EA7y \u0111\u1EE7 m\u1ECDi t\u1EEB HSK 4. Gi\xE1o tr\xECnh HSK 2 v\xE0 HSK 3 c\xF3 t\u1EEB v\u1EF1ng theo t\u1EEBng b\xE0i, k\xE8m pinyin v\xE0 trang ngu\u1ED3n. Gi\xE1o tr\xECnh HSK 4.1 v\xE0 4.2 \u0111\u01B0\u1EE3c chia th\xE0nh 20 b\xE0i theo s\xE1ch. Kh\u1EA9u ng\u1EEF g\u1ED3m Nh\u1EADp m\xF4n v\xE0 C\u01A1 s\u1EDF (m\u1ED7i b\u1ED9 hai t\u1EADp), Trung c\u1EA5p v\xE0 N\xE2ng cao (\u63D0\u9AD8\u7BC7), c\xF3 t\u1EEB v\u1EF1ng v\xE0 m\u1EABu c\xE2u giao ti\u1EBFp theo t\u1EEBng b\xE0i. HSK 5.1, 5.2, 6.1 v\xE0 6.2 \u0111\u01B0\u1EE3c chia theo t\u1EEBng b\xE0i gi\xE1o tr\xECnh, c\xF3 c\xE2u v\xED d\u1EE5 tr\xEDch t\u1EEB s\xE1ch v\xE0 trang ngu\u1ED3n.</p></div><div><b>Gi\u1ECDng \u0111\u1ECDc ngo\u1EA1i tuy\u1EBFn</b><p class="small muted">\xC2m thanh t\u1ED5ng h\u1EE3p cho t\u1EEBng t\u1EEB \u0111\u01B0\u1EE3c \u0111\xF3ng g\xF3i s\u1EB5n. Kh\xF4ng c\u1EA7n t\u1EA3i gi\u1ECDng \u0111\u1ECDc, kh\xF4ng c\u1EA7n t\xE0i kho\u1EA3n hay k\u1EBFt n\u1ED1i m\u1EA1ng. C\xE2u v\xED d\u1EE5 c\u1EE7a c\xE1c b\u1ED9 HSK hi\u1EC7n hi\u1EC3n th\u1ECB b\u1EB1ng ch\u1EEF. M\u1EABu c\xE2u trong m\u1EE5c Kh\u1EA9u ng\u1EEF c\xF3 gi\u1ECDng \u0111\u1ECDc ri\xEAng.</p></div></div>');
+  return '<div class="page-head"><div class="eyebrow">Theo c\xE1ch c\u1EE7a b\u1EA1n</div><h1>C\xE0i \u0111\u1EB7t</h1><p>M\u1ED9t kh\xF4ng gian h\u1ECDc tho\u1EA3i m\xE1i v\xE0 ri\xEAng t\u01B0.</p></div><div class="card"><div class="setting-row"><div><b>Giao di\u1EC7n t\u1ED1i</b><p>D\u1ECBu m\u1EAFt khi h\u1ECDc bu\u1ED5i t\u1ED1i</p></div><button class="toggle '.concat(state.settings.dark ? "on" : "", '" data-action="dark" aria-label="Giao di\u1EC7n t\u1ED1i" aria-pressed="').concat(state.settings.dark, '"><span></span></button></div><div class="setting-row"><div><b>\u0110\u1ECDc ch\u1EADm</b><p>Gi\u1EA3m t\u1ED1c \u0111\u1ED9, gi\u1EEF nguy\xEAn cao \u0111\u1ED9 gi\u1ECDng</p></div><button class="toggle ').concat(state.settings.slow ? "on" : "", '" data-action="slow" aria-label="\u0110\u1ECDc ch\u1EADm" aria-pressed="').concat(state.settings.slow, '"><span></span></button></div><div class="setting-row"><div><b>M\u1EE5c ti\xEAu m\u1ED7i ng\xE0y</b><p>S\u1ED1 l\u01B0\u1EE3t \xF4n t\u1EEB v\u1EF1ng</p></div><select id="daily-goal" aria-label="M\u1EE5c ti\xEAu m\u1ED7i ng\xE0y">').concat([5, 10, 15, 20, 30].map((n) => '<option value="'.concat(n, '" ').concat(state.settings.goal === n ? "selected" : "", ">").concat(n, " l\u01B0\u1EE3t</option>")).join(""), '</select></div></div><div class="section-head"><h2>Sao l\u01B0u ti\u1EBFn \u0111\u1ED9</h2></div><div class="stack"><button class="secondary" data-action="export">').concat(icon("download"), 'Xu\u1EA5t b\u1EA3n sao l\u01B0u</button><button class="secondary" data-action="import">').concat(icon("upload"), 'Kh\xF4i ph\u1EE5c t\u1EEB b\u1EA3n sao l\u01B0u</button></div><div class="notice">B\u1EA3n sao l\u01B0u g\u1ED3m ti\u1EBFn \u0111\u1ED9, t\u1EEB \u0111\xE3 l\u01B0u, l\u1ECBch s\u1EED tr\u1EA3 l\u1EDDi sai v\xE0 c\xE0i \u0111\u1EB7t. Kh\xF4i ph\u1EE5c s\u1EBD thay th\u1EBF ti\u1EBFn \u0111\u1ED9 hi\u1EC7n t\u1EA1i sau khi b\u1EA1n x\xE1c nh\u1EADn. N\xEAn sao l\u01B0u tr\u01B0\u1EDBc khi \u0111\u1ED5i \u0111i\u1EC7n tho\u1EA1i ho\u1EB7c g\u1EE1 app.</div><div class="section-head"><h2>V\u1EC1 Lingo</h2><span>Phi\xEAn b\u1EA3n 1.14.0</span></div><div class="card stack"><div><b>Ti\u1EBFng Anh</b><p class="small muted">T\u1EEB tr\u1ECDng t\xE2m theo Glossary c\u1EE7a s\xE1ch Global Success l\u1EDBp 6, 7, 8 v\xE0 9. L\u1EDBp 6 g\u1ED9p hai t\u1EADp th\xE0nh 12 Unit. C\xE2u v\xED d\u1EE5 l\u1EDBp 7 \u0111\u01B0\u1EE3c bi\xEAn so\u1EA1n b\u1ED5 sung; c\xE1c l\u1EDBp m\u1EDBi ch\u01B0a c\xF3 c\xE2u v\xED d\u1EE5.</p></div><div><b>Ti\u1EBFng Hoa</b><p class="small muted">Ch\u1EEF gi\u1EA3n th\u1EC3, pinyin v\xE0 ngh\u0129a ti\u1EBFng Vi\u1EC7t. HSK 5 \xB7 Luy\u1EC7n chuy\xEAn s\xE2u \u0111\xE3 c\xF3 81 Unit t\u1EEB v\u1EF1ng c\u1EE7a s\xE1ch \u8BCD\u6C47\u7CBE\u8BB2\u7CBE\u7EC3; c\xE1c s\xE1ch c\xF2n l\u1EA1i \u0111ang x\u1EED l\xFD. H\xE1n ng\u1EEF g\u1ED3m 6 quy\u1EC3n, C\xF4ng s\u1EDF g\u1ED3m 22 b\xE0i; t\u1EEB v\u1EF1ng chia theo b\xE0i, c\xF3 trang ngu\u1ED3n v\xE0 gi\u1ECDng \u0111\u1ECDc ngo\u1EA1i tuy\u1EBFn. C\xE1c m\u1EE5c m\u1EDBi ch\u01B0a c\xF3 c\xE2u v\xED d\u1EE5. Boya c\xF3 nh\xF3m ri\xEAng g\u1ED3m S\u01A1 c\u1EA5p, Tr\u01B0\u1EDBc trung c\u1EA5p v\xE0 Cao c\u1EA5p, m\u1ED7i b\u1ED9 hai t\u1EADp; t\u1EEB v\u1EF1ng chia theo b\xE0i v\xE0 l\u01B0u ti\u1EBFn \u0111\u1ED9 ri\xEAng. Cao c\u1EA5p t\u1EADp 2 c\xF3 d\u1EEF li\u1EC7u m\u1ED9t ph\u1EA7n do PDF h\u1ECFng ch\u1EEF. HSK 3.0 c\xF3 nh\xF3m ri\xEAng g\u1ED3m c\u1EA5p 1, 2, 3 v\xE0 hai t\u1EADp c\u1EA5p 4 theo New HSK Course; ti\u1EBFn \u0111\u1ED9 \u0111\u01B0\u1EE3c l\u01B0u ri\xEAng v\u1EDBi b\u1ED9 s\xE1ch \u0111ang c\xF3. T\u1EEB v\xE0 c\xE2u ngu\u1ED3n \u0111\u01B0\u1EE3c \u0111\u1ED1i chi\u1EBFu v\u1EDBi 13 PDF \u0111\u1EC1 HSK 4 \u0111\xE3 cung c\u1EA5p; \u0111\xE2y kh\xF4ng ph\u1EA3i danh s\xE1ch \u0111\u1EA7y \u0111\u1EE7 m\u1ECDi t\u1EEB HSK 4. Gi\xE1o tr\xECnh HSK 2 v\xE0 HSK 3 c\xF3 t\u1EEB v\u1EF1ng theo t\u1EEBng b\xE0i, k\xE8m pinyin v\xE0 trang ngu\u1ED3n. Gi\xE1o tr\xECnh HSK 4.1 v\xE0 4.2 \u0111\u01B0\u1EE3c chia th\xE0nh 20 b\xE0i theo s\xE1ch. Kh\u1EA9u ng\u1EEF g\u1ED3m Nh\u1EADp m\xF4n v\xE0 C\u01A1 s\u1EDF (m\u1ED7i b\u1ED9 hai t\u1EADp), Trung c\u1EA5p v\xE0 N\xE2ng cao (\u63D0\u9AD8\u7BC7), c\xF3 t\u1EEB v\u1EF1ng v\xE0 m\u1EABu c\xE2u giao ti\u1EBFp theo t\u1EEBng b\xE0i. HSK 5.1, 5.2, 6.1 v\xE0 6.2 \u0111\u01B0\u1EE3c chia theo t\u1EEBng b\xE0i gi\xE1o tr\xECnh, c\xF3 c\xE2u v\xED d\u1EE5 tr\xEDch t\u1EEB s\xE1ch v\xE0 trang ngu\u1ED3n.</p></div><div><b>Gi\u1ECDng \u0111\u1ECDc ngo\u1EA1i tuy\u1EBFn</b><p class="small muted">\xC2m thanh t\u1ED5ng h\u1EE3p cho t\u1EEBng t\u1EEB \u0111\u01B0\u1EE3c \u0111\xF3ng g\xF3i s\u1EB5n. Kh\xF4ng c\u1EA7n t\u1EA3i gi\u1ECDng \u0111\u1ECDc, kh\xF4ng c\u1EA7n t\xE0i kho\u1EA3n hay k\u1EBFt n\u1ED1i m\u1EA1ng. C\xE2u v\xED d\u1EE5 c\u1EE7a c\xE1c b\u1ED9 HSK hi\u1EC7n hi\u1EC3n th\u1ECB b\u1EB1ng ch\u1EEF. M\u1EABu c\xE2u trong m\u1EE5c Kh\u1EA9u ng\u1EEF c\xF3 gi\u1ECDng \u0111\u1ECDc ri\xEAng.</p></div></div>');
 }
 function render() {
   applyTheme();
@@ -447,6 +630,12 @@ function render() {
       break;
     case "library":
       body = library();
+      break;
+    case "pinyin":
+      body = pinyinPage();
+      break;
+    case "pinyin-quiz":
+      body = pinyinQuiz();
       break;
     case "lesson":
       body = lessonPage();
@@ -476,7 +665,7 @@ function render() {
       page = "home";
       body = home();
   }
-  $("#app").innerHTML = '<main class="screen '.concat(page === "home" ? "home-screen" : "", " ").concat(lang === "zh" && page !== "home" ? "zh-tone" : "", " ").concat(page === "study" ? "study-screen" : "", '">').concat(body, "</main>").concat(["study", "detail", "quiz-menu"].includes(page) ? "" : nav());
+  $("#app").innerHTML = '<main class="screen '.concat(page === "home" ? "home-screen" : "", " ").concat(lang === "zh" && page !== "home" ? "zh-tone" : "", " ").concat(page === "study" ? "study-screen" : "", '">').concat(body, "</main>").concat(["study", "detail", "quiz-menu", "pinyin-quiz"].includes(page) ? "" : nav());
   window.scrollTo(0, 0);
 }
 function openLesson(id) {
@@ -501,7 +690,14 @@ function openLesson(id) {
 }
 function back() {
   if (page === "home") return false;
-  if (page === "study") {
+  if (page === "pinyin-quiz") {
+    stopAudio();
+    pinyinRound = null;
+    page = "pinyin";
+  } else if (page === "pinyin") {
+    stopAudio();
+    page = "library";
+  } else if (page === "study") {
     if (study.index < study.queue.length && !confirm("Tho\xE1t l\u01B0\u1EE3t h\u1ECDc? Ti\u1EBFn \u0111\u1ED9 c\xE1c t\u1EEB \u0111\xE3 tr\u1EA3 l\u1EDDi v\u1EABn \u0111\u01B0\u1EE3c l\u01B0u.")) return true;
     stopAudio();
     page = study.context;
@@ -535,6 +731,43 @@ document.addEventListener("click", (e) => {
   if (!el || el.disabled) return;
   const a = el.dataset.action;
   switch (a) {
+    case "open-pinyin":
+      pinyinTab = "initial";
+      page = "pinyin";
+      render();
+      break;
+    case "pinyin-tab":
+      stopAudio();
+      pinyinTab = el.dataset.tab;
+      renderKeepScroll();
+      break;
+    case "pinyin-start":
+      startPinyinRound(shuffle(PINYIN_PAIRS).map((options) => ({
+        options: shuffle(options),
+        target: shuffle(options)[0]
+      })));
+      break;
+    case "pinyin-answer": {
+      const question = pinyinRound == null ? void 0 : pinyinRound.questions[pinyinRound.index];
+      if (!question || pinyinRound.choice || !question.options.some((sample) => sample.id === el.dataset.id)) break;
+      pinyinRound.choice = el.dataset.id;
+      if (pinyinRound.choice !== question.target.id) pinyinRound.wrong.push(question);
+      renderKeepScroll();
+      break;
+    }
+    case "pinyin-next":
+      if (!(pinyinRound == null ? void 0 : pinyinRound.choice)) break;
+      stopAudio();
+      pinyinRound.index++;
+      pinyinRound.choice = null;
+      render();
+      break;
+    case "pinyin-retry":
+      if (pinyinRound == null ? void 0 : pinyinRound.wrong.length) {
+        stopAudio();
+        startPinyinRound(shuffle(pinyinRound.wrong).map((question) => ({ ...question, options: shuffle(question.options) })));
+      }
+      break;
     case "nav":
       stopAudio();
       page = el.dataset.page;
@@ -820,6 +1053,12 @@ document.addEventListener("input", (e) => {
   }
 });
 document.addEventListener("change", (e) => {
+  if (e.target.id === "pinyin-initial") {
+    stopAudio();
+    pinyinInitial = e.target.value;
+    renderKeepScroll();
+    return;
+  }
   if (e.target.dataset.action === "select-mistake") {
     const id = e.target.dataset.id;
     if (visibleMistakes().some((w) => w.id === id) && mistakeStatus === "active") mistakeSelection = e.target.checked ? [.../* @__PURE__ */ new Set([...mistakeSelection, id])] : mistakeSelection.filter((x) => x !== id);

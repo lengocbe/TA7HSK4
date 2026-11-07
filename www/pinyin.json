@@ -1,0 +1,47 @@
+{
+  "syllables": [
+    ["b","a","bā","八"], ["p","a","pā","趴"], ["m","a","mā","妈"],
+    ["m","a","má","麻"], ["m","a","mǎ","马"], ["m","a","mà","骂"],
+    ["f","a","fā","发"], ["d","a","dā","搭"], ["t","a","tā","他"],
+    ["n","a","ná","拿"], ["l","a","lā","拉"], ["g","e","gē","哥"],
+    ["k","e","kē","科"], ["h","e","hē","喝"], ["j","i","jī","鸡"],
+    ["q","i","qī","七"], ["x","i","xī","西"], ["zh","ao","zhāo","招"],
+    ["ch","ao","chāo","超"], ["sh","ao","shāo","烧"], ["r","en","rén","人"],
+    ["z","ao","zāo","糟"], ["c","ao","cāo","操"], ["s","ao","sāo","骚"],
+    ["","a","ā","阿"], ["","o","ō","喔"], ["","e","é","鹅"],
+    ["","i","yī","衣"], ["","u","wū","乌"], ["","ü","yū","迂"],
+    ["","ai","āi","哀"], ["b","ei","bēi","杯"], ["","ao","āo","凹"],
+    ["","ou","ōu","欧"], ["","er","ér","儿"], ["","ia","yā","鸭"],
+    ["","ie","yē","椰"], ["","iao","yāo","腰"], ["","iou","yōu","优"],
+    ["","ua","wā","蛙"], ["","uo","wō","窝"], ["","uai","wāi","歪"],
+    ["","uei","wēi","威"], ["","üe","yuē","约"],
+    ["b","an","bān","班"], ["b","ang","bāng","帮"],
+    ["f","en","fēn","分"], ["f","eng","fēng","风"],
+    ["x","in","xīn","心"], ["x","ing","xīng","星"], ["","ian","yān","烟"],
+    ["","iang","yāng","央"], ["","uan","wān","弯"], ["","uen","wēn","温"],
+    ["","uang","wāng","汪"], ["","ueng","wēng","翁"], ["d","ong","dōng","东"],
+    ["","iong","yōng","雍"], ["","üan","yuān","冤"], ["","ün","yūn","晕"],
+    ["l","u","lù","路"], ["l","ü","lǜ","绿"], ["j","ü","jū","居"],
+    ["q","ü","qū","区"], ["x","ü","xū","虚"], ["l","üe","lüè","略"],
+    ["l","iou","liú","流"], ["t","uei","tuī","推"], ["l","uen","lùn","论"]
+  ],
+  "initialGroups": [
+    ["Hai môi và môi–răng", "Với b và p, khép hai môi rồi mở. Đặt giấy trước miệng để cảm nhận luồng hơi mạnh hơn khi đọc p. Với m, hơi đi qua mũi. Với f, môi dưới chạm nhẹ răng trên.", "b p m f"],
+    ["Đầu lưỡi", "Đặt đầu lưỡi sát lợi trên. t bật hơi mạnh hơn d. n thoát hơi qua mũi, l thoát hơi hai bên lưỡi.", "d t n l"],
+    ["Gốc lưỡi", "Nâng phần sau lưỡi về phía ngạc mềm. k bật hơi mạnh hơn g. Với h, để hơi đi qua khe hẹp phía sau lưỡi.", "g k h"],
+    ["Mặt lưỡi", "Giữ đầu lưỡi gần răng dưới và nâng mặt lưỡi về phía ngạc cứng. q bật hơi mạnh hơn j. Với x, để hơi đi qua khe hẹp.", "j q x"],
+    ["Cong đầu lưỡi", "Nâng và hơi cong đầu lưỡi về phía sau lợi trên. ch bật hơi mạnh hơn zh.", "zh ch sh r"],
+    ["Đầu lưỡi trước", "Giữ đầu lưỡi gần mặt trong răng trên, không cong ra sau. c bật hơi mạnh hơn z.", "z c s"]
+  ],
+  "finalGroups": [
+    ["Âm đơn", "Giữ khẩu hình ổn định. Để đọc ü, giữ vị trí lưỡi như khi đọc i rồi tròn môi như u.", "a o e i u ü"],
+    ["Âm ghép", "Chuyển khẩu hình liền mạch trong một âm tiết. Sau thanh mẫu, iou, uei và uen được viết gọn thành iu, ui và un.", "ai ei ao ou ia ie iao iou ua uo uai uei üe"],
+    ["Âm mũi", "Với đuôi n, đầu lưỡi chạm lợi trên. Với đuôi ng, phần sau lưỡi nâng lên phía ngạc mềm.", "an en in uen ün ian uan üan ang eng ing ong iang uang ueng iong"],
+    ["Âm cuốn lưỡi", "Với er, hơi cong đầu lưỡi lên trong khi giữ nguyên âm.", "er"]
+  ],
+  "pairs": [
+    ["八","趴"], ["搭","他"], ["哥","科"], ["鸡","七"], ["糟","招"],
+    ["操","超"], ["骚","烧"], ["路","绿"], ["班","帮"], ["分","风"], ["心","星"]
+  ],
+  "tones": ["妈","麻","马","骂"]
+}

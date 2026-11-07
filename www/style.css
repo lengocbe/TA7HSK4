@@ -11,3 +11,19 @@
 .course-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));overflow:visible}
 .course-groups .pill{min-width:0;white-space:normal}
 @media(min-width:600px){.course-groups{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+.pinyin-entry{margin-bottom:14px;text-align:left;background:var(--orange-soft);color:var(--orange)}
+.pinyin-entry span{flex:1}
+.pinyin-entry strong,.pinyin-entry small{display:block}
+.pinyin-entry small{color:var(--muted);font-weight:400}
+.pinyin-group{display:grid;gap:12px}
+.pinyin-group h1{font-size:23px}
+.pinyin-group p{font-size:13px;color:var(--muted)}
+.pinyin-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(90px,1fr));gap:8px}
+.pinyin-compare{grid-template-columns:repeat(2,minmax(0,1fr))}
+.pinyin-sample{display:grid;grid-template-columns:1fr auto;text-align:left;gap:2px 5px;padding:10px;background:var(--bg)}
+.pinyin-sample strong{font-size:17px}
+.pinyin-sample span{grid-column:1/-1;grid-row:2;color:var(--muted);font-size:12px}
+.pinyin-sample .icon{grid-column:2;grid-row:1;width:16px;color:var(--orange)}
+.pinyin-tabs{flex-wrap:wrap;overflow:visible}
+.pinyin-quiz-card{margin:16px 0}

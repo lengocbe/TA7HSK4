@@ -32,6 +32,10 @@ catalog=json.loads((ROOT/'content/catalog.json').read_text(encoding='utf-8'))
 if not (ROOT/'www/app.compat.js').exists():raise RuntimeError('Run pnpm build:web before building APK')
 for w in catalog['words']:
     if not (ROOT/'www/audio'/(w['id']+'.mp3')).exists():raise RuntimeError('Missing audio: '+w['id'])
+pinyin=json.loads((ROOT/'www/pinyin.json').read_text(encoding='utf-8'))
+for _, _, _, character in pinyin['syllables']:
+    clip=ROOT/'www/audio'/f'py-{ord(character):x}.mp3'
+    if not clip.is_file() or clip.stat().st_size<1000:raise RuntimeError('Missing Pinyin audio: '+clip.name)
 run([JAVA/'javac.exe','-encoding','UTF-8','--release','8','-classpath',JAR,'-d',BUILD/'classes',*list((BUILD/'src').rglob('*.java'))])
 run([JAVA/'jar.exe','cf',BUILD/'classes.jar','-C',BUILD/'classes','.'])
 run([JAVA/'java.exe','-cp',BT/'lib/d8.jar','com.android.tools.r8.D8','--min-api','26','--lib',JAR,'--output',BUILD/'dex',BUILD/'classes.jar'])
@@ -59,8 +63,8 @@ if key.exists():shutil.copy(key,temp_key)
 if not key.exists():
     run([JAVA/'keytool.exe','-genkeypair','-keystore',temp_key,'-storepass',password,'-keypass',password,'-alias','lingo','-keyalg','RSA','-keysize','3072','-validity','10000','-dname','CN=Lingo Vocabulary, OU=Personal, O=LNB, C=VN'])
     shutil.copy(temp_key,key)
-apk=OUT/'Lingo-SoTuVung-1.13.0.apk'
-temp_apk=BUILD/'Lingo-SoTuVung-1.13.0.apk'
+apk=OUT/'Lingo-SoTuVung-1.14.0.apk'
+temp_apk=BUILD/'Lingo-SoTuVung-1.14.0.apk'
 run([JAVA/'java.exe','-jar',BT/'lib/apksigner.jar','sign','--ks',temp_key,'--ks-key-alias','lingo','--ks-pass','file:'+str(temp_password),'--out',temp_apk,BUILD/'aligned.apk'])
 run([JAVA/'java.exe','-jar',BT/'lib/apksigner.jar','verify','--verbose',temp_apk])
 run([BT/'zipalign.exe','-c','-p','4',temp_apk])

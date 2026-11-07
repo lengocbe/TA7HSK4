@@ -1,3 +1,5 @@
+import PINYIN from './pinyin.json';
+
 'use strict';
 const $ = s => document.querySelector(s);
 const ICONS = {
@@ -33,6 +35,73 @@ const OFFICE_BOOKS = [['office-standard','Tiếng Trung công sở']];
 const INTENSIVE_BOOKS = [...new Map(LESSONS.filter(l=>l.level==='intensive5').map(l=>[l.course,l.courseTitle||l.course])).entries()];
 const BOYA_BOOKS = [['boya-1','Sơ cấp · Tập 1'],['boya-2','Sơ cấp · Tập 2'],['boya-3','Trước trung cấp · Tập 1'],['boya-4','Trước trung cấp · Tập 2'],['boya-5','Cao cấp · Tập 1'],['boya-6','Cao cấp · Tập 2']];
 const BYID = WORDS.reduce((map,w)=>{map[w.id]=w;return map;},Object.create(null));
+const PINYIN_SAMPLES = PINYIN.syllables.map(([initial, final, sound, hanzi]) => ({
+ initial, final, sound, hanzi, id: 'py-'+hanzi.charCodeAt(0).toString(16)
+}));
+const PINYIN_AUDIO = new Set(PINYIN_SAMPLES.map(sample => sample.id));
+const PINYIN_BY_CHAR = new Map(PINYIN_SAMPLES.map(sample => [sample.hanzi, sample]));
+const PINYIN_PAIRS = [...PINYIN.pairs, PINYIN.tones].map(group =>
+ group.map(character => PINYIN_BY_CHAR.get(character))
+);
+const PINYIN_TABS = [['initial','Thanh mẫu'],['final','Vận mẫu'],['blend','Ghép âm'],['listen','Luyện nghe']];
+let pinyinTab = 'initial', pinyinInitial = 'm', pinyinRound = null;
+
+function pinyinEntry(){
+ return `<button class="secondary pinyin-entry" data-action="open-pinyin">${icon('sound')}<span><strong>Phát âm Pinyin</strong><small>Thanh mẫu · Vận mẫu · Ghép âm</small></span>${icon('chevron')}</button>`;
+}
+function pinyinSample(sample, label=sample.sound){
+ return `<button class="secondary pinyin-sample" data-action="audio" data-id="${sample.id}" aria-label="Nghe ${sample.sound}">
+ <strong>${label}</strong><span>${sample.sound} · ${sample.hanzi}</span>${icon('sound')}</button>`;
+}
+function pinyinGroups(kind){
+ const groups = kind==='initial' ? PINYIN.initialGroups : PINYIN.finalGroups;
+ return groups.map(([title, note, sounds]) => `<section class="card pinyin-group"><h2>${title}</h2><p>${note}</p>
+ <div class="pinyin-grid">${sounds.split(' ').map(sound => pinyinSample(PINYIN_SAMPLES.find(sample => sample[kind]===sound),sound)).join('')}</div></section>`).join('');
+}
+function pinyinBlend(){
+ const initials = [...new Set(PINYIN_SAMPLES.map(sample => sample.initial))];
+ const samples = PINYIN_SAMPLES.filter(sample => sample.initial===pinyinInitial);
+ return `<section class="card pinyin-group"><h2>Chọn thanh mẫu</h2>
+ <select id="pinyin-initial" aria-label="Thanh mẫu để ghép">${initials.map(initial =>
+ `<option value="${initial}" ${initial===pinyinInitial?'selected':''}>${initial||'Không có thanh mẫu'}</option>`).join('')}</select>
+ <p>Bấm tổ hợp mẫu để nghe. Khi đứng riêng, i, u, ü được viết là yi, wu, yu. Với j, q, x, chữ u trong ju, qu, xu biểu thị vận mẫu ü. Với n và l, giữ dấu hai chấm, như trong lǜ.</p>
+ <div class="pinyin-grid">${samples.map(sample => pinyinSample(sample,pinyinInitial?`${pinyinInitial} + ${sample.final}`:sample.final)).join('')}</div></section>`;
+}
+function pinyinPage(){
+ const tabs = PINYIN_TABS.map(([id,label]) => `<button class="pill ${pinyinTab===id?'active':''}" data-action="pinyin-tab" data-tab="${id}" aria-pressed="${pinyinTab===id}">${label}</button>`).join('');
+ let body;
+ if(pinyinTab==='blend')body=pinyinBlend();
+ else if(pinyinTab==='listen'){
+  body=`<button class="primary" data-action="pinyin-start">${icon('sound')}Bắt đầu luyện nghe</button>
+  <section class="card pinyin-group"><h2>Nghe và so sánh</h2><p>Bấm hai âm cạnh nhau để nghe điểm khác biệt. Với mā, má, mǎ, mà, hãy chú ý giọng ngang cao, đi lên, hạ thấp rồi nhấc lên khi đọc riêng, và đi xuống.</p>
+  ${PINYIN_PAIRS.map(group => `<div class="pinyin-grid pinyin-compare">${group.map(sample => pinyinSample(sample)).join('')}</div>`).join('')}</section>`;
+ }else body=pinyinGroups(pinyinTab);
+ return `<div class="page-head">${backButton('Tiếng Hoa')}<h1>Phát âm Pinyin</h1><p>Nghe âm tiết mẫu bằng tiếng Phổ thông, kể cả khi ngoại tuyến.</p></div>
+ <div class="pillbar pinyin-tabs" aria-label="Bài phát âm">${tabs}</div><div class="stack">${body}</div>`;
+}
+function startPinyinRound(questions){
+ pinyinRound={questions,index:0,choice:null,wrong:[]};
+ page='pinyin-quiz';
+ render();
+}
+function pinyinQuiz(){
+ const {questions,index,choice,wrong}=pinyinRound;
+ const question=questions[index];
+ if(!question){
+  return `<div class="done"><div class="big-symbol">${icon('trophy')}</div><h1>Kết quả luyện nghe</h1>
+  <p>Đúng ${questions.length-wrong.length}/${questions.length} câu</p></div>
+  <div class="stack">${wrong.length?`<h2>Âm vừa nghe sai</h2><div class="pinyin-grid">${wrong.map(({target})=>pinyinSample(target)).join('')}</div>
+  <button class="primary" data-action="pinyin-retry">Luyện lại câu sai</button>`:''}
+  ${backButton('Về bài phát âm')}</div>`;
+ }
+ const {target,options}=question;
+ return `<div class="study-top">${backButton('Thoát')}<span>Luyện nghe Pinyin</span><b>${index+1}/${questions.length}</b></div>
+ <div class="progress"><i style="width:${percentage(index+1,questions.length)}%"></i></div>
+ <div class="card pinyin-group pinyin-quiz-card"><h1>Chọn âm bạn nghe được</h1><button class="secondary" data-action="audio" data-id="${target.id}">${icon('sound')}Nghe âm</button></div>
+ <div class="stack">${options.map(sample => `<button class="choice ${choice?(sample===target?'correct':choice===sample.id?'wrong':''):''}" data-action="pinyin-answer" data-id="${sample.id}" ${choice?'disabled':''}>${sample.sound}</button>`).join('')}
+ ${choice?`<div class="feedback"><b>${choice===target.id?'Chính xác!':`Đáp án đúng là ${target.sound}`}</b></div>
+ <button class="primary" data-action="pinyin-next">${index+1===questions.length?'Xem kết quả':'Câu tiếp theo'}</button>`:''}</div>`;
+}
 const defaults = () => ({schema:1,progress:{},mistakes:{},favorites:[],last:{},lastCourses:{},daily:{},settings:{dark:false,slow:false,goal:15}});
 let state = defaults(), page='home', lang='en', enGrade=7, hskLevel=4, hskBook='legacy', hsk5Book='5.1', hsk6Book='6.1', spokenBook='spoken-upper', hsk30Book='hsk30-1', boyaBook='boya-1', hanBook='han-1', intensiveBook=INTENSIVE_BOOKS[0]?.[0]||'', lastLegacyLevel=4, spokenSection='vocabulary', lessonId=null, currentWord=null, section='units', study=null, search='', wordFilter='all', lastDetail='lesson', saveError=false;
 let browserAudio=null;
@@ -98,7 +167,7 @@ function mistakesPage(){const words=visibleMistakes(),selected=words.filter(w=>m
 function toast(message){const el=$('#toast');el.textContent=message;el.classList.add('show');clearTimeout(toast.timer);toast.timer=setTimeout(()=>el.classList.remove('show'),3500);}
 function stopAudio(){if(window.Android)Android.stop();if(browserAudio){browserAudio.pause();browserAudio=null;}}
 function playWord(id){
- if(!BYID[id])return;
+ if(!BYID[id]&&!PINYIN_AUDIO.has(id))return;
  if(window.Android){Android.play(id,state.settings.slow);return;}
  stopAudio();browserAudio=new Audio(`audio/${id}.mp3`);browserAudio.playbackRate=state.settings.slow?.78:1;
  browserAudio.play().catch(()=>toast('Chưa phát được âm thanh. Hãy thử lại.'));
@@ -122,7 +191,7 @@ function home(){
 function lessonTile(l){const words=lessonWords(l.id),n=learned(words);return `<button class="lesson" data-action="lesson" data-id="${l.id}"><div class="lesson-icon">${esc(l.symbol||l.number||'↻')}</div><div class="lesson-main"><div class="eyebrow">${esc(l.short)}</div><h3>${esc(l.title)}</h3><p>${words.length} ${l.level==='spoken'?'mục':'từ'} · ${n} đã học${dueWords(l.lang).filter(w=>l.words.includes(w.id)).length?' · Có từ cần ôn':''}</p><div class="progress"><i style="width:${percentage(n,words.length)}%"></i></div></div>${icon('chevron','chevron')}</button>`;}
 function library(){
  const filtered=LESSONS.filter(l=>inCourse(l)&&l.kind===({units:'unit',review:'review',tests:'test'}[section]||'unit'));
- return `<div class="page-head">${backButton('Trang chủ')}<h1>${languageName(lang)}</h1><p>${lang==='en'?`Từ vựng theo sách Global Success lớp ${enGrade}`:hskLevel==='intensive5'?'HSK 5 · Luyện chuyên sâu · Từ vựng theo sách':hskLevel==='han'?`Giáo trình Hán ngữ · ${HAN_BOOKS.find(([id])=>id===hanBook)[1]} · Từ vựng theo bài`:hskLevel==='office'?'Giáo trình chuẩn tiếng Trung công sở · Từ vựng theo bài':hskLevel==='boya'?`Boya · ${BOYA_BOOKS.find(([id])=>id===boyaBook)[1]} · Từ vựng theo bài`:hskLevel==='hsk30'?`New HSK Course · HSK 3.0 · ${HSK30_BOOKS.find(([id])=>id===hsk30Book)[1]} · Từ vựng theo bài`:hskLevel==='spoken'?'Hán ngữ khẩu ngữ cấp tốc · Từ vựng và mẫu câu theo bài':selectedBook()==='legacy'?'Bài học biên soạn từ 13 đề HSK 4':`Giáo trình chuẩn HSK ${selectedBook()} · Từ mới theo từng bài`}</p></div>${languagePills()}${coursePills()}${bookPills()}${courseNotice()}${state.lastCourses[courseKey()]?`<button class="secondary" style="margin-bottom:16px" data-action="lesson" data-id="${esc(state.lastCourses[courseKey()])}">${icon('arrow')}Học tiếp ${esc(LESSONS.find(l=>l.id===state.lastCourses[courseKey()]).short)}</button>`:''}<div class="pillbar"><button class="pill ${section==='units'?'active':''}" data-action="section" data-section="units">${lang==='en'?'12 Unit':hskLevel!==4||hskBook!=='legacy'?'Theo bài giáo trình':'Theo chủ đề'}</button>${lang==='zh'&&(hskLevel!==4||hskBook!=='legacy')?'':`<button class="pill ${section===(lang==='en'?'review':'tests')?'active':''}" data-action="section" data-section="${lang==='en'?'review':'tests'}">${lang==='en'?'Ôn tập Review':'Theo đề HSK'}</button>`}</div><div class="stack">${filtered.map(lessonTile).join('')}</div>`;
+ return `<div class="page-head">${backButton('Trang chủ')}<h1>${languageName(lang)}</h1><p>${lang==='en'?`Từ vựng theo sách Global Success lớp ${enGrade}`:hskLevel==='intensive5'?'HSK 5 · Luyện chuyên sâu · Từ vựng theo sách':hskLevel==='han'?`Giáo trình Hán ngữ · ${HAN_BOOKS.find(([id])=>id===hanBook)[1]} · Từ vựng theo bài`:hskLevel==='office'?'Giáo trình chuẩn tiếng Trung công sở · Từ vựng theo bài':hskLevel==='boya'?`Boya · ${BOYA_BOOKS.find(([id])=>id===boyaBook)[1]} · Từ vựng theo bài`:hskLevel==='hsk30'?`New HSK Course · HSK 3.0 · ${HSK30_BOOKS.find(([id])=>id===hsk30Book)[1]} · Từ vựng theo bài`:hskLevel==='spoken'?'Hán ngữ khẩu ngữ cấp tốc · Từ vựng và mẫu câu theo bài':selectedBook()==='legacy'?'Bài học biên soạn từ 13 đề HSK 4':`Giáo trình chuẩn HSK ${selectedBook()} · Từ mới theo từng bài`}</p></div>${languagePills()}${lang==='zh'?pinyinEntry():''}${coursePills()}${bookPills()}${courseNotice()}${state.lastCourses[courseKey()]?`<button class="secondary" style="margin-bottom:16px" data-action="lesson" data-id="${esc(state.lastCourses[courseKey()])}">${icon('arrow')}Học tiếp ${esc(LESSONS.find(l=>l.id===state.lastCourses[courseKey()]).short)}</button>`:''}<div class="pillbar"><button class="pill ${section==='units'?'active':''}" data-action="section" data-section="units">${lang==='en'?'12 Unit':hskLevel!==4||hskBook!=='legacy'?'Theo bài giáo trình':'Theo chủ đề'}</button>${lang==='zh'&&(hskLevel!==4||hskBook!=='legacy')?'':`<button class="pill ${section===(lang==='en'?'review':'tests')?'active':''}" data-action="section" data-section="${lang==='en'?'review':'tests'}">${lang==='en'?'Ôn tập Review':'Theo đề HSK'}</button>`}</div><div class="stack">${filtered.map(lessonTile).join('')}</div>`;
 }
 function wordRow(w){const p=state.progress[w.id];return `<div class="word-row"><span class="word-status ${p?.reps?'learned':''}" title="${p?.reps?'Đã học':'Chưa học'}"></span><button class="word-info" data-action="word" data-id="${w.id}"><b>${esc(w.text)}</b><span>${esc(w.pron)} · ${esc(w.meaning)}</span></button>${audioButton(w.id)}</div>`;}
 function lessonPage(){const l=LESSONS.find(x=>x.id===lessonId);if(!l)return library();const words=studyLessonWords(l.id),newCount=words.filter(w=>!state.progress[w.id]?.reps).length,reviewCount=words.filter(w=>state.progress[w.id]?.due<=Date.now()).length;
@@ -168,19 +237,41 @@ function donePage(){const quiz=study.mode!=='cards',wrong=study.wrongIds.map(id=
 function statsPage(){const words=WORDS.filter(inCourse),n=learned(words),due=dueWords(lang,lang==='zh'?hskLevel:null,selectedBook()).length;const days=[];for(let i=6;i>=0;i--){const d=new Date();d.setDate(d.getDate()-i);days.push({label:d.getDate()+'/'+(d.getMonth()+1),value:state.daily[localDay(d)]||0});}const max=Math.max(...days.map(x=>x.value),state.settings.goal);
  return `<div class="page-head"><div class="eyebrow">Tích lũy từng ngày</div><h1>Tiến độ của bạn</h1><p>${streak()} ngày học liên tiếp · ${todayCount()} lượt ôn hôm nay</p></div>${languagePills()}${coursePills()}${bookPills()}${courseNotice()}<div class="stats-grid">${[[n,'Từ đã học','book'],[due,'Từ đến hạn ôn','clock'],[words.length-n,'Từ chưa học','layers'],[percentage(n,words.length)+'%','Tiến độ học từ','chart']].map(([v,t,i])=>`<div class="card stat">${icon(i)}<strong>${v}</strong><span>${t}</span></div>`).join('')}</div><div class="card"><h3>7 ngày gần đây</h3><p class="small muted">Lượt ôn của cả hai ngôn ngữ</p><div class="daily-bars">${days.map(x=>`<div class="day-bar"><b>${x.value}</b><i style="height:${Math.max(4,x.value/max*65)}px"></i><span>${x.label}</span></div>`).join('')}</div></div>${due?`<button class="primary" style="margin-top:18px" data-action="review" data-lang="${lang}">Ôn ${due} từ đến hạn ${icon('arrow')}</button>`:''}<div class="section-head"><h2>Theo bài học</h2></div><div class="stack">${LESSONS.filter(l=>inCourse(l)&&l.kind==='unit').map(lessonTile).join('')}</div>`;
 }
-function settingsPage(){return `<div class="page-head"><div class="eyebrow">Theo cách của bạn</div><h1>Cài đặt</h1><p>Một không gian học thoải mái và riêng tư.</p></div><div class="card"><div class="setting-row"><div><b>Giao diện tối</b><p>Dịu mắt khi học buổi tối</p></div><button class="toggle ${state.settings.dark?'on':''}" data-action="dark" aria-label="Giao diện tối" aria-pressed="${state.settings.dark}"><span></span></button></div><div class="setting-row"><div><b>Đọc chậm</b><p>Giảm tốc độ, giữ nguyên cao độ giọng</p></div><button class="toggle ${state.settings.slow?'on':''}" data-action="slow" aria-label="Đọc chậm" aria-pressed="${state.settings.slow}"><span></span></button></div><div class="setting-row"><div><b>Mục tiêu mỗi ngày</b><p>Số lượt ôn từ vựng</p></div><select id="daily-goal" aria-label="Mục tiêu mỗi ngày">${[5,10,15,20,30].map(n=>`<option value="${n}" ${state.settings.goal===n?'selected':''}>${n} lượt</option>`).join('')}</select></div></div><div class="section-head"><h2>Sao lưu tiến độ</h2></div><div class="stack"><button class="secondary" data-action="export">${icon('download')}Xuất bản sao lưu</button><button class="secondary" data-action="import">${icon('upload')}Khôi phục từ bản sao lưu</button></div><div class="notice">Bản sao lưu gồm tiến độ, từ đã lưu, lịch sử trả lời sai và cài đặt. Khôi phục sẽ thay thế tiến độ hiện tại sau khi bạn xác nhận. Nên sao lưu trước khi đổi điện thoại hoặc gỡ app.</div><div class="section-head"><h2>Về Lingo</h2><span>Phiên bản 1.13.0</span></div><div class="card stack"><div><b>Tiếng Anh</b><p class="small muted">Từ trọng tâm theo Glossary của sách Global Success lớp 6, 7, 8 và 9. Lớp 6 gộp hai tập thành 12 Unit. Câu ví dụ lớp 7 được biên soạn bổ sung; các lớp mới chưa có câu ví dụ.</p></div><div><b>Tiếng Hoa</b><p class="small muted">Chữ giản thể, pinyin và nghĩa tiếng Việt. HSK 5 · Luyện chuyên sâu đã có 81 Unit từ vựng của sách 词汇精讲精练; các sách còn lại đang xử lý. Hán ngữ gồm 6 quyển, Công sở gồm 22 bài; từ vựng chia theo bài, có trang nguồn và giọng đọc ngoại tuyến. Các mục mới chưa có câu ví dụ. Boya có nhóm riêng gồm Sơ cấp, Trước trung cấp và Cao cấp, mỗi bộ hai tập; từ vựng chia theo bài và lưu tiến độ riêng. Cao cấp tập 2 có dữ liệu một phần do PDF hỏng chữ. HSK 3.0 có nhóm riêng gồm cấp 1, 2, 3 và hai tập cấp 4 theo New HSK Course; tiến độ được lưu riêng với bộ sách đang có. Từ và câu nguồn được đối chiếu với 13 PDF đề HSK 4 đã cung cấp; đây không phải danh sách đầy đủ mọi từ HSK 4. Giáo trình HSK 2 và HSK 3 có từ vựng theo từng bài, kèm pinyin và trang nguồn. Giáo trình HSK 4.1 và 4.2 được chia thành 20 bài theo sách. Khẩu ngữ gồm Nhập môn và Cơ sở (mỗi bộ hai tập), Trung cấp và Nâng cao (提高篇), có từ vựng và mẫu câu giao tiếp theo từng bài. HSK 5.1, 5.2, 6.1 và 6.2 được chia theo từng bài giáo trình, có câu ví dụ trích từ sách và trang nguồn.</p></div><div><b>Giọng đọc ngoại tuyến</b><p class="small muted">Âm thanh tổng hợp cho từng từ được đóng gói sẵn. Không cần tải giọng đọc, không cần tài khoản hay kết nối mạng. Câu ví dụ của các bộ HSK hiện hiển thị bằng chữ. Mẫu câu trong mục Khẩu ngữ có giọng đọc riêng.</p></div></div>`;}
-function render(){applyTheme();let body;switch(page){case'home':body=home();break;case'library':body=library();break;case'lesson':body=lessonPage();break;case'words':body=wordsPage();break;case'mistakes':body=mistakesPage();break;case'detail':body=detailPage();break;case'quiz-menu':body=quizMenu();break;case'study':body=studyPage();break;case'stats':body=statsPage();break;case'settings':body=settingsPage();break;default:page='home';body=home();}
- $('#app').innerHTML=`<main class="screen ${page==='home'?'home-screen':''} ${lang==='zh'&&page!=='home'?'zh-tone':''} ${page==='study'?'study-screen':''}">${body}</main>${['study','detail','quiz-menu'].includes(page)?'':nav()}`;
+function settingsPage(){return `<div class="page-head"><div class="eyebrow">Theo cách của bạn</div><h1>Cài đặt</h1><p>Một không gian học thoải mái và riêng tư.</p></div><div class="card"><div class="setting-row"><div><b>Giao diện tối</b><p>Dịu mắt khi học buổi tối</p></div><button class="toggle ${state.settings.dark?'on':''}" data-action="dark" aria-label="Giao diện tối" aria-pressed="${state.settings.dark}"><span></span></button></div><div class="setting-row"><div><b>Đọc chậm</b><p>Giảm tốc độ, giữ nguyên cao độ giọng</p></div><button class="toggle ${state.settings.slow?'on':''}" data-action="slow" aria-label="Đọc chậm" aria-pressed="${state.settings.slow}"><span></span></button></div><div class="setting-row"><div><b>Mục tiêu mỗi ngày</b><p>Số lượt ôn từ vựng</p></div><select id="daily-goal" aria-label="Mục tiêu mỗi ngày">${[5,10,15,20,30].map(n=>`<option value="${n}" ${state.settings.goal===n?'selected':''}>${n} lượt</option>`).join('')}</select></div></div><div class="section-head"><h2>Sao lưu tiến độ</h2></div><div class="stack"><button class="secondary" data-action="export">${icon('download')}Xuất bản sao lưu</button><button class="secondary" data-action="import">${icon('upload')}Khôi phục từ bản sao lưu</button></div><div class="notice">Bản sao lưu gồm tiến độ, từ đã lưu, lịch sử trả lời sai và cài đặt. Khôi phục sẽ thay thế tiến độ hiện tại sau khi bạn xác nhận. Nên sao lưu trước khi đổi điện thoại hoặc gỡ app.</div><div class="section-head"><h2>Về Lingo</h2><span>Phiên bản 1.14.0</span></div><div class="card stack"><div><b>Tiếng Anh</b><p class="small muted">Từ trọng tâm theo Glossary của sách Global Success lớp 6, 7, 8 và 9. Lớp 6 gộp hai tập thành 12 Unit. Câu ví dụ lớp 7 được biên soạn bổ sung; các lớp mới chưa có câu ví dụ.</p></div><div><b>Tiếng Hoa</b><p class="small muted">Chữ giản thể, pinyin và nghĩa tiếng Việt. HSK 5 · Luyện chuyên sâu đã có 81 Unit từ vựng của sách 词汇精讲精练; các sách còn lại đang xử lý. Hán ngữ gồm 6 quyển, Công sở gồm 22 bài; từ vựng chia theo bài, có trang nguồn và giọng đọc ngoại tuyến. Các mục mới chưa có câu ví dụ. Boya có nhóm riêng gồm Sơ cấp, Trước trung cấp và Cao cấp, mỗi bộ hai tập; từ vựng chia theo bài và lưu tiến độ riêng. Cao cấp tập 2 có dữ liệu một phần do PDF hỏng chữ. HSK 3.0 có nhóm riêng gồm cấp 1, 2, 3 và hai tập cấp 4 theo New HSK Course; tiến độ được lưu riêng với bộ sách đang có. Từ và câu nguồn được đối chiếu với 13 PDF đề HSK 4 đã cung cấp; đây không phải danh sách đầy đủ mọi từ HSK 4. Giáo trình HSK 2 và HSK 3 có từ vựng theo từng bài, kèm pinyin và trang nguồn. Giáo trình HSK 4.1 và 4.2 được chia thành 20 bài theo sách. Khẩu ngữ gồm Nhập môn và Cơ sở (mỗi bộ hai tập), Trung cấp và Nâng cao (提高篇), có từ vựng và mẫu câu giao tiếp theo từng bài. HSK 5.1, 5.2, 6.1 và 6.2 được chia theo từng bài giáo trình, có câu ví dụ trích từ sách và trang nguồn.</p></div><div><b>Giọng đọc ngoại tuyến</b><p class="small muted">Âm thanh tổng hợp cho từng từ được đóng gói sẵn. Không cần tải giọng đọc, không cần tài khoản hay kết nối mạng. Câu ví dụ của các bộ HSK hiện hiển thị bằng chữ. Mẫu câu trong mục Khẩu ngữ có giọng đọc riêng.</p></div></div>`;}
+function render(){applyTheme();let body;switch(page){case'home':body=home();break;case'library':body=library();break;case'pinyin':body=pinyinPage();break;case'pinyin-quiz':body=pinyinQuiz();break;case'lesson':body=lessonPage();break;case'words':body=wordsPage();break;case'mistakes':body=mistakesPage();break;case'detail':body=detailPage();break;case'quiz-menu':body=quizMenu();break;case'study':body=studyPage();break;case'stats':body=statsPage();break;case'settings':body=settingsPage();break;default:page='home';body=home();}
+ $('#app').innerHTML=`<main class="screen ${page==='home'?'home-screen':''} ${lang==='zh'&&page!=='home'?'zh-tone':''} ${page==='study'?'study-screen':''}">${body}</main>${['study','detail','quiz-menu','pinyin-quiz'].includes(page)?'':nav()}`;
  window.scrollTo(0,0);
 }
 function openLesson(id){const l=LESSONS.find(x=>x.id===id);if(!l)return;lessonId=id;spokenSection='vocabulary';lang=l.lang;if(lang==='en'){enGrade=englishGrade(l);state.lastCourses[courseKey()]=id;}if(lang==='zh'){hskLevel=l.level||4;selectItemBook(l);state.lastCourses[courseKey()]=id;}state.last[lang]=id;save();page='lesson';render();}
-function back(){if(page==='home')return false;if(page==='study'){if(study.index<study.queue.length&&!confirm('Thoát lượt học? Tiến độ các từ đã trả lời vẫn được lưu.'))return true;stopAudio();page=study.context;study=null;}else if(page==='detail')page=lastDetail;else if(page==='quiz-menu')page='lesson';else if(page==='lesson')page='library';else page='home';render();return true;}
+function back(){if(page==='home')return false;if(page==='pinyin-quiz'){stopAudio();pinyinRound=null;page='pinyin';}else if(page==='pinyin'){stopAudio();page='library';}else if(page==='study'){if(study.index<study.queue.length&&!confirm('Thoát lượt học? Tiến độ các từ đã trả lời vẫn được lưu.'))return true;stopAudio();page=study.context;study=null;}else if(page==='detail')page=lastDetail;else if(page==='quiz-menu')page='lesson';else if(page==='lesson')page='library';else page='home';render();return true;}
 window.handleBack=back;
 function backup(){return JSON.stringify({...state,app:'Lingo',exportedAt:new Date().toISOString()},null,2);}
 window.receiveBackup=raw=>{try{const proposed=validateState(JSON.parse(raw));if(!confirm('Khôi phục bản sao lưu và thay thế tiến độ hiện tại?'))return;state=proposed;clearMistakeSelection();save();render();toast('Đã khôi phục tiến độ.');}catch(e){toast('Bản sao lưu không hợp lệ hoặc không tương thích.');}};
 document.addEventListener('click',e=>{
  const el=e.target.closest('[data-action]');if(!el||el.disabled)return;const a=el.dataset.action;
  switch(a){
+ case'open-pinyin':pinyinTab='initial';page='pinyin';render();break;
+ case'pinyin-tab':stopAudio();pinyinTab=el.dataset.tab;renderKeepScroll();break;
+ case'pinyin-start':startPinyinRound(shuffle(PINYIN_PAIRS).map(options => ({
+  options:shuffle(options), target:shuffle(options)[0]
+ })));break;
+ case'pinyin-answer':{
+  const question=pinyinRound?.questions[pinyinRound.index];
+  if(!question||pinyinRound.choice||!question.options.some(sample=>sample.id===el.dataset.id))break;
+  pinyinRound.choice=el.dataset.id;
+  if(pinyinRound.choice!==question.target.id)pinyinRound.wrong.push(question);
+  renderKeepScroll();
+  break;
+ }
+ case'pinyin-next':
+  if(!pinyinRound?.choice)break;
+  stopAudio();pinyinRound.index++;pinyinRound.choice=null;render();break;
+ case'pinyin-retry':
+  if(pinyinRound?.wrong.length){
+   stopAudio();
+   startPinyinRound(shuffle(pinyinRound.wrong).map(question=>({...question,options:shuffle(question.options)})));
+  }
+  break;
  case'nav':stopAudio();page=el.dataset.page;search='';render();break;
  case'open-language':lang=el.dataset.lang;section='units';if(lang==='en'&&state.last[lang])openLesson(state.last[lang]);else{page='library';render();}break;
  case'en-grade':{const grade=Number(el.dataset.grade);if(![6,7,8,9].includes(grade))break;enGrade=grade;clearMistakeSelection();search='';section='units';render();break;}
@@ -224,7 +315,8 @@ document.addEventListener('click',e=>{
 function normalizeAnswer(s){return s.normalize('NFKC').toLowerCase().replace(/[’‘]/g,"'").replace(/[.,!?。！？，；：;:“”"、…]/g,'').replace(/\s+/g,' ').trim();}
 function answerQuestion(id){if(!study||study.mode==='cards'||study.answered||study.index>=study.queue.length)return;const w=study.queue[study.index];study.choice=id;study.answered=true;if(id===w.id)study.correct++;else{if(!study.wrongIds.includes(w.id))study.wrongIds.push(w.id);recordWrong(w.id,study.mode);}markRated(w.id,id===w.id?'good':'again');render();}
 document.addEventListener('input',e=>{if(e.target.id==='mistake-search'){const position=e.target.selectionStart;mistakeSearch=e.target.value;clearMistakeSelection();const scroll=window.scrollY;render();const field=$('#mistake-search');field.focus();field.setSelectionRange(position,position);window.scrollTo(0,scroll);return;}if(e.target.id==='search'){const position=e.target.selectionStart;search=e.target.value;const scroll=window.scrollY;render();const field=$('#search');field.focus();field.setSelectionRange(position,position);window.scrollTo(0,scroll);}});
-document.addEventListener('change',e=>{if(e.target.dataset.action==='select-mistake'){const id=e.target.dataset.id;if(visibleMistakes().some(w=>w.id===id)&&mistakeStatus==='active')mistakeSelection=e.target.checked?[...new Set([...mistakeSelection,id])]:mistakeSelection.filter(x=>x!==id);renderKeepScroll();return;}if(e.target.id==='mistake-mode'){mistakeMode=e.target.value;return;}if(e.target.id==='daily-goal'){state.settings.goal=Number(e.target.value);save();toast('Đã cập nhật mục tiêu.');}if(e.target.id==='backup-file'&&e.target.files[0]){const f=e.target.files[0];if(f.size>5*1024*1024){toast('Bản sao lưu quá lớn.');return;}f.text().then(window.receiveBackup);e.target.value='';}});
+document.addEventListener('change',e=>{
+ if(e.target.id==='pinyin-initial'){stopAudio();pinyinInitial=e.target.value;renderKeepScroll();return;}if(e.target.dataset.action==='select-mistake'){const id=e.target.dataset.id;if(visibleMistakes().some(w=>w.id===id)&&mistakeStatus==='active')mistakeSelection=e.target.checked?[...new Set([...mistakeSelection,id])]:mistakeSelection.filter(x=>x!==id);renderKeepScroll();return;}if(e.target.id==='mistake-mode'){mistakeMode=e.target.value;return;}if(e.target.id==='daily-goal'){state.settings.goal=Number(e.target.value);save();toast('Đã cập nhật mục tiêu.');}if(e.target.id==='backup-file'&&e.target.files[0]){const f=e.target.files[0];if(f.size>5*1024*1024){toast('Bản sao lưu quá lớn.');return;}f.text().then(window.receiveBackup);e.target.value='';}});
 document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.id==='typed-answer'&&!study.answered){$('[data-action="check-typing"]').click();}});
 window.nativeReady=()=>{readState();render();};
 readState();render();
