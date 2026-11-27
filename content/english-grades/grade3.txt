@@ -1,0 +1,43 @@
+@a|SGK tập 1|SGK_Tiếng_Anh_3_Tập_1_Chương_trình_mới_240668052fd09c8d4b9e348cf1774e03.pdf
+@b|SGK tập 2|thuvienhoclieu_com_SGK_Tieng_anh_3_Global_Success_Tap_2_e39b7ad.pdf
+@w|SBT|thuvienhoclieu_com_SBT_Tieng_anh_3_Global_Success_c600d5f1ffab1.pdf
+1|Hello|a5
+bye=tạm biệt; fine=khỏe; goodbye=chào tạm biệt; hello=xin chào; hi=chào; how=như thế nào; I=tôi; thank you=cảm ơn; you=bạn; class=lớp học@w7; school=trường học@w7
+2|Our names|a5
+how=như thế nào; how old=bao nhiêu tuổi; my=của tôi; name=tên; old=có tuổi; what=gì; your=của bạn
+3|Our friends|a5
+friend=bạn; it=nó, cái đó; Mr=ông, thầy; Ms=bà, cô; no=không; teacher=giáo viên; that=đó, kia; this=đây; yes=vâng, có
+4|Our bodies|a5
+ear=tai; eye=mắt; face=khuôn mặt; hair=tóc; hand=bàn tay; mouth=miệng; nose=mũi; open=mở, há; touch=chạm vào
+5|My hobbies|a5
+cooking=nấu ăn; dancing=nhảy múa; drawing=vẽ; painting=vẽ tranh bằng màu; running=chạy; singing=hát; swimming=bơi; walking=đi bộ
+6|Our school|a6
+art room=phòng mỹ thuật; classroom=lớp học; computer room=phòng tin học; gym=phòng thể chất; library=thư viện; music room=phòng âm nhạc; playground=sân chơi; school=trường học
+7|Classroom instructions|a6
+close=đóng; come in=đi vào; go out=đi ra; open=mở; please=làm ơn; sit down=ngồi xuống; speak=nói; stand up=đứng lên
+8|My school things|a6
+book=quyển sách; eraser=cục tẩy; notebook=vở; pen=bút mực; pencil=bút chì; pencil case=hộp bút; ruler=thước kẻ; school bag=cặp sách
+9|Colours|a6
+black=màu đen; blue=màu xanh dương; brown=màu nâu; colour=màu sắc; green=màu xanh lá; orange=màu cam; red=màu đỏ; they=họ, chúng; white=màu trắng; yellow=màu vàng
+10|Break time activities|a6
+break time=giờ ra chơi; chat=trò chuyện; do word puzzles=chơi trò ô chữ; play=chơi; badminton=cầu lông; basketball=bóng rổ; chess=cờ vua; football=bóng đá; table tennis=bóng bàn; volleyball=bóng chuyền
+11|My family|b4
+brother=anh hoặc em trai; father=bố; mother=mẹ; sister=chị hoặc em gái; sure=chắc chắn; eleven=mười một; twelve=mười hai; thirteen=mười ba; fourteen=mười bốn; fifteen=mười lăm; sixteen=mười sáu; seventeen=mười bảy; eighteen=mười tám; nineteen=mười chín; twenty=hai mươi
+12|Jobs|b4
+cook=đầu bếp; doctor=bác sĩ; driver=tài xế; farmer=nông dân; job=nghề nghiệp; nurse=y tá; singer=ca sĩ; teacher=giáo viên; worker=công nhân
+13|My house|b4
+bathroom=phòng tắm; bedroom=phòng ngủ; chair=ghế; house=ngôi nhà; kitchen=nhà bếp; lamp=đèn; living room=phòng khách; table=cái bàn; here=ở đây; there=ở đó; in=ở trong; on=ở trên
+14|My bedroom|b4
+bed=giường; big=to; desk=bàn học; door=cửa ra vào; new=mới; old=cũ; room=căn phòng; small=nhỏ; window=cửa sổ
+15|At the dining table|b4
+bean=đậu; bread=bánh mì; chicken=thịt gà; egg=trứng; fish=cá; juice=nước ép; meat=thịt; milk=sữa; rice=cơm; water=nước
+16|My pets|b5
+bird=con chim; cat=con mèo; dog=con chó; goldfish=cá vàng; parrot=con vẹt; rabbit=con thỏ; many=nhiều; some=một vài
+17|Our toys|b5
+bus=xe buýt; car=ô tô; kite=cái diều; plane=máy bay; ship=tàu thủy; teddy bear=gấu bông; toy=đồ chơi; train=tàu hỏa; truck=xe tải
+18|Playing and doing|b5
+dancing=nhảy múa; drawing a picture=vẽ tranh; listening to music=nghe nhạc; playing basketball=chơi bóng rổ; reading=đọc sách; singing=hát; watching TV=xem ti vi; writing=viết
+19|Outdoor activities|b5
+cycling=đạp xe; flying a kite=thả diều; painting=vẽ tranh bằng màu; playing badminton=chơi cầu lông; running=chạy; skating=trượt pa-tanh; skipping=nhảy dây; walking=đi bộ; playing volleyball=chơi bóng chuyền@w121
+20|At the zoo|b5
+climbing=leo trèo; counting=đếm; elephant=con voi; horse=con ngựa; monkey=con khỉ; peacock=con công; swinging=đu đưa; tiger=con hổ; zoo=vườn thú@w122; parrot=con vẹt@w122

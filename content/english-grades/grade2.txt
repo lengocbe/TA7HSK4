@@ -1,0 +1,34 @@
+@a|SGK|Sách Tiếng Anh lớp 2 - Global Success.pdf
+@w|SBT|thuvienhoclieu.com-SBT-Tieng-anh-2-Global-Success.pdf
+1|At my birthday party|a5
+pasta=mì ống; popcorn=bỏng ngô; pizza=bánh pizza; yummy=ngon@w5
+2|In the backyard|a5
+kite=cái diều; bike=xe đạp; kitten=mèo con; ride a bike=đi xe đạp@w8; fly a kite=thả diều@w8
+3|At the seaside|a5
+sail=cánh buồm; sand=cát; sea=biển
+4|In the countryside|a5
+rainbow=cầu vồng; river=dòng sông; road=con đường
+5|In the classroom|a5
+question=câu hỏi; square=hình vuông; quiz=câu đố
+6|On the farm|a5
+box=cái hộp; fox=con cáo; ox=con bò đực
+7|In the kitchen|a5
+juice=nước ép; jelly=thạch; jam=mứt
+8|In the village|a5
+village=ngôi làng; van=xe tải nhỏ; volleyball=bóng chuyền
+9|In the grocery store|a6
+yogurt=sữa chua; yam=củ khoai; yo-yo=đồ chơi yo-yo
+10|At the zoo|a6
+zoo=vườn thú; zebu=bò u; zebra=ngựa vằn
+11|In the playground|a6
+slide=trượt@a76; ride=đi xe@a75; drive=lái xe@a75
+12|At the café|a6
+grape=quả nho@a75; cake=bánh ngọt; table=cái bàn
+13|In the maths class|a6
+eleven=mười một; twelve=mười hai@a76; thirteen=mười ba; fourteen=mười bốn; fifteen=mười lăm
+14|At home|a6
+brother=anh hoặc em trai; sister=chị hoặc em gái; grandmother=bà; sixteen=mười sáu@a76; seventeen=mười bảy@a76; eighteen=mười tám@a75; nineteen=mười chín@a75; twenty=hai mươi@a76
+15|In the clothes shop|a6
+shirt=áo sơ mi; shoes=đôi giày; shorts=quần soóc
+16|At the campsite|a6
+tent=cái lều; teapot=ấm pha trà; blanket=cái chăn; near=gần@a75

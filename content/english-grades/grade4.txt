@@ -1,0 +1,43 @@
+@a|SGK tập 1|Sách_Tiếng_anh_4_Global_success_Sách_học_sinh_Tập_1_894eceb7d88.pdf
+@b|SGK tập 2|thuvienhoclieu_com_SGK_Tieng_anh_4_Global_Success_Tap_2_58d5163.pdf
+@w|SBT|thuvienhoclieu_com_SBT_Tieng_anh_4_Global_Success_1aa55cd7e823a.pdf
+1|My friends|a6
+America=nước Mỹ; Australia=Úc; Britain=Anh; Japan=Nhật Bản; Malaysia=Ma-lai-xi-a; Singapore=Xin-ga-po; Thailand=Thái Lan; Viet Nam=Việt Nam; age=tuổi@w8; country=đất nước@w8
+2|Time and daily routines|a6
+at=vào lúc; fifteen=mười lăm; forty-five=bốn mươi lăm; o'clock=giờ đúng; thirty=ba mươi; get up=thức dậy; go to bed=đi ngủ; go to school=đi học; have breakfast=ăn sáng
+3|My week|a6
+Monday=thứ Hai; Tuesday=thứ Ba; Wednesday=thứ Tư; Thursday=thứ Năm; Friday=thứ Sáu; Saturday=thứ Bảy; Sunday=Chủ nhật; do housework=làm việc nhà; listen to music=nghe nhạc; study at school=học ở trường
+4|My birthday party|a6
+April=tháng Tư; February=tháng Hai; January=tháng Một; March=tháng Ba; May=tháng Năm; birthday=sinh nhật; chips=khoai tây chiên; grapes=nho; jam=mứt; juice=nước ép; lemonade=nước chanh; party=bữa tiệc; water=nước
+5|Things we can do|a6
+can=có thể; cook=nấu ăn; draw=vẽ; play the guitar=chơi đàn ghi-ta; play the piano=chơi đàn piano; ride a bike=đi xe đạp; ride a horse=cưỡi ngựa; roller skate=trượt pa-tanh; swim=bơi; but=nhưng
+6|Our school facilities|a7
+city=thành phố; mountains=vùng núi; town=thị trấn; village=làng; building=tòa nhà; computer room=phòng tin học; garden=vườn; playground=sân chơi
+7|Our timetables|a7
+art=mỹ thuật; English=tiếng Anh; history and geography=lịch sử và địa lý; maths=toán; music=âm nhạc; science=khoa học; Vietnamese=tiếng Việt
+8|My favourite subjects|a7
+IT=tin học; PE=giáo dục thể chất; English teacher=giáo viên tiếng Anh; painter=họa sĩ; maths teacher=giáo viên toán; because=bởi vì; why=tại sao
+9|Our sports day|a7
+December=tháng Mười Hai; June=tháng Sáu; July=tháng Bảy; November=tháng Mười Một; October=tháng Mười; September=tháng Chín; sports day=ngày hội thể thao
+10|Our summer holidays|a7
+beach=bãi biển; campsite=địa điểm cắm trại; countryside=vùng nông thôn; Bangkok=Băng Cốc; London=Luân Đôn; Sydney=Xít-ni; Tokyo=Tô-ky-ô; last=vừa qua; yesterday=hôm qua
+11|My home|b6
+road=con đường; street=phố; big=to; busy=nhộn nhịp; live=sống; noisy=ồn ào; quiet=yên tĩnh
+12|Jobs|b6
+actor=diễn viên; farmer=nông dân; nurse=y tá; office worker=nhân viên văn phòng; policeman=cảnh sát; factory=nhà máy; farm=nông trại; hospital=bệnh viện; nursing home=viện dưỡng lão; work=làm việc
+13|Appearance|b6
+big=to; short=thấp, ngắn; slim=thon thả; tall=cao; eyes=mắt; face=khuôn mặt; hair=tóc; long=dài; round=tròn
+14|Daily activities|b6
+at noon=vào buổi trưa; in the afternoon=vào buổi chiều; in the evening=vào buổi tối; in the morning=vào buổi sáng; clean the floor=lau sàn; help with the cooking=phụ nấu ăn; wash the clothes=giặt quần áo; wash the dishes=rửa bát đĩa; watch TV=xem ti vi
+15|My family's weekends|b6
+cinema=rạp chiếu phim; shopping centre=trung tâm mua sắm; sports centre=trung tâm thể thao; swimming pool=bể bơi; cook meals=nấu các bữa ăn; do yoga=tập yoga; play tennis=chơi quần vợt; watch films=xem phim
+16|Weather|b7
+cloudy=có mây; rainy=có mưa; sunny=có nắng; weather=thời tiết; windy=có gió; bakery=tiệm bánh; bookshop=hiệu sách; food stall=quầy đồ ăn; water park=công viên nước
+17|In the city|b7
+get to=đến; go straight=đi thẳng; left=bên trái; right=bên phải; stop=dừng lại; turn=rẽ, xoay; turn left=rẽ trái; turn right=rẽ phải; turn round=quay lại
+18|At the shopping centre|b7
+behind=phía sau; between=ở giữa; near=gần; opposite=đối diện; gift shop=cửa hàng quà tặng; skirt=chân váy; T-shirt=áo thun; dong=đồng (đơn vị tiền); thousand=một nghìn
+19|The animal world|b7
+crocodile=cá sấu; giraffe=hươu cao cổ; hippo=hà mã; lion=sư tử; dance beautifully=nhảy đẹp; roar loudly=gầm to; run quickly=chạy nhanh; sing merrily=hát vui vẻ
+20|At summer camp|b7
+building a campfire=nhóm lửa trại; dancing around the campfire=nhảy quanh lửa trại; playing card games=chơi bài; playing tug of war=chơi kéo co; putting up a tent=dựng lều; singing songs=hát; taking a photo=chụp ảnh; telling a story=kể chuyện; campfire=lửa trại@w98

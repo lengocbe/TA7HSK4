@@ -1,0 +1,34 @@
+@a|SGK|Tieng_Anh_1_Global_Success_Sach_Hoc_Sinh_b1c517ec_3afa_4af9_a169.pdf
+@w|SBT|thuvienhoclieu.com-SBT-Tieng-anh-1-Global-Success.pdf
+1|In the school playground|a5
+ball=quả bóng; bike=xe đạp; book=quyển sách; hi=chào@w6; bye=tạm biệt@w6
+2|In the dining room|a5
+cake=bánh ngọt; car=ô tô; cat=con mèo; cup=cái chén
+3|At the street market|a5
+apple=quả táo; bag=cái túi; can=lon đồ uống; hat=cái mũ
+4|In the bedroom|a5
+desk=bàn học; dog=con chó; door=cửa ra vào; duck=con vịt
+5|At the fish and chip shop|a5
+chicken=thịt gà; chips=khoai tây chiên; fish=cá; milk=sữa; fish and chips=cá tẩm bột chiên ăn với khoai tây chiên@a75
+6|In the classroom|a5
+bell=cái chuông; pen=bút mực; pencil=bút chì; red=màu đỏ
+7|In the garden|a5
+garden=khu vườn; gate=cổng; girl=cô bé; goat=con dê
+8|In the park|a5
+hair=tóc; hand=bàn tay; head=đầu; horse=con ngựa
+9|In the shop|a6
+clock=đồng hồ; lock=ổ khóa; mop=cây lau nhà; pot=cái nồi; one=một@a76; two=hai@a76; three=ba@a76; four=bốn@a75; five=năm@a75
+10|At the zoo|a6
+mango=quả xoài; monkey=con khỉ; mother=mẹ; mouse=con chuột
+11|At the bus stop|a6
+bus=xe buýt; run=chạy; sun=mặt trời; truck=xe tải; running=đang chạy@w59
+12|At the lake|a6
+lake=hồ nước; leaf=lá cây; lemon=quả chanh
+13|In the school canteen|a6
+banana=quả chuối; noodles=mì; nut=hạt lạc
+14|In the toy shop|a6
+teddy bear=gấu bông; tiger=con hổ; top=con quay; turtle=con rùa
+15|At the football match|a6
+face=khuôn mặt; father=bố; foot=bàn chân; football=quả bóng đá
+16|At home|a6
+wash=lau, rửa; water=nước; window=cửa sổ; six=sáu@a76; seven=bảy@a76; eight=tám@a75; nine=chín@a76; ten=mười@a76

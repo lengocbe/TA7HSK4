@@ -1,0 +1,43 @@
+@a|SGK tập 1|thuvienhoclieu_com_SGK_Tieng_anh_5_Global_Success_Tap_1_e0ebfea.pdf
+@b|SGK tập 2|thuvienhoclieu_com_SGK_Tieng_anh_5_Global_Success_Tap_2_d222d99.pdf
+@w|SBT|Sách_bài_tập_Tiếng_anh_5_Global_success_fc5194511197465cd4fd06c68238574f.pdf
+1|All about me!|a6
+city=thành phố; class=lớp học; countryside=nông thôn; dolphin=cá heo; pink=màu hồng; sandwich=bánh mì kẹp; table tennis=bóng bàn; favourite=yêu thích@w5; yourself=bản thân bạn@w5; hobby=sở thích@w6; penfriend=bạn qua thư@w7
+2|Our homes|a6
+building=tòa nhà; flat=căn hộ; house=ngôi nhà; tower=tháp; address=địa chỉ; twenty-three=hai mươi ba; thirty-eight=ba mươi tám; ninety-three=chín mươi ba; one hundred and sixteen=một trăm mười sáu; ninety-five=chín mươi lăm@w8
+3|My foreign friends|a6
+American=người Mỹ, thuộc Mỹ; Australian=người Úc, thuộc Úc; Japanese=người Nhật, thuộc Nhật; Malaysian=người Ma-lai-xi-a, thuộc Ma-lai-xi-a; active=năng động; clever=thông minh; friendly=thân thiện; helpful=hay giúp đỡ
+4|Our free-time activities|a6
+go for a walk=đi dạo; play the violin=chơi đàn vĩ cầm; surf the Internet=lướt mạng; water the flowers=tưới hoa; always=luôn luôn; often=thường xuyên; sometimes=thỉnh thoảng; usually=thường
+5|My future job|a6
+firefighter=lính cứu hỏa; gardener=người làm vườn; reporter=phóng viên; writer=nhà văn; grow flowers=trồng hoa; report the news=đưa tin; teach children=dạy trẻ em; write stories=viết truyện
+6|Our school rooms|a7
+first floor=tầng một; ground floor=tầng trệt; second floor=tầng hai; third floor=tầng ba; go along=đi dọc theo; go downstairs=đi xuống cầu thang; go past=đi qua; go upstairs=đi lên cầu thang
+7|Our favourite school activities|a7
+do projects=làm dự án; play games=chơi trò chơi; read books=đọc sách; solve maths problems=giải bài toán; difficult=khó; easy=dễ; fun=vui; good for group work=tốt cho việc làm nhóm; useful=hữu ích; interesting=thú vị
+8|In our classroom|a7
+above=ở phía trên; beside=ở bên cạnh; in front of=ở phía trước; under=ở bên dưới; crayon=bút sáp màu; glue stick=keo dán dạng thỏi; pencil sharpener=gọt bút chì; set square=thước ê-ke
+9|Our outdoor activities|a7
+aquarium=thủy cung; campsite=địa điểm cắm trại; funfair=hội chợ có trò chơi; theatre=nhà hát; dance around the campfire=nhảy quanh lửa trại; listen to music=nghe nhạc; play chess=chơi cờ vua; watch the fish=ngắm cá
+10|Our school trip|a7
+Ba Na Hills=Bà Nà Hills; Bai Dinh Pagoda=chùa Bái Đính; Hoan Kiem Lake=hồ Hoàn Kiếm; Suoi Tien Theme Park=công viên giải trí Suối Tiên; plant trees=trồng cây; play games=chơi trò chơi; visit the old buildings=tham quan các tòa nhà cổ; walk around the lake=đi bộ quanh hồ
+11|Family time|b5
+buy souvenirs=mua quà lưu niệm; collect seashells=nhặt vỏ sò; eat seafood=ăn hải sản; see some interesting places=tham quan một số nơi thú vị; take a boat trip around the bay=đi thuyền quanh vịnh; walk on the beach=đi bộ trên bãi biển
+12|Our Tet holiday|b5
+buy roses=mua hoa hồng; buy a branch of peach blossoms=mua một cành hoa đào; decorate the house=trang trí nhà cửa; do the shopping=đi mua sắm; make bánh chưng=gói bánh chưng; make spring rolls=làm nem cuốn; fireworks show=màn bắn pháo hoa; flower festival=lễ hội hoa; New Year party=tiệc năm mới
+13|Our special days|b5
+Children's Day=Ngày Quốc tế Thiếu nhi; Sports Day=Ngày hội Thể thao; Teachers' Day=Ngày Nhà giáo; Mid-Autumn Festival=Tết Trung thu; apple juice=nước ép táo; burger=bánh mì kẹp thịt; milk tea=trà sữa; pizza=bánh pizza
+14|Staying healthy|b5
+do morning exercise=tập thể dục buổi sáng; do yoga=tập yoga; drink fresh juice=uống nước ép tươi; eat healthy food=ăn thức ăn lành mạnh; eat vegetables=ăn rau; play sports=chơi thể thao; every day=mỗi ngày; once a week=mỗi tuần một lần; three times a week=mỗi tuần ba lần; twice a week=mỗi tuần hai lần
+15|Our health|b5
+headache=đau đầu; sore throat=đau họng; stomach ache=đau bụng; toothache=đau răng; drink warm water=uống nước ấm; go to the dentist=đi khám nha sĩ; have a rest=nghỉ ngơi; take some medicine=uống thuốc
+16|Seasons and the weather|b6
+autumn=mùa thu; spring=mùa xuân; summer=mùa hè; winter=mùa đông; cold=lạnh; cool=mát; hot=nóng; warm=ấm; blouse=áo kiểu nữ; jeans=quần bò; jumper=áo len chui đầu; trousers=quần dài
+17|Stories for children|b6
+ant=con kiến; crow=con quạ; dwarf=chú lùn; fox=con cáo; grasshopper=châu chấu; hare=thỏ rừng; Snow White=Bạch Tuyết; tortoise=rùa cạn; cook well=nấu ăn giỏi; run fast=chạy nhanh; sing beautifully=hát hay; work hard=làm việc chăm chỉ
+18|Means of transport|b6
+Dragon Bridge=cầu Rồng; Ha Noi Opera House=Nhà hát Lớn Hà Nội; Ho Chi Minh City Museum=Bảo tàng Thành phố Hồ Chí Minh; Ngo Mon Square=quảng trường Ngọ Môn; by bicycle=bằng xe đạp; by bus=bằng xe buýt; by taxi=bằng taxi; on foot=đi bộ
+19|Places of interest|b6
+beautiful=đẹp; exciting=hào hứng, thú vị; fantastic=tuyệt vời; peaceful=yên bình; kilometre=ki-lô-mét; twenty-nine=hai mươi chín; forty=bốn mươi; one hundred=một trăm; one hundred and twenty-nine=một trăm hai mươi chín
+20|Our summer holidays|b6
+Dam Sen Aquarium=thủy cung Đầm Sen; Huong River=sông Hương; Phong Nha Cave=động Phong Nha; Phu Quoc Island=đảo Phú Quốc; go camping=đi cắm trại; join a music club=tham gia câu lạc bộ âm nhạc; practise swimming=luyện bơi; visit an eco-farm=tham quan trang trại sinh thái
