@@ -1,0 +1,256 @@
+@1|128
+antibiotic|n|thuốc kháng sinh
+bacteria|n|vi khuẩn
+balanced|adj|cân đối, cân bằng
+cut down on|v|cắt giảm
+diameter|n|đường kính
+disease|n|bệnh
+energy|n|năng lượng
+examine|v|kiểm tra, khám sức khỏe
+fitness|n|sự khỏe khoắn
+food poisoning|n|ngộ độc thức ăn
+germ|n|vi trùng
+give up|v|từ bỏ
+illness|n|sự ốm đau
+infection|n|sự lây nhiễm
+ingredient|n|thành phần, nguyên liệu
+life expectancy|n|tuổi thọ
+muscle|n|cơ bắp
+nutrient|n|chất dinh dưỡng
+organism|n|sinh vật, thực thể sống
+press-up|n|động tác chống đẩy
+properly|adv|một cách điều độ, hợp lí
+recipe|n|công thức nấu ăn
+regular|adj|đều đặn, thường xuyên
+spread|n|sự lây lan
+star jump|n|động tác nhảy dang tay chân
+strength|n|sức mạnh
+suffer|v|chịu đựng
+treatment|n|cách điều trị
+tuberculosis|n|bệnh lao phổi
+virus|n|vi-rút
+work out|v|tập thể dục
+@2|129
+adapt|v|thích nghi, thay đổi cho phù hợp
+argument|n|tranh luận, tranh cãi
+characteristic|n|đặc tính, đặc điểm
+conflict|n|sự xung đột, va chạm
+curious|adj|tò mò, muốn tìm hiểu
+digital native|n|người sinh ra trong thời đại công nghệ và Internet
+experience|n, v|trải nghiệm; trải qua
+extended family|n|gia đình đa thế hệ, đại gia đình
+freedom|n|sự tự do
+generation gap|n|khoảng cách giữa các thế hệ
+hire|v|thuê nhân công, thuê người làm
+honesty|n|tính trung thực, chân thật
+individualism|n|chủ nghĩa cá nhân
+influence|v|gây ảnh hưởng
+limit|v|giới hạn, hạn chế
+nuclear family|n|gia đình hạt nhân, gia đình nhỏ
+screen time|n|thời gian sử dụng thiết bị điện tử
+social media|n|phương tiện truyền thông mạng xã hội
+value|n, v|giá trị; coi trọng
+view|n|quan điểm
+@3|129
+article|n|bài báo
+card reader|n|thiết bị đọc thẻ
+city dweller|n|người dân thành phố
+cycle path|n|làn đường dành cho xe đạp
+@3|130
+efficiently|adv|có hiệu quả
+high-rise|adj|cao tầng, có nhiều tầng
+infrastructure|n|cơ sở hạ tầng
+interact|v|tương tác
+liveable|adj|đáng sống
+neighbourhood|n|khu dân cư
+operate|v|vận hành
+pedestrian|n|người đi bộ
+privacy|n|sự riêng tư
+roof garden|n|vườn trên sân thượng
+sense of community|n|ý thức cộng đồng
+sensor|n|cảm biến
+skyscraper|n|tòa nhà chọc trời
+smart city|n|thành phố thông minh
+sustainable|adj|bền vững
+urban centre|n|khu đô thị, trung tâm đô thị
+@4|130
+apply (for)|v|xin việc, ứng cử
+celebration|n|lễ kỉ niệm, lễ tổ chức
+community|n|cộng đồng
+compliment|n|lời khen
+contribution|n|sự đóng góp, cống hiến
+cultural exchange|n|sự trao đổi văn hóa
+current|adj|hiện tại, đương đại
+development|n|sự phát triển
+eye-opening|adj|mở mang tầm mắt
+honour|v|thể hiện sự kính trọng
+issue|n|vấn đề
+leadership skills|n|kĩ năng lãnh đạo
+live-stream|v|phát sóng trực tuyến
+politics|n|chính trị
+promote|v|thúc đẩy, khuyến mãi, quảng bá
+proposal|n|lời đề xuất, bản đề xuất
+propose|v|đề xuất
+@4|131
+qualify|v|đủ tiêu chuẩn, đủ khả năng
+region|n|vùng
+relation|n|mối quan hệ
+represent|v|đại diện, tượng trưng
+representative|n|người đại diện
+strengthen|v|tăng cường, đẩy mạnh
+support|v|hỗ trợ
+take part (in)|v|tham gia
+volunteer|v, n|tình nguyện; tình nguyện viên
+youth|n|tuổi trẻ
+@5|131
+atmosphere|n|khí quyển
+balance|n|sự cân bằng
+carbon dioxide|n|khí cacbonic (CO₂)
+coal|n|than đá
+consequence|n|hậu quả, kết quả
+cut down|v|chặt, đốn cây
+deforestation|n|sự phá rừng
+emission|n|sự phát thải
+environment|n|môi trường
+farming|n|nghề nông
+farmland|n|đất chăn nuôi, trồng trọt
+fossil fuel|n|nhiên liệu hóa thạch
+global warming|n|sự nóng lên toàn cầu
+heat-trapping|adj|giữ nhiệt
+human activity|n|hoạt động của con người
+impact|n|tác động, ảnh hưởng
+leaflet|n|tờ rơi
+methane|n|khí metan (CH₄)
+pollutant|n|chất gây ô nhiễm
+release|v|thoát ra, phát thải
+renewable|adj|tái tạo
+sea level|n|mực nước biển
+soil|n|đất trồng
+soot|n|bồ hóng, muội
+temperature|n|nhiệt độ
+waste|n|rác, chất thải
+@6|132
+ancient|adj|cổ kính
+appreciate|v|hiểu rõ giá trị, đánh giá cao
+citadel|n|thành trì
+complex|n|quần thể, tổ hợp
+crowdfunding|n|việc huy động vốn từ cộng đồng
+festive|adj|thuộc ngày lễ, có không khí lễ hội
+fine|n|tiền phạt
+folk|adj|thuộc về dân gian
+heritage|n|di sản
+historic|adj|quan trọng, có giá trị lịch sử
+historical|adj|thuộc về lịch sử, mang tính lịch sử
+imperial|adj|thuộc về hoàng tộc
+landscape|n|phong cảnh
+limestone|n|đá vôi
+monument|n|lăng mộ, đài kỉ niệm, công trình kiến trúc
+performing arts|n|nghệ thuật biểu diễn
+preserve|v|bảo tồn
+restore|v|khôi phục, sửa lại
+state|n|hiện trạng, tình trạng
+temple|n|đền, miếu
+trending|adj|theo xu hướng
+valley|n|thung lũng
+@7|132
+academic|adj|có tính chất học thuật, liên quan tới học tập
+apprenticeship|n|thời gian học nghề, học việc thực tế
+bachelor's degree|n|bằng cử nhân
+brochure|n|ấn phẩm quảng cáo, giới thiệu
+doctorate|n|bằng tiến sĩ
+@7|133
+entrance exam|n|kì thi đầu vào
+formal|adj|chính quy, có hệ thống
+graduation|n|sự tốt nghiệp, lễ tốt nghiệp
+higher education|n|giáo dục đại học
+institution|n|cơ sở, viện đào tạo
+manage|v|cố gắng làm được việc gì đó
+master's degree|n|bằng thạc sĩ
+mechanic|n|thợ cơ khí
+professional|adj|chuyên nghiệp, nhà nghề
+qualification|n|trình độ chuyên môn, văn bằng
+school-leaver|n|học sinh tốt nghiệp trung học phổ thông
+sixth-form college|n|trường dành cho học sinh 16–19 tuổi chuẩn bị vào đại học
+vocational school|n|trường dạy nghề
+@8|133
+achieve|v|đạt được, giành được
+carry out|v|tiến hành
+combine|v|kết hợp
+come up with|v|nghĩ ra, nảy ra
+confidence|n|sự tự tin
+confident|adj|tự tin
+deal with|v|giải quyết, đối phó
+decision-making skills|n|kĩ năng đưa ra quyết định
+get around|v|đi lại
+get into the habit of|v|tạo thói quen
+independence|n|sự độc lập
+independent|adj|độc lập, không lệ thuộc
+learner|n|người học
+learning goal|n|mục tiêu học tập
+life skill|n|kĩ năng sống
+make use of|v|tận dụng
+manage|v|quản lí
+measure|v|đo
+@8|134
+money-management skills|n|kĩ năng quản lí tiền
+remove|v|lấy ra, loại bỏ
+responsibility|n|sự chịu trách nhiệm, trách nhiệm
+responsible|adj|có trách nhiệm
+rice cooker|n|nồi cơm điện
+self-motivated|adj|có động lực, năng nổ
+self-study|n|sự tự học
+time-management skills|n|kĩ năng quản lí thời gian
+@9|134
+admit|v|thừa nhận
+alcohol|n|đồ uống có cồn
+anxiety|n|sự lo lắng
+ashamed|adj|xấu hổ
+awareness|n|nhận thức
+body shaming|n|sự chế nhạo ngoại hình của người khác
+bully|v|bắt nạt
+campaign|n|chiến dịch
+crime|n|tội phạm
+cyberbullying|n|bắt nạt trên mạng
+depression|n|sự trầm cảm
+hang out|v|đi chơi
+lie|n|lời nói dối
+make fun of|v|trêu chọc, chế giễu
+obey|v|tuân thủ
+offensive|adj|gây xúc phạm
+overpopulation|n|sự quá tải dân số
+peer pressure|n|áp lực từ bạn bè
+physical|adj|về mặt thể chất
+poverty|n|sự nghèo đói
+self-confidence|n|sự tự tin vào bản thân
+@9|135
+skip|v|trốn, bỏ
+stand up to|v|đứng lên chống lại
+struggle|v|đấu tranh
+the odd one out|n|người khác biệt
+the poverty line|n|mức nghèo
+verbal|adj|bằng lời
+victim|n|nạn nhân
+violent|adj|sử dụng vũ lực, bạo lực
+@10|135
+biodiversity|n|đa dạng sinh học
+conservation|n|sự bảo tồn thiên nhiên
+coral reef|n|rạn san hô
+delta|n|đồng bằng
+destroy|v|phá hủy
+ecosystem|n|hệ sinh thái
+endangered|adj|bị nguy hiểm, có nguy cơ tuyệt chủng
+fauna|n|động vật
+flora|n|thực vật
+food chain|n|chuỗi thức ăn
+green|adj|có lối sống xanh
+habitat|n|khu vực sống
+living things|n|các sinh vật sống
+mammal|n|động vật có vú
+national park|n|vườn quốc gia
+native|adj|tự nhiên, bản địa
+natural resources|n|tài nguyên thiên nhiên
+pangolin|n|con tê tê
+resource|n|nguồn lực
+species|n|loài
+tropical forest|n|rừng nhiệt đới
+wildlife|n|động vật hoang dã

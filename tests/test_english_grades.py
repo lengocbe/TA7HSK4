@@ -5,7 +5,7 @@ from playwright.sync_api import sync_playwright
 ROOT=Path(__file__).resolve().parents[1];sys.stdout.reconfigure(encoding='utf-8')
 cat=json.loads((ROOT/'content/catalog.json').read_text(encoding='utf-8'));byid={w['id']:w for w in cat['words']};new=[w for w in cat['words'] if w.get('grade') in [6,8,9]]
 primary=[w for w in cat['words'] if w['lang']=='en' and w.get('grade') in range(1,6)]
-assert len(new)==752 and len(cat['words'])-len(primary)==19411
+assert len(new)==752 and len(cat['words'])-len(primary)-sum(w.get('grade',0) in [10,11] for w in cat['words'])==19411
 assert {g:sum(w['grade']==g for w in new) for g in [6,8,9]}=={6:208,8:279,9:265}
 with zipfile.ZipFile(ROOT/'output/Lingo-SoTuVung-1.12.0.apk') as z:
  old=json.loads(z.read('assets/www/data.js').decode().removeprefix('const DATA = ').strip().removesuffix(';'))
@@ -43,11 +43,11 @@ with sync_playwright() as p:
  assert page.evaluate('Object.keys(state.progress).length')==0
  page.evaluate('(s)=>receiveBackup(JSON.stringify(s))',backup)
  assert page.evaluate("state.lastCourses['en-7']==='en-u1'&&state.progress['en-01-01'].reps===3")
- for g in range(1,10):
+ for g in range(1,12):
   page.evaluate('lang="en";page="library";render()')
   page.locator(f'[data-action="en-grade"][data-grade="{g}"]').click()
-  assert page.locator('[data-action="en-grade"]').count()==9
-  assert page.locator('.lesson[data-action="lesson"]').count()==(16 if g<=2 else 20 if g<=5 else 12)
+  assert page.locator('[data-action="en-grade"]').count()==11
+  assert page.locator('.lesson[data-action="lesson"]').count()==(16 if g<=2 else 20 if g<=5 else 12 if g<=9 else 10)
   assert page.evaluate('(g)=>WORDS.filter(inCourse).every(w=>englishGrade(w)===g)',g)
   page.locator('[data-action="lesson"]').first.click()
   page.locator('[data-action="quiz-menu"]').click();page.locator('[data-action="start-quiz"][data-mode="meaning"]').click()
@@ -76,7 +76,7 @@ with sync_playwright() as p:
  saved=page.evaluate('state');raw=page.evaluate('backup()');page.evaluate('state=defaults()');page.evaluate('(s)=>receiveBackup(s)',raw);assert page.evaluate('state')==saved;page.reload();assert page.evaluate('state')==saved
  for width in [320,390,700]:
   page.set_viewport_size({'width':width,'height':844})
-  for g in range(1,10):
+  for g in range(1,12):
    for dark in [False,True]:
     for view in ['library','words','stats','mistakes']:
      page.evaluate('(a)=>{lang="en";enGrade=a.g;page=a.view;mistakeScope="en";state.settings.dark=a.dark;render()}',dict(g=g,view=view,dark=dark))

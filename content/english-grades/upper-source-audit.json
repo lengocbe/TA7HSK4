@@ -1,0 +1,4582 @@
+[
+  {
+    "id": "en10-01-01",
+    "reviewed": {
+      "unit": 1,
+      "page": 125,
+      "text": "benefit",
+      "pos": "n",
+      "meaning": "lợi ích"
+    }
+  },
+  {
+    "id": "en10-01-02",
+    "reviewed": {
+      "unit": 1,
+      "page": 125,
+      "text": "bond",
+      "pos": "n",
+      "meaning": "sự gắn bó, kết nối"
+    }
+  },
+  {
+    "id": "en10-01-03",
+    "reviewed": {
+      "unit": 1,
+      "page": 125,
+      "text": "breadwinner",
+      "pos": "n",
+      "meaning": "người trụ cột đi làm nuôi gia đình"
+    }
+  },
+  {
+    "id": "en10-01-04",
+    "reviewed": {
+      "unit": 1,
+      "page": 125,
+      "text": "character",
+      "pos": "n",
+      "meaning": "tính cách"
+    }
+  },
+  {
+    "id": "en10-01-05",
+    "reviewed": {
+      "unit": 1,
+      "page": 125,
+      "text": "cheer up",
+      "pos": "v",
+      "meaning": "cổ vũ, làm cho vui lên"
+    }
+  },
+  {
+    "id": "en10-01-06",
+    "reviewed": {
+      "unit": 1,
+      "page": 125,
+      "text": "damage",
+      "pos": "v",
+      "meaning": "phá hỏng, làm hư hại"
+    }
+  },
+  {
+    "id": "en10-01-07",
+    "reviewed": {
+      "unit": 1,
+      "page": 125,
+      "text": "gratitude",
+      "pos": "n",
+      "meaning": "sự biết ơn"
+    }
+  },
+  {
+    "id": "en10-01-08",
+    "reviewed": {
+      "unit": 1,
+      "page": 125,
+      "text": "grocery",
+      "pos": "n",
+      "meaning": "thực phẩm và tạp hóa"
+    }
+  },
+  {
+    "id": "en10-01-09",
+    "reviewed": {
+      "unit": 1,
+      "page": 125,
+      "text": "heavy lifting",
+      "pos": "n",
+      "meaning": "việc mang vác nặng"
+    }
+  },
+  {
+    "id": "en10-01-10",
+    "reviewed": {
+      "unit": 1,
+      "page": 125,
+      "text": "homemaker",
+      "pos": "n",
+      "meaning": "người nội trợ"
+    }
+  },
+  {
+    "id": "en10-01-11",
+    "reviewed": {
+      "unit": 1,
+      "page": 125,
+      "text": "laundry",
+      "pos": "n",
+      "meaning": "quần áo, đồ giặt là"
+    }
+  },
+  {
+    "id": "en10-01-12",
+    "reviewed": {
+      "unit": 1,
+      "page": 125,
+      "text": "manner",
+      "pos": "n",
+      "meaning": "tác phong, cách ứng xử"
+    }
+  },
+  {
+    "id": "en10-01-13",
+    "reviewed": {
+      "unit": 1,
+      "page": 125,
+      "text": "responsibility",
+      "pos": "n",
+      "meaning": "trách nhiệm"
+    }
+  },
+  {
+    "id": "en10-01-14",
+    "reviewed": {
+      "unit": 1,
+      "page": 125,
+      "text": "routine",
+      "pos": "n",
+      "meaning": "lệ thường, công việc hằng ngày"
+    }
+  },
+  {
+    "id": "en10-01-15",
+    "reviewed": {
+      "unit": 1,
+      "page": 125,
+      "text": "rubbish",
+      "pos": "n",
+      "meaning": "rác rưởi"
+    }
+  },
+  {
+    "id": "en10-01-16",
+    "reviewed": {
+      "unit": 1,
+      "page": 125,
+      "text": "spotlessly",
+      "pos": "adv",
+      "meaning": "không tì vết"
+    }
+  },
+  {
+    "id": "en10-01-17",
+    "reviewed": {
+      "unit": 1,
+      "page": 125,
+      "text": "strengthen",
+      "pos": "v",
+      "meaning": "củng cố, làm mạnh thêm"
+    }
+  },
+  {
+    "id": "en10-01-18",
+    "reviewed": {
+      "unit": 1,
+      "page": 125,
+      "text": "support",
+      "pos": "n, v",
+      "meaning": "sự ủng hộ; ủng hộ, hỗ trợ"
+    }
+  },
+  {
+    "id": "en10-01-19",
+    "reviewed": {
+      "unit": 1,
+      "page": 125,
+      "text": "truthful",
+      "pos": "adj",
+      "meaning": "trung thực"
+    }
+  },
+  {
+    "id": "en10-01-20",
+    "reviewed": {
+      "unit": 1,
+      "page": 125,
+      "text": "value",
+      "pos": "n",
+      "meaning": "giá trị"
+    }
+  },
+  {
+    "id": "en10-01-21",
+    "reviewed": {
+      "unit": 1,
+      "page": 125,
+      "text": "washing-up",
+      "pos": "n",
+      "meaning": "việc rửa chén bát"
+    }
+  },
+  {
+    "id": "en10-02-01",
+    "reviewed": {
+      "unit": 2,
+      "page": 125,
+      "text": "adopt",
+      "pos": "v",
+      "meaning": "theo, chọn theo"
+    }
+  },
+  {
+    "id": "en10-02-02",
+    "reviewed": {
+      "unit": 2,
+      "page": 125,
+      "text": "appliance",
+      "pos": "n",
+      "meaning": "thiết bị, đồ dùng"
+    }
+  },
+  {
+    "id": "en10-02-03",
+    "reviewed": {
+      "unit": 2,
+      "page": 125,
+      "text": "awareness",
+      "pos": "n",
+      "meaning": "nhận thức"
+    }
+  },
+  {
+    "id": "en10-02-04",
+    "reviewed": {
+      "unit": 2,
+      "page": 125,
+      "text": "calculate",
+      "pos": "v",
+      "meaning": "tính toán"
+    }
+  },
+  {
+    "id": "en10-02-05",
+    "reviewed": {
+      "unit": 2,
+      "page": 125,
+      "text": "carbon footprint",
+      "pos": "n",
+      "meaning": "dấu chân cacbon, lượng khí thải cacbon"
+    }
+  },
+  {
+    "id": "en10-02-06",
+    "reviewed": {
+      "unit": 2,
+      "page": 125,
+      "text": "chemical",
+      "pos": "n",
+      "meaning": "hóa chất"
+    }
+  },
+  {
+    "id": "en10-02-07",
+    "reviewed": {
+      "unit": 2,
+      "page": 126,
+      "text": "eco-friendly",
+      "pos": "adj",
+      "meaning": "thân thiện với môi trường"
+    }
+  },
+  {
+    "id": "en10-02-08",
+    "reviewed": {
+      "unit": 2,
+      "page": 126,
+      "text": "electrical",
+      "pos": "adj",
+      "meaning": "thuộc về điện"
+    }
+  },
+  {
+    "id": "en10-02-09",
+    "reviewed": {
+      "unit": 2,
+      "page": 126,
+      "text": "emission",
+      "pos": "n",
+      "meaning": "sự thải ra, thoát ra"
+    }
+  },
+  {
+    "id": "en10-02-10",
+    "reviewed": {
+      "unit": 2,
+      "page": 126,
+      "text": "encourage",
+      "pos": "v",
+      "meaning": "khuyến khích, động viên"
+    }
+  },
+  {
+    "id": "en10-02-11",
+    "reviewed": {
+      "unit": 2,
+      "page": 126,
+      "text": "energy",
+      "pos": "n",
+      "meaning": "năng lượng"
+    }
+  },
+  {
+    "id": "en10-02-12",
+    "reviewed": {
+      "unit": 2,
+      "page": 126,
+      "text": "estimate",
+      "pos": "v",
+      "meaning": "ước tính, ước lượng"
+    }
+  },
+  {
+    "id": "en10-02-13",
+    "reviewed": {
+      "unit": 2,
+      "page": 126,
+      "text": "global",
+      "pos": "adj",
+      "meaning": "toàn cầu"
+    }
+  },
+  {
+    "id": "en10-02-14",
+    "reviewed": {
+      "unit": 2,
+      "page": 126,
+      "text": "human",
+      "pos": "n, adj",
+      "meaning": "con người; thuộc về con người"
+    }
+  },
+  {
+    "id": "en10-02-15",
+    "reviewed": {
+      "unit": 2,
+      "page": 126,
+      "text": "issue",
+      "pos": "n",
+      "meaning": "vấn đề"
+    }
+  },
+  {
+    "id": "en10-02-16",
+    "reviewed": {
+      "unit": 2,
+      "page": 126,
+      "text": "lifestyle",
+      "pos": "n",
+      "meaning": "lối sống, cách sống"
+    }
+  },
+  {
+    "id": "en10-02-17",
+    "reviewed": {
+      "unit": 2,
+      "page": 126,
+      "text": "litter",
+      "pos": "n",
+      "meaning": "rác thải"
+    }
+  },
+  {
+    "id": "en10-02-18",
+    "reviewed": {
+      "unit": 2,
+      "page": 126,
+      "text": "material",
+      "pos": "n",
+      "meaning": "nguyên liệu"
+    }
+  },
+  {
+    "id": "en10-02-19",
+    "reviewed": {
+      "unit": 2,
+      "page": 126,
+      "text": "organic",
+      "pos": "adj",
+      "meaning": "hữu cơ"
+    }
+  },
+  {
+    "id": "en10-02-20",
+    "reviewed": {
+      "unit": 2,
+      "page": 126,
+      "text": "public transport",
+      "pos": "n",
+      "meaning": "phương tiện giao thông công cộng"
+    }
+  },
+  {
+    "id": "en10-02-21",
+    "reviewed": {
+      "unit": 2,
+      "page": 126,
+      "text": "refillable",
+      "pos": "adj",
+      "meaning": "có thể làm đầy lại"
+    }
+  },
+  {
+    "id": "en10-02-22",
+    "reviewed": {
+      "unit": 2,
+      "page": 126,
+      "text": "resource",
+      "pos": "n",
+      "meaning": "tài nguyên, nguồn lực"
+    }
+  },
+  {
+    "id": "en10-02-23",
+    "reviewed": {
+      "unit": 2,
+      "page": 126,
+      "text": "sustainable",
+      "pos": "adj",
+      "meaning": "bền vững"
+    }
+  },
+  {
+    "id": "en10-03-01",
+    "reviewed": {
+      "unit": 3,
+      "page": 126,
+      "text": "bamboo clapper",
+      "pos": "n",
+      "meaning": "phách tre"
+    }
+  },
+  {
+    "id": "en10-03-02",
+    "reviewed": {
+      "unit": 3,
+      "page": 126,
+      "text": "comment",
+      "pos": "n",
+      "meaning": "lời bình luận"
+    }
+  },
+  {
+    "id": "en10-03-03",
+    "reviewed": {
+      "unit": 3,
+      "page": 126,
+      "text": "competition",
+      "pos": "n",
+      "meaning": "cuộc tranh tài, cuộc thi"
+    }
+  },
+  {
+    "id": "en10-03-04",
+    "reviewed": {
+      "unit": 3,
+      "page": 126,
+      "text": "concert",
+      "pos": "n",
+      "meaning": "buổi hòa nhạc"
+    }
+  },
+  {
+    "id": "en10-03-05",
+    "reviewed": {
+      "unit": 3,
+      "page": 126,
+      "text": "decoration",
+      "pos": "n",
+      "meaning": "việc trang trí"
+    }
+  },
+  {
+    "id": "en10-03-06",
+    "reviewed": {
+      "unit": 3,
+      "page": 126,
+      "text": "delay",
+      "pos": "v",
+      "meaning": "hoãn lại"
+    }
+  },
+  {
+    "id": "en10-03-07",
+    "reviewed": {
+      "unit": 3,
+      "page": 126,
+      "text": "eliminate",
+      "pos": "v",
+      "meaning": "loại ra, loại trừ"
+    }
+  },
+  {
+    "id": "en10-03-08",
+    "reviewed": {
+      "unit": 3,
+      "page": 126,
+      "text": "judge",
+      "pos": "n",
+      "meaning": "giám khảo"
+    }
+  },
+  {
+    "id": "en10-03-09",
+    "reviewed": {
+      "unit": 3,
+      "page": 126,
+      "text": "live",
+      "pos": "adj, adv",
+      "meaning": "trực tiếp"
+    }
+  },
+  {
+    "id": "en10-03-10",
+    "reviewed": {
+      "unit": 3,
+      "page": 126,
+      "text": "location",
+      "pos": "n",
+      "meaning": "vị trí, địa điểm"
+    }
+  },
+  {
+    "id": "en10-03-11",
+    "reviewed": {
+      "unit": 3,
+      "page": 126,
+      "text": "moon-shaped lute",
+      "pos": "n",
+      "meaning": "đàn nguyệt"
+    }
+  },
+  {
+    "id": "en10-03-12",
+    "reviewed": {
+      "unit": 3,
+      "page": 126,
+      "text": "musical instrument",
+      "pos": "n",
+      "meaning": "nhạc cụ"
+    }
+  },
+  {
+    "id": "en10-03-13",
+    "reviewed": {
+      "unit": 3,
+      "page": 126,
+      "text": "participant",
+      "pos": "n",
+      "meaning": "người tham dự, thí sinh"
+    }
+  },
+  {
+    "id": "en10-03-14",
+    "reviewed": {
+      "unit": 3,
+      "page": 126,
+      "text": "performance",
+      "pos": "n",
+      "meaning": "buổi biểu diễn, trình diễn"
+    }
+  },
+  {
+    "id": "en10-03-15",
+    "reviewed": {
+      "unit": 3,
+      "page": 126,
+      "text": "reach",
+      "pos": "v",
+      "meaning": "đạt được"
+    }
+  },
+  {
+    "id": "en10-03-16",
+    "reviewed": {
+      "unit": 3,
+      "page": 126,
+      "text": "single",
+      "pos": "n",
+      "meaning": "đĩa đơn"
+    }
+  },
+  {
+    "id": "en10-03-17",
+    "reviewed": {
+      "unit": 3,
+      "page": 126,
+      "text": "social media",
+      "pos": "n",
+      "meaning": "mạng xã hội"
+    }
+  },
+  {
+    "id": "en10-03-18",
+    "reviewed": {
+      "unit": 3,
+      "page": 126,
+      "text": "talented",
+      "pos": "adj",
+      "meaning": "tài năng"
+    }
+  },
+  {
+    "id": "en10-03-19",
+    "reviewed": {
+      "unit": 3,
+      "page": 126,
+      "text": "trumpet",
+      "pos": "n",
+      "meaning": "kèn trumpet"
+    }
+  },
+  {
+    "id": "en10-03-20",
+    "reviewed": {
+      "unit": 3,
+      "page": 126,
+      "text": "upload",
+      "pos": "v",
+      "meaning": "tải lên"
+    }
+  },
+  {
+    "id": "en10-04-01",
+    "reviewed": {
+      "unit": 4,
+      "page": 127,
+      "text": "access",
+      "pos": "n",
+      "meaning": "sự tiếp cận"
+    }
+  },
+  {
+    "id": "en10-04-02",
+    "reviewed": {
+      "unit": 4,
+      "page": 127,
+      "text": "announcement",
+      "pos": "n",
+      "meaning": "thông báo"
+    }
+  },
+  {
+    "id": "en10-04-03",
+    "reviewed": {
+      "unit": 4,
+      "page": 127,
+      "text": "boost",
+      "pos": "v",
+      "meaning": "thúc đẩy, làm tăng thêm"
+    }
+  },
+  {
+    "id": "en10-04-04",
+    "reviewed": {
+      "unit": 4,
+      "page": 127,
+      "text": "cheerful",
+      "pos": "adj",
+      "meaning": "vui vẻ"
+    }
+  },
+  {
+    "id": "en10-04-05",
+    "reviewed": {
+      "unit": 4,
+      "page": 127,
+      "text": "community",
+      "pos": "n",
+      "meaning": "cộng đồng"
+    }
+  },
+  {
+    "id": "en10-04-06",
+    "reviewed": {
+      "unit": 4,
+      "page": 127,
+      "text": "community service",
+      "pos": "n",
+      "meaning": "dịch vụ cộng đồng"
+    }
+  },
+  {
+    "id": "en10-04-07",
+    "reviewed": {
+      "unit": 4,
+      "page": 127,
+      "text": "confidence",
+      "pos": "n",
+      "meaning": "sự tự tin"
+    }
+  },
+  {
+    "id": "en10-04-08",
+    "reviewed": {
+      "unit": 4,
+      "page": 127,
+      "text": "confused",
+      "pos": "adj",
+      "meaning": "bối rối"
+    }
+  },
+  {
+    "id": "en10-04-09",
+    "reviewed": {
+      "unit": 4,
+      "page": 127,
+      "text": "deliver",
+      "pos": "v",
+      "meaning": "phân phát, giao hàng"
+    }
+  },
+  {
+    "id": "en10-04-10",
+    "reviewed": {
+      "unit": 4,
+      "page": 127,
+      "text": "donate",
+      "pos": "v",
+      "meaning": "cho, hiến tặng"
+    }
+  },
+  {
+    "id": "en10-04-11",
+    "reviewed": {
+      "unit": 4,
+      "page": 127,
+      "text": "donation",
+      "pos": "n",
+      "meaning": "đồ mang cho, đồ hiến tặng"
+    }
+  },
+  {
+    "id": "en10-04-12",
+    "reviewed": {
+      "unit": 4,
+      "page": 127,
+      "text": "generous",
+      "pos": "adj",
+      "meaning": "hào phóng"
+    }
+  },
+  {
+    "id": "en10-04-13",
+    "reviewed": {
+      "unit": 4,
+      "page": 127,
+      "text": "involved",
+      "pos": "adj",
+      "meaning": "tham gia"
+    }
+  },
+  {
+    "id": "en10-04-14",
+    "reviewed": {
+      "unit": 4,
+      "page": 127,
+      "text": "life-saving",
+      "pos": "adj",
+      "meaning": "cứu nạn, cứu sống"
+    }
+  },
+  {
+    "id": "en10-04-15",
+    "reviewed": {
+      "unit": 4,
+      "page": 127,
+      "text": "non-governmental",
+      "pos": "adj",
+      "meaning": "phi chính phủ"
+    }
+  },
+  {
+    "id": "en10-04-16",
+    "reviewed": {
+      "unit": 4,
+      "page": 127,
+      "text": "orphanage",
+      "pos": "n",
+      "meaning": "trại trẻ mồ côi"
+    }
+  },
+  {
+    "id": "en10-04-17",
+    "reviewed": {
+      "unit": 4,
+      "page": 127,
+      "text": "participate",
+      "pos": "v",
+      "meaning": "tham gia"
+    }
+  },
+  {
+    "id": "en10-04-18",
+    "reviewed": {
+      "unit": 4,
+      "page": 127,
+      "text": "practical",
+      "pos": "adj",
+      "meaning": "thực tế, thiết thực"
+    }
+  },
+  {
+    "id": "en10-04-19",
+    "reviewed": {
+      "unit": 4,
+      "page": 127,
+      "text": "raise",
+      "pos": "v",
+      "meaning": "quyên góp"
+    }
+  },
+  {
+    "id": "en10-04-20",
+    "reviewed": {
+      "unit": 4,
+      "page": 127,
+      "text": "remote",
+      "pos": "adj",
+      "meaning": "hẻo lánh, xa xôi"
+    }
+  },
+  {
+    "id": "en10-04-21",
+    "reviewed": {
+      "unit": 4,
+      "page": 127,
+      "text": "various",
+      "pos": "adj",
+      "meaning": "khác nhau, đa dạng"
+    }
+  },
+  {
+    "id": "en10-04-22",
+    "reviewed": {
+      "unit": 4,
+      "page": 127,
+      "text": "volunteer",
+      "pos": "n, v",
+      "meaning": "tình nguyện viên; làm việc thiện nguyện"
+    }
+  },
+  {
+    "id": "en10-05-01",
+    "reviewed": {
+      "unit": 5,
+      "page": 128,
+      "text": "3D printing",
+      "pos": "n",
+      "meaning": "in ba chiều"
+    }
+  },
+  {
+    "id": "en10-05-02",
+    "reviewed": {
+      "unit": 5,
+      "page": 128,
+      "text": "AI (artificial intelligence)",
+      "pos": "n",
+      "meaning": "trí tuệ nhân tạo"
+    }
+  },
+  {
+    "id": "en10-05-03",
+    "reviewed": {
+      "unit": 5,
+      "page": 128,
+      "text": "app",
+      "pos": "n",
+      "meaning": "ứng dụng trên điện thoại"
+    }
+  },
+  {
+    "id": "en10-05-04",
+    "reviewed": {
+      "unit": 5,
+      "page": 128,
+      "text": "application",
+      "pos": "n",
+      "meaning": "ứng dụng"
+    }
+  },
+  {
+    "id": "en10-05-05",
+    "reviewed": {
+      "unit": 5,
+      "page": 128,
+      "text": "apply",
+      "pos": "v",
+      "meaning": "áp dụng"
+    }
+  },
+  {
+    "id": "en10-05-06",
+    "reviewed": {
+      "unit": 5,
+      "page": 128,
+      "text": "button",
+      "pos": "n",
+      "meaning": "nút bấm"
+    }
+  },
+  {
+    "id": "en10-05-07",
+    "reviewed": {
+      "unit": 5,
+      "page": 128,
+      "text": "charge",
+      "pos": "v",
+      "meaning": "sạc pin"
+    }
+  },
+  {
+    "id": "en10-05-08",
+    "reviewed": {
+      "unit": 5,
+      "page": 128,
+      "text": "communicate",
+      "pos": "v",
+      "meaning": "giao tiếp"
+    }
+  },
+  {
+    "id": "en10-05-09",
+    "reviewed": {
+      "unit": 5,
+      "page": 128,
+      "text": "computer",
+      "pos": "n",
+      "meaning": "máy tính"
+    }
+  },
+  {
+    "id": "en10-05-10",
+    "reviewed": {
+      "unit": 5,
+      "page": 128,
+      "text": "device",
+      "pos": "n",
+      "meaning": "thiết bị"
+    }
+  },
+  {
+    "id": "en10-05-11",
+    "reviewed": {
+      "unit": 5,
+      "page": 128,
+      "text": "display",
+      "pos": "v",
+      "meaning": "hiển thị, trưng bày"
+    }
+  },
+  {
+    "id": "en10-05-12",
+    "reviewed": {
+      "unit": 5,
+      "page": 128,
+      "text": "driverless",
+      "pos": "adj",
+      "meaning": "không người lái"
+    }
+  },
+  {
+    "id": "en10-05-13",
+    "reviewed": {
+      "unit": 5,
+      "page": 128,
+      "text": "e-reader",
+      "pos": "n",
+      "meaning": "thiết bị đọc sách điện tử"
+    }
+  },
+  {
+    "id": "en10-05-14",
+    "reviewed": {
+      "unit": 5,
+      "page": 128,
+      "text": "experiment",
+      "pos": "n",
+      "meaning": "thí nghiệm"
+    }
+  },
+  {
+    "id": "en10-05-15",
+    "reviewed": {
+      "unit": 5,
+      "page": 128,
+      "text": "hardware",
+      "pos": "n",
+      "meaning": "phần cứng máy tính"
+    }
+  },
+  {
+    "id": "en10-05-16",
+    "reviewed": {
+      "unit": 5,
+      "page": 128,
+      "text": "install",
+      "pos": "v",
+      "meaning": "cài phần mềm, chương trình"
+    }
+  },
+  {
+    "id": "en10-05-17",
+    "reviewed": {
+      "unit": 5,
+      "page": 128,
+      "text": "invention",
+      "pos": "n",
+      "meaning": "phát minh"
+    }
+  },
+  {
+    "id": "en10-05-18",
+    "reviewed": {
+      "unit": 5,
+      "page": 128,
+      "text": "laboratory",
+      "pos": "n",
+      "meaning": "phòng thí nghiệm"
+    }
+  },
+  {
+    "id": "en10-05-19",
+    "reviewed": {
+      "unit": 5,
+      "page": 128,
+      "text": "laptop",
+      "pos": "n",
+      "meaning": "máy tính xách tay"
+    }
+  },
+  {
+    "id": "en10-05-20",
+    "reviewed": {
+      "unit": 5,
+      "page": 128,
+      "text": "processor",
+      "pos": "n",
+      "meaning": "bộ xử lí máy tính"
+    }
+  },
+  {
+    "id": "en10-05-21",
+    "reviewed": {
+      "unit": 5,
+      "page": 128,
+      "text": "RAM (Random Access Memory)",
+      "pos": "n",
+      "meaning": "bộ nhớ khả biến của máy tính"
+    }
+  },
+  {
+    "id": "en10-05-22",
+    "reviewed": {
+      "unit": 5,
+      "page": 128,
+      "text": "smartphone",
+      "pos": "n",
+      "meaning": "điện thoại thông minh"
+    }
+  },
+  {
+    "id": "en10-05-23",
+    "reviewed": {
+      "unit": 5,
+      "page": 128,
+      "text": "software",
+      "pos": "n",
+      "meaning": "phần mềm máy tính"
+    }
+  },
+  {
+    "id": "en10-05-24",
+    "reviewed": {
+      "unit": 5,
+      "page": 128,
+      "text": "stain",
+      "pos": "n",
+      "meaning": "vết bẩn"
+    }
+  },
+  {
+    "id": "en10-05-25",
+    "reviewed": {
+      "unit": 5,
+      "page": 128,
+      "text": "storage space",
+      "pos": "n",
+      "meaning": "dung lượng lưu trữ"
+    }
+  },
+  {
+    "id": "en10-05-26",
+    "reviewed": {
+      "unit": 5,
+      "page": 128,
+      "text": "store",
+      "pos": "v",
+      "meaning": "lưu trữ"
+    }
+  },
+  {
+    "id": "en10-05-27",
+    "reviewed": {
+      "unit": 5,
+      "page": 128,
+      "text": "suitable",
+      "pos": "adj",
+      "meaning": "phù hợp"
+    }
+  },
+  {
+    "id": "en10-05-28",
+    "reviewed": {
+      "unit": 5,
+      "page": 128,
+      "text": "valuable",
+      "pos": "adj",
+      "meaning": "có giá trị"
+    }
+  },
+  {
+    "id": "en10-06-01",
+    "reviewed": {
+      "unit": 6,
+      "page": 129,
+      "text": "cosmonaut",
+      "pos": "n",
+      "meaning": "nhà du hành vũ trụ"
+    }
+  },
+  {
+    "id": "en10-06-02",
+    "reviewed": {
+      "unit": 6,
+      "page": 129,
+      "text": "domestic violence",
+      "pos": "n",
+      "meaning": "bạo lực gia đình"
+    }
+  },
+  {
+    "id": "en10-06-03",
+    "reviewed": {
+      "unit": 6,
+      "page": 129,
+      "text": "equal",
+      "pos": "adj",
+      "meaning": "bằng nhau, bình đẳng"
+    }
+  },
+  {
+    "id": "en10-06-04",
+    "reviewed": {
+      "unit": 6,
+      "page": 129,
+      "text": "equality",
+      "pos": "n",
+      "meaning": "sự bình đẳng"
+    }
+  },
+  {
+    "id": "en10-06-05",
+    "reviewed": {
+      "unit": 6,
+      "page": 129,
+      "text": "eyesight",
+      "pos": "n",
+      "meaning": "thị lực"
+    }
+  },
+  {
+    "id": "en10-06-06",
+    "reviewed": {
+      "unit": 6,
+      "page": 129,
+      "text": "firefighter",
+      "pos": "n",
+      "meaning": "lính cứu hỏa"
+    }
+  },
+  {
+    "id": "en10-06-07",
+    "reviewed": {
+      "unit": 6,
+      "page": 129,
+      "text": "kindergarten",
+      "pos": "n",
+      "meaning": "trường mẫu giáo"
+    }
+  },
+  {
+    "id": "en10-06-08",
+    "reviewed": {
+      "unit": 6,
+      "page": 129,
+      "text": "mental",
+      "pos": "adj",
+      "meaning": "thuộc tinh thần, tâm thần"
+    }
+  },
+  {
+    "id": "en10-06-09",
+    "reviewed": {
+      "unit": 6,
+      "page": 129,
+      "text": "officer",
+      "pos": "n",
+      "meaning": "sĩ quan"
+    }
+  },
+  {
+    "id": "en10-06-10",
+    "reviewed": {
+      "unit": 6,
+      "page": 129,
+      "text": "operation",
+      "pos": "n",
+      "meaning": "cuộc phẫu thuật"
+    }
+  },
+  {
+    "id": "en10-06-11",
+    "reviewed": {
+      "unit": 6,
+      "page": 129,
+      "text": "parachute",
+      "pos": "v",
+      "meaning": "nhảy dù"
+    }
+  },
+  {
+    "id": "en10-06-12",
+    "reviewed": {
+      "unit": 6,
+      "page": 129,
+      "text": "parachutist",
+      "pos": "n",
+      "meaning": "người nhảy dù"
+    }
+  },
+  {
+    "id": "en10-06-13",
+    "reviewed": {
+      "unit": 6,
+      "page": 129,
+      "text": "patient",
+      "pos": "n",
+      "meaning": "bệnh nhân"
+    }
+  },
+  {
+    "id": "en10-06-14",
+    "reviewed": {
+      "unit": 6,
+      "page": 129,
+      "text": "physical",
+      "pos": "adj",
+      "meaning": "thuộc thể chất"
+    }
+  },
+  {
+    "id": "en10-06-15",
+    "reviewed": {
+      "unit": 6,
+      "page": 129,
+      "text": "pilot",
+      "pos": "n",
+      "meaning": "phi công"
+    }
+  },
+  {
+    "id": "en10-06-16",
+    "reviewed": {
+      "unit": 6,
+      "page": 129,
+      "text": "shop assistant",
+      "pos": "n",
+      "meaning": "nhân viên bán hàng"
+    }
+  },
+  {
+    "id": "en10-06-17",
+    "reviewed": {
+      "unit": 6,
+      "page": 129,
+      "text": "skilful",
+      "pos": "adj",
+      "meaning": "lành nghề, khéo léo"
+    }
+  },
+  {
+    "id": "en10-06-18",
+    "reviewed": {
+      "unit": 6,
+      "page": 129,
+      "text": "Soviet",
+      "pos": "n, adj",
+      "meaning": "Liên Xô; thuộc Liên Xô"
+    }
+  },
+  {
+    "id": "en10-06-19",
+    "reviewed": {
+      "unit": 6,
+      "page": 129,
+      "text": "surgeon",
+      "pos": "n",
+      "meaning": "bác sĩ phẫu thuật"
+    }
+  },
+  {
+    "id": "en10-06-20",
+    "reviewed": {
+      "unit": 6,
+      "page": 129,
+      "text": "uneducated",
+      "pos": "adj",
+      "meaning": "được học ít, không được học"
+    }
+  },
+  {
+    "id": "en10-06-21",
+    "reviewed": {
+      "unit": 6,
+      "page": 129,
+      "text": "victim",
+      "pos": "n",
+      "meaning": "nạn nhân"
+    }
+  },
+  {
+    "id": "en10-07-01",
+    "reviewed": {
+      "unit": 7,
+      "page": 129,
+      "text": "aim",
+      "pos": "n, v",
+      "meaning": "mục tiêu; đặt ra mục tiêu"
+    }
+  },
+  {
+    "id": "en10-07-02",
+    "reviewed": {
+      "unit": 7,
+      "page": 129,
+      "text": "commit",
+      "pos": "v",
+      "meaning": "cam kết"
+    }
+  },
+  {
+    "id": "en10-07-03",
+    "reviewed": {
+      "unit": 7,
+      "page": 129,
+      "text": "competitive",
+      "pos": "adj",
+      "meaning": "cạnh tranh"
+    }
+  },
+  {
+    "id": "en10-07-04",
+    "reviewed": {
+      "unit": 7,
+      "page": 129,
+      "text": "economic",
+      "pos": "adj",
+      "meaning": "thuộc về kinh tế"
+    }
+  },
+  {
+    "id": "en10-07-05",
+    "reviewed": {
+      "unit": 7,
+      "page": 130,
+      "text": "economy",
+      "pos": "n",
+      "meaning": "nền kinh tế"
+    }
+  },
+  {
+    "id": "en10-07-06",
+    "reviewed": {
+      "unit": 7,
+      "page": 130,
+      "text": "enter",
+      "pos": "v",
+      "meaning": "thâm nhập, đi vào"
+    }
+  },
+  {
+    "id": "en10-07-07",
+    "reviewed": {
+      "unit": 7,
+      "page": 130,
+      "text": "essential",
+      "pos": "adj",
+      "meaning": "cần thiết, cấp thiết"
+    }
+  },
+  {
+    "id": "en10-07-08",
+    "reviewed": {
+      "unit": 7,
+      "page": 130,
+      "text": "expert",
+      "pos": "adj",
+      "meaning": "thuộc về chuyên môn"
+    }
+  },
+  {
+    "id": "en10-07-09",
+    "reviewed": {
+      "unit": 7,
+      "page": 130,
+      "text": "harm",
+      "pos": "n",
+      "meaning": "hiểm họa, sự nguy hiểm"
+    }
+  },
+  {
+    "id": "en10-07-10",
+    "reviewed": {
+      "unit": 7,
+      "page": 130,
+      "text": "invest",
+      "pos": "v",
+      "meaning": "đầu tư"
+    }
+  },
+  {
+    "id": "en10-07-11",
+    "reviewed": {
+      "unit": 7,
+      "page": 130,
+      "text": "peacekeeping",
+      "pos": "adj",
+      "meaning": "gìn giữ hòa bình"
+    }
+  },
+  {
+    "id": "en10-07-12",
+    "reviewed": {
+      "unit": 7,
+      "page": 130,
+      "text": "poverty",
+      "pos": "n",
+      "meaning": "tình trạng đói nghèo"
+    }
+  },
+  {
+    "id": "en10-07-13",
+    "reviewed": {
+      "unit": 7,
+      "page": 130,
+      "text": "promote",
+      "pos": "v",
+      "meaning": "quảng bá, khuếch trương"
+    }
+  },
+  {
+    "id": "en10-07-14",
+    "reviewed": {
+      "unit": 7,
+      "page": 130,
+      "text": "quality",
+      "pos": "n, adj",
+      "meaning": "chất lượng; có chất lượng"
+    }
+  },
+  {
+    "id": "en10-07-15",
+    "reviewed": {
+      "unit": 7,
+      "page": 130,
+      "text": "regional",
+      "pos": "adj",
+      "meaning": "thuộc về khu vực"
+    }
+  },
+  {
+    "id": "en10-07-16",
+    "reviewed": {
+      "unit": 7,
+      "page": 130,
+      "text": "relation",
+      "pos": "n",
+      "meaning": "mối quan hệ"
+    }
+  },
+  {
+    "id": "en10-07-17",
+    "reviewed": {
+      "unit": 7,
+      "page": 130,
+      "text": "respect",
+      "pos": "v",
+      "meaning": "tôn trọng, ghi nhận"
+    }
+  },
+  {
+    "id": "en10-07-18",
+    "reviewed": {
+      "unit": 7,
+      "page": 130,
+      "text": "technical",
+      "pos": "adj",
+      "meaning": "thuộc về kĩ thuật"
+    }
+  },
+  {
+    "id": "en10-07-19",
+    "reviewed": {
+      "unit": 7,
+      "page": 130,
+      "text": "trade",
+      "pos": "n",
+      "meaning": "thương mại, buôn bán"
+    }
+  },
+  {
+    "id": "en10-07-20",
+    "reviewed": {
+      "unit": 7,
+      "page": 130,
+      "text": "vaccinate",
+      "pos": "v",
+      "meaning": "tiêm vắc-xin"
+    }
+  },
+  {
+    "id": "en10-07-21",
+    "reviewed": {
+      "unit": 7,
+      "page": 130,
+      "text": "welcome",
+      "pos": "v",
+      "meaning": "đón chào, hoan nghênh"
+    }
+  },
+  {
+    "id": "en10-08-01",
+    "reviewed": {
+      "unit": 8,
+      "page": 130,
+      "text": "blended learning",
+      "pos": "n",
+      "meaning": "phương pháp học tập kết hợp"
+    }
+  },
+  {
+    "id": "en10-08-02",
+    "reviewed": {
+      "unit": 8,
+      "page": 130,
+      "text": "communicate",
+      "pos": "v",
+      "meaning": "giao tiếp, trao đổi"
+    }
+  },
+  {
+    "id": "en10-08-03",
+    "reviewed": {
+      "unit": 8,
+      "page": 130,
+      "text": "control",
+      "pos": "n",
+      "meaning": "sự kiểm soát"
+    }
+  },
+  {
+    "id": "en10-08-04",
+    "reviewed": {
+      "unit": 8,
+      "page": 130,
+      "text": "digital",
+      "pos": "adj",
+      "meaning": "kĩ thuật số"
+    }
+  },
+  {
+    "id": "en10-08-05",
+    "reviewed": {
+      "unit": 8,
+      "page": 130,
+      "text": "distraction",
+      "pos": "n",
+      "meaning": "sự xao nhãng, mất tập trung"
+    }
+  },
+  {
+    "id": "en10-08-06",
+    "reviewed": {
+      "unit": 8,
+      "page": 130,
+      "text": "exchange",
+      "pos": "v",
+      "meaning": "trao đổi"
+    }
+  },
+  {
+    "id": "en10-08-07",
+    "reviewed": {
+      "unit": 8,
+      "page": 130,
+      "text": "face-to-face",
+      "pos": "adj",
+      "meaning": "trực tiếp"
+    }
+  },
+  {
+    "id": "en10-08-08",
+    "reviewed": {
+      "unit": 8,
+      "page": 130,
+      "text": "flow chart",
+      "pos": "n",
+      "meaning": "lưu đồ, sơ đồ quy trình"
+    }
+  },
+  {
+    "id": "en10-08-09",
+    "reviewed": {
+      "unit": 8,
+      "page": 130,
+      "text": "focus",
+      "pos": "v",
+      "meaning": "tập trung"
+    }
+  },
+  {
+    "id": "en10-08-10",
+    "reviewed": {
+      "unit": 8,
+      "page": 130,
+      "text": "high-speed",
+      "pos": "adj",
+      "meaning": "tốc độ cao"
+    }
+  },
+  {
+    "id": "en10-08-11",
+    "reviewed": {
+      "unit": 8,
+      "page": 131,
+      "text": "immediately",
+      "pos": "adv",
+      "meaning": "ngay lập tức"
+    }
+  },
+  {
+    "id": "en10-08-12",
+    "reviewed": {
+      "unit": 8,
+      "page": 131,
+      "text": "online learning",
+      "pos": "n",
+      "meaning": "học trực tuyến"
+    }
+  },
+  {
+    "id": "en10-08-13",
+    "reviewed": {
+      "unit": 8,
+      "page": 131,
+      "text": "original",
+      "pos": "adj",
+      "meaning": "sáng tạo, độc đáo"
+    }
+  },
+  {
+    "id": "en10-08-14",
+    "reviewed": {
+      "unit": 8,
+      "page": 131,
+      "text": "real-world",
+      "pos": "adj",
+      "meaning": "thực tế"
+    }
+  },
+  {
+    "id": "en10-08-15",
+    "reviewed": {
+      "unit": 8,
+      "page": 131,
+      "text": "schedule",
+      "pos": "n",
+      "meaning": "lịch trình"
+    }
+  },
+  {
+    "id": "en10-08-16",
+    "reviewed": {
+      "unit": 8,
+      "page": 131,
+      "text": "strategy",
+      "pos": "n",
+      "meaning": "chiến lược"
+    }
+  },
+  {
+    "id": "en10-08-17",
+    "reviewed": {
+      "unit": 8,
+      "page": 131,
+      "text": "teamwork",
+      "pos": "n",
+      "meaning": "hoạt động nhóm"
+    }
+  },
+  {
+    "id": "en10-08-18",
+    "reviewed": {
+      "unit": 8,
+      "page": 131,
+      "text": "voice recorder",
+      "pos": "n",
+      "meaning": "máy thu âm"
+    }
+  },
+  {
+    "id": "en10-09-01",
+    "reviewed": {
+      "unit": 9,
+      "page": 131,
+      "text": "balance",
+      "pos": "n",
+      "meaning": "sự cân bằng"
+    }
+  },
+  {
+    "id": "en10-09-02",
+    "reviewed": {
+      "unit": 9,
+      "page": 131,
+      "text": "biodiversity",
+      "pos": "n",
+      "meaning": "đa dạng sinh học"
+    }
+  },
+  {
+    "id": "en10-09-03",
+    "reviewed": {
+      "unit": 9,
+      "page": 131,
+      "text": "climate change",
+      "pos": "n",
+      "meaning": "sự thay đổi khí hậu"
+    }
+  },
+  {
+    "id": "en10-09-04",
+    "reviewed": {
+      "unit": 9,
+      "page": 131,
+      "text": "consequence",
+      "pos": "n",
+      "meaning": "hậu quả"
+    }
+  },
+  {
+    "id": "en10-09-05",
+    "reviewed": {
+      "unit": 9,
+      "page": 131,
+      "text": "deforestation",
+      "pos": "n",
+      "meaning": "nạn phá rừng"
+    }
+  },
+  {
+    "id": "en10-09-06",
+    "reviewed": {
+      "unit": 9,
+      "page": 131,
+      "text": "ecosystem",
+      "pos": "n",
+      "meaning": "hệ sinh thái"
+    }
+  },
+  {
+    "id": "en10-09-07",
+    "reviewed": {
+      "unit": 9,
+      "page": 131,
+      "text": "endangered",
+      "pos": "adj",
+      "meaning": "bị nguy hiểm, có nguy cơ tuyệt chủng"
+    }
+  },
+  {
+    "id": "en10-09-08",
+    "reviewed": {
+      "unit": 9,
+      "page": 131,
+      "text": "environmental protection",
+      "pos": "n",
+      "meaning": "bảo vệ môi trường"
+    }
+  },
+  {
+    "id": "en10-09-09",
+    "reviewed": {
+      "unit": 9,
+      "page": 131,
+      "text": "extreme",
+      "pos": "adj",
+      "meaning": "cực đoan, khắc nghiệt"
+    }
+  },
+  {
+    "id": "en10-09-10",
+    "reviewed": {
+      "unit": 9,
+      "page": 131,
+      "text": "giant",
+      "pos": "adj",
+      "meaning": "to lớn, khổng lồ"
+    }
+  },
+  {
+    "id": "en10-09-11",
+    "reviewed": {
+      "unit": 9,
+      "page": 131,
+      "text": "gorilla",
+      "pos": "n",
+      "meaning": "khỉ đột"
+    }
+  },
+  {
+    "id": "en10-09-12",
+    "reviewed": {
+      "unit": 9,
+      "page": 131,
+      "text": "habitat",
+      "pos": "n",
+      "meaning": "môi trường sống"
+    }
+  },
+  {
+    "id": "en10-09-13",
+    "reviewed": {
+      "unit": 9,
+      "page": 131,
+      "text": "heatwave",
+      "pos": "n",
+      "meaning": "sóng nhiệt, đợt không khí nóng"
+    }
+  },
+  {
+    "id": "en10-09-14",
+    "reviewed": {
+      "unit": 9,
+      "page": 131,
+      "text": "ice melting",
+      "pos": "n",
+      "meaning": "sự tan băng"
+    }
+  },
+  {
+    "id": "en10-09-15",
+    "reviewed": {
+      "unit": 9,
+      "page": 131,
+      "text": "panda",
+      "pos": "n",
+      "meaning": "gấu trúc"
+    }
+  },
+  {
+    "id": "en10-09-16",
+    "reviewed": {
+      "unit": 9,
+      "page": 131,
+      "text": "practical",
+      "pos": "adj",
+      "meaning": "thực tế, thiết thực"
+    }
+  },
+  {
+    "id": "en10-09-17",
+    "reviewed": {
+      "unit": 9,
+      "page": 131,
+      "text": "respiratory",
+      "pos": "adj",
+      "meaning": "thuộc về hô hấp"
+    }
+  },
+  {
+    "id": "en10-09-18",
+    "reviewed": {
+      "unit": 9,
+      "page": 131,
+      "text": "tortoise",
+      "pos": "n",
+      "meaning": "con rùa"
+    }
+  },
+  {
+    "id": "en10-09-19",
+    "reviewed": {
+      "unit": 9,
+      "page": 131,
+      "text": "upset",
+      "pos": "v",
+      "meaning": "làm rối loạn, xáo trộn"
+    }
+  },
+  {
+    "id": "en10-09-20",
+    "reviewed": {
+      "unit": 9,
+      "page": 131,
+      "text": "wildlife",
+      "pos": "n",
+      "meaning": "động vật hoang dã"
+    }
+  },
+  {
+    "id": "en10-10-01",
+    "reviewed": {
+      "unit": 10,
+      "page": 132,
+      "text": "aware",
+      "pos": "adj",
+      "meaning": "có nhận thức, ý thức được"
+    }
+  },
+  {
+    "id": "en10-10-02",
+    "reviewed": {
+      "unit": 10,
+      "page": 132,
+      "text": "brochure",
+      "pos": "n",
+      "meaning": "tờ quảng cáo"
+    }
+  },
+  {
+    "id": "en10-10-03",
+    "reviewed": {
+      "unit": 10,
+      "page": 132,
+      "text": "craft",
+      "pos": "n",
+      "meaning": "đồ thủ công"
+    }
+  },
+  {
+    "id": "en10-10-04",
+    "reviewed": {
+      "unit": 10,
+      "page": 132,
+      "text": "crowd",
+      "pos": "v",
+      "meaning": "đổ về, kéo về"
+    }
+  },
+  {
+    "id": "en10-10-05",
+    "reviewed": {
+      "unit": 10,
+      "page": 132,
+      "text": "culture",
+      "pos": "n",
+      "meaning": "văn hóa"
+    }
+  },
+  {
+    "id": "en10-10-06",
+    "reviewed": {
+      "unit": 10,
+      "page": 132,
+      "text": "ecotourism",
+      "pos": "n",
+      "meaning": "du lịch sinh thái"
+    }
+  },
+  {
+    "id": "en10-10-07",
+    "reviewed": {
+      "unit": 10,
+      "page": 132,
+      "text": "explore",
+      "pos": "v",
+      "meaning": "khám phá"
+    }
+  },
+  {
+    "id": "en10-10-08",
+    "reviewed": {
+      "unit": 10,
+      "page": 132,
+      "text": "floating market",
+      "pos": "n",
+      "meaning": "chợ nổi"
+    }
+  },
+  {
+    "id": "en10-10-09",
+    "reviewed": {
+      "unit": 10,
+      "page": 132,
+      "text": "follow",
+      "pos": "v",
+      "meaning": "đi theo"
+    }
+  },
+  {
+    "id": "en10-10-10",
+    "reviewed": {
+      "unit": 10,
+      "page": 132,
+      "text": "host",
+      "pos": "n",
+      "meaning": "chủ nhà"
+    }
+  },
+  {
+    "id": "en10-10-11",
+    "reviewed": {
+      "unit": 10,
+      "page": 132,
+      "text": "hunt",
+      "pos": "v",
+      "meaning": "săn bắn"
+    }
+  },
+  {
+    "id": "en10-10-12",
+    "reviewed": {
+      "unit": 10,
+      "page": 132,
+      "text": "impact",
+      "pos": "n",
+      "meaning": "tác động"
+    }
+  },
+  {
+    "id": "en10-10-13",
+    "reviewed": {
+      "unit": 10,
+      "page": 132,
+      "text": "local",
+      "pos": "adj",
+      "meaning": "tại địa phương"
+    }
+  },
+  {
+    "id": "en10-10-14",
+    "reviewed": {
+      "unit": 10,
+      "page": 132,
+      "text": "mass",
+      "pos": "adj",
+      "meaning": "theo số đông"
+    }
+  },
+  {
+    "id": "en10-10-15",
+    "reviewed": {
+      "unit": 10,
+      "page": 132,
+      "text": "path",
+      "pos": "n",
+      "meaning": "lối đi"
+    }
+  },
+  {
+    "id": "en10-10-16",
+    "reviewed": {
+      "unit": 10,
+      "page": 132,
+      "text": "profit",
+      "pos": "n",
+      "meaning": "lợi nhuận"
+    }
+  },
+  {
+    "id": "en10-10-17",
+    "reviewed": {
+      "unit": 10,
+      "page": 132,
+      "text": "protect",
+      "pos": "v",
+      "meaning": "bảo vệ"
+    }
+  },
+  {
+    "id": "en10-10-18",
+    "reviewed": {
+      "unit": 10,
+      "page": 132,
+      "text": "responsible",
+      "pos": "adj",
+      "meaning": "có trách nhiệm"
+    }
+  },
+  {
+    "id": "en10-10-19",
+    "reviewed": {
+      "unit": 10,
+      "page": 132,
+      "text": "souvenir",
+      "pos": "n",
+      "meaning": "quà lưu niệm"
+    }
+  },
+  {
+    "id": "en10-10-20",
+    "reviewed": {
+      "unit": 10,
+      "page": 132,
+      "text": "stalactite",
+      "pos": "n",
+      "meaning": "nhũ đá trong hang động"
+    }
+  },
+  {
+    "id": "en10-10-21",
+    "reviewed": {
+      "unit": 10,
+      "page": 132,
+      "text": "trail",
+      "pos": "n",
+      "meaning": "đường mòn"
+    }
+  },
+  {
+    "id": "en10-10-22",
+    "reviewed": {
+      "unit": 10,
+      "page": 132,
+      "text": "waste",
+      "pos": "v",
+      "meaning": "lãng phí"
+    }
+  },
+  {
+    "id": "en10-10-23",
+    "reviewed": {
+      "unit": 10,
+      "page": 132,
+      "text": "weave",
+      "pos": "v",
+      "meaning": "dệt"
+    }
+  },
+  {
+    "id": "en11-01-01",
+    "reviewed": {
+      "unit": 1,
+      "page": 128,
+      "text": "antibiotic",
+      "pos": "n",
+      "meaning": "thuốc kháng sinh"
+    }
+  },
+  {
+    "id": "en11-01-02",
+    "reviewed": {
+      "unit": 1,
+      "page": 128,
+      "text": "bacteria",
+      "pos": "n",
+      "meaning": "vi khuẩn"
+    }
+  },
+  {
+    "id": "en11-01-03",
+    "reviewed": {
+      "unit": 1,
+      "page": 128,
+      "text": "balanced",
+      "pos": "adj",
+      "meaning": "cân đối, cân bằng"
+    }
+  },
+  {
+    "id": "en11-01-04",
+    "reviewed": {
+      "unit": 1,
+      "page": 128,
+      "text": "cut down on",
+      "pos": "v",
+      "meaning": "cắt giảm"
+    }
+  },
+  {
+    "id": "en11-01-05",
+    "reviewed": {
+      "unit": 1,
+      "page": 128,
+      "text": "diameter",
+      "pos": "n",
+      "meaning": "đường kính"
+    }
+  },
+  {
+    "id": "en11-01-06",
+    "reviewed": {
+      "unit": 1,
+      "page": 128,
+      "text": "disease",
+      "pos": "n",
+      "meaning": "bệnh"
+    }
+  },
+  {
+    "id": "en11-01-07",
+    "reviewed": {
+      "unit": 1,
+      "page": 128,
+      "text": "energy",
+      "pos": "n",
+      "meaning": "năng lượng"
+    }
+  },
+  {
+    "id": "en11-01-08",
+    "reviewed": {
+      "unit": 1,
+      "page": 128,
+      "text": "examine",
+      "pos": "v",
+      "meaning": "kiểm tra, khám sức khỏe"
+    }
+  },
+  {
+    "id": "en11-01-09",
+    "reviewed": {
+      "unit": 1,
+      "page": 128,
+      "text": "fitness",
+      "pos": "n",
+      "meaning": "sự khỏe khoắn"
+    }
+  },
+  {
+    "id": "en11-01-10",
+    "reviewed": {
+      "unit": 1,
+      "page": 128,
+      "text": "food poisoning",
+      "pos": "n",
+      "meaning": "ngộ độc thức ăn"
+    }
+  },
+  {
+    "id": "en11-01-11",
+    "reviewed": {
+      "unit": 1,
+      "page": 128,
+      "text": "germ",
+      "pos": "n",
+      "meaning": "vi trùng"
+    }
+  },
+  {
+    "id": "en11-01-12",
+    "reviewed": {
+      "unit": 1,
+      "page": 128,
+      "text": "give up",
+      "pos": "v",
+      "meaning": "từ bỏ"
+    }
+  },
+  {
+    "id": "en11-01-13",
+    "reviewed": {
+      "unit": 1,
+      "page": 128,
+      "text": "illness",
+      "pos": "n",
+      "meaning": "sự ốm đau"
+    }
+  },
+  {
+    "id": "en11-01-14",
+    "reviewed": {
+      "unit": 1,
+      "page": 128,
+      "text": "infection",
+      "pos": "n",
+      "meaning": "sự lây nhiễm"
+    }
+  },
+  {
+    "id": "en11-01-15",
+    "reviewed": {
+      "unit": 1,
+      "page": 128,
+      "text": "ingredient",
+      "pos": "n",
+      "meaning": "thành phần, nguyên liệu"
+    }
+  },
+  {
+    "id": "en11-01-16",
+    "reviewed": {
+      "unit": 1,
+      "page": 128,
+      "text": "life expectancy",
+      "pos": "n",
+      "meaning": "tuổi thọ"
+    }
+  },
+  {
+    "id": "en11-01-17",
+    "reviewed": {
+      "unit": 1,
+      "page": 128,
+      "text": "muscle",
+      "pos": "n",
+      "meaning": "cơ bắp"
+    }
+  },
+  {
+    "id": "en11-01-18",
+    "reviewed": {
+      "unit": 1,
+      "page": 128,
+      "text": "nutrient",
+      "pos": "n",
+      "meaning": "chất dinh dưỡng"
+    }
+  },
+  {
+    "id": "en11-01-19",
+    "reviewed": {
+      "unit": 1,
+      "page": 128,
+      "text": "organism",
+      "pos": "n",
+      "meaning": "sinh vật, thực thể sống"
+    }
+  },
+  {
+    "id": "en11-01-20",
+    "reviewed": {
+      "unit": 1,
+      "page": 128,
+      "text": "press-up",
+      "pos": "n",
+      "meaning": "động tác chống đẩy"
+    }
+  },
+  {
+    "id": "en11-01-21",
+    "reviewed": {
+      "unit": 1,
+      "page": 128,
+      "text": "properly",
+      "pos": "adv",
+      "meaning": "một cách điều độ, hợp lí"
+    }
+  },
+  {
+    "id": "en11-01-22",
+    "reviewed": {
+      "unit": 1,
+      "page": 128,
+      "text": "recipe",
+      "pos": "n",
+      "meaning": "công thức nấu ăn"
+    }
+  },
+  {
+    "id": "en11-01-23",
+    "reviewed": {
+      "unit": 1,
+      "page": 128,
+      "text": "regular",
+      "pos": "adj",
+      "meaning": "đều đặn, thường xuyên"
+    }
+  },
+  {
+    "id": "en11-01-24",
+    "reviewed": {
+      "unit": 1,
+      "page": 128,
+      "text": "spread",
+      "pos": "n",
+      "meaning": "sự lây lan"
+    }
+  },
+  {
+    "id": "en11-01-25",
+    "reviewed": {
+      "unit": 1,
+      "page": 128,
+      "text": "star jump",
+      "pos": "n",
+      "meaning": "động tác nhảy dang tay chân"
+    }
+  },
+  {
+    "id": "en11-01-26",
+    "reviewed": {
+      "unit": 1,
+      "page": 128,
+      "text": "strength",
+      "pos": "n",
+      "meaning": "sức mạnh"
+    }
+  },
+  {
+    "id": "en11-01-27",
+    "reviewed": {
+      "unit": 1,
+      "page": 128,
+      "text": "suffer",
+      "pos": "v",
+      "meaning": "chịu đựng"
+    }
+  },
+  {
+    "id": "en11-01-28",
+    "reviewed": {
+      "unit": 1,
+      "page": 128,
+      "text": "treatment",
+      "pos": "n",
+      "meaning": "cách điều trị"
+    }
+  },
+  {
+    "id": "en11-01-29",
+    "reviewed": {
+      "unit": 1,
+      "page": 128,
+      "text": "tuberculosis",
+      "pos": "n",
+      "meaning": "bệnh lao phổi"
+    }
+  },
+  {
+    "id": "en11-01-30",
+    "reviewed": {
+      "unit": 1,
+      "page": 128,
+      "text": "virus",
+      "pos": "n",
+      "meaning": "vi-rút"
+    }
+  },
+  {
+    "id": "en11-01-31",
+    "reviewed": {
+      "unit": 1,
+      "page": 128,
+      "text": "work out",
+      "pos": "v",
+      "meaning": "tập thể dục"
+    }
+  },
+  {
+    "id": "en11-02-01",
+    "reviewed": {
+      "unit": 2,
+      "page": 129,
+      "text": "adapt",
+      "pos": "v",
+      "meaning": "thích nghi, thay đổi cho phù hợp"
+    }
+  },
+  {
+    "id": "en11-02-02",
+    "reviewed": {
+      "unit": 2,
+      "page": 129,
+      "text": "argument",
+      "pos": "n",
+      "meaning": "tranh luận, tranh cãi"
+    }
+  },
+  {
+    "id": "en11-02-03",
+    "reviewed": {
+      "unit": 2,
+      "page": 129,
+      "text": "characteristic",
+      "pos": "n",
+      "meaning": "đặc tính, đặc điểm"
+    }
+  },
+  {
+    "id": "en11-02-04",
+    "reviewed": {
+      "unit": 2,
+      "page": 129,
+      "text": "conflict",
+      "pos": "n",
+      "meaning": "sự xung đột, va chạm"
+    }
+  },
+  {
+    "id": "en11-02-05",
+    "reviewed": {
+      "unit": 2,
+      "page": 129,
+      "text": "curious",
+      "pos": "adj",
+      "meaning": "tò mò, muốn tìm hiểu"
+    }
+  },
+  {
+    "id": "en11-02-06",
+    "reviewed": {
+      "unit": 2,
+      "page": 129,
+      "text": "digital native",
+      "pos": "n",
+      "meaning": "người sinh ra trong thời đại công nghệ và Internet"
+    }
+  },
+  {
+    "id": "en11-02-07",
+    "reviewed": {
+      "unit": 2,
+      "page": 129,
+      "text": "experience",
+      "pos": "n, v",
+      "meaning": "trải nghiệm; trải qua"
+    }
+  },
+  {
+    "id": "en11-02-08",
+    "reviewed": {
+      "unit": 2,
+      "page": 129,
+      "text": "extended family",
+      "pos": "n",
+      "meaning": "gia đình đa thế hệ, đại gia đình"
+    }
+  },
+  {
+    "id": "en11-02-09",
+    "reviewed": {
+      "unit": 2,
+      "page": 129,
+      "text": "freedom",
+      "pos": "n",
+      "meaning": "sự tự do"
+    }
+  },
+  {
+    "id": "en11-02-10",
+    "reviewed": {
+      "unit": 2,
+      "page": 129,
+      "text": "generation gap",
+      "pos": "n",
+      "meaning": "khoảng cách giữa các thế hệ"
+    }
+  },
+  {
+    "id": "en11-02-11",
+    "reviewed": {
+      "unit": 2,
+      "page": 129,
+      "text": "hire",
+      "pos": "v",
+      "meaning": "thuê nhân công, thuê người làm"
+    }
+  },
+  {
+    "id": "en11-02-12",
+    "reviewed": {
+      "unit": 2,
+      "page": 129,
+      "text": "honesty",
+      "pos": "n",
+      "meaning": "tính trung thực, chân thật"
+    }
+  },
+  {
+    "id": "en11-02-13",
+    "reviewed": {
+      "unit": 2,
+      "page": 129,
+      "text": "individualism",
+      "pos": "n",
+      "meaning": "chủ nghĩa cá nhân"
+    }
+  },
+  {
+    "id": "en11-02-14",
+    "reviewed": {
+      "unit": 2,
+      "page": 129,
+      "text": "influence",
+      "pos": "v",
+      "meaning": "gây ảnh hưởng"
+    }
+  },
+  {
+    "id": "en11-02-15",
+    "reviewed": {
+      "unit": 2,
+      "page": 129,
+      "text": "limit",
+      "pos": "v",
+      "meaning": "giới hạn, hạn chế"
+    }
+  },
+  {
+    "id": "en11-02-16",
+    "reviewed": {
+      "unit": 2,
+      "page": 129,
+      "text": "nuclear family",
+      "pos": "n",
+      "meaning": "gia đình hạt nhân, gia đình nhỏ"
+    }
+  },
+  {
+    "id": "en11-02-17",
+    "reviewed": {
+      "unit": 2,
+      "page": 129,
+      "text": "screen time",
+      "pos": "n",
+      "meaning": "thời gian sử dụng thiết bị điện tử"
+    }
+  },
+  {
+    "id": "en11-02-18",
+    "reviewed": {
+      "unit": 2,
+      "page": 129,
+      "text": "social media",
+      "pos": "n",
+      "meaning": "phương tiện truyền thông mạng xã hội"
+    }
+  },
+  {
+    "id": "en11-02-19",
+    "reviewed": {
+      "unit": 2,
+      "page": 129,
+      "text": "value",
+      "pos": "n, v",
+      "meaning": "giá trị; coi trọng"
+    }
+  },
+  {
+    "id": "en11-02-20",
+    "reviewed": {
+      "unit": 2,
+      "page": 129,
+      "text": "view",
+      "pos": "n",
+      "meaning": "quan điểm"
+    }
+  },
+  {
+    "id": "en11-03-01",
+    "reviewed": {
+      "unit": 3,
+      "page": 129,
+      "text": "article",
+      "pos": "n",
+      "meaning": "bài báo"
+    }
+  },
+  {
+    "id": "en11-03-02",
+    "reviewed": {
+      "unit": 3,
+      "page": 129,
+      "text": "card reader",
+      "pos": "n",
+      "meaning": "thiết bị đọc thẻ"
+    }
+  },
+  {
+    "id": "en11-03-03",
+    "reviewed": {
+      "unit": 3,
+      "page": 129,
+      "text": "city dweller",
+      "pos": "n",
+      "meaning": "người dân thành phố"
+    }
+  },
+  {
+    "id": "en11-03-04",
+    "reviewed": {
+      "unit": 3,
+      "page": 129,
+      "text": "cycle path",
+      "pos": "n",
+      "meaning": "làn đường dành cho xe đạp"
+    }
+  },
+  {
+    "id": "en11-03-05",
+    "reviewed": {
+      "unit": 3,
+      "page": 130,
+      "text": "efficiently",
+      "pos": "adv",
+      "meaning": "có hiệu quả"
+    }
+  },
+  {
+    "id": "en11-03-06",
+    "reviewed": {
+      "unit": 3,
+      "page": 130,
+      "text": "high-rise",
+      "pos": "adj",
+      "meaning": "cao tầng, có nhiều tầng"
+    }
+  },
+  {
+    "id": "en11-03-07",
+    "reviewed": {
+      "unit": 3,
+      "page": 130,
+      "text": "infrastructure",
+      "pos": "n",
+      "meaning": "cơ sở hạ tầng"
+    }
+  },
+  {
+    "id": "en11-03-08",
+    "reviewed": {
+      "unit": 3,
+      "page": 130,
+      "text": "interact",
+      "pos": "v",
+      "meaning": "tương tác"
+    }
+  },
+  {
+    "id": "en11-03-09",
+    "reviewed": {
+      "unit": 3,
+      "page": 130,
+      "text": "liveable",
+      "pos": "adj",
+      "meaning": "đáng sống"
+    }
+  },
+  {
+    "id": "en11-03-10",
+    "reviewed": {
+      "unit": 3,
+      "page": 130,
+      "text": "neighbourhood",
+      "pos": "n",
+      "meaning": "khu dân cư"
+    }
+  },
+  {
+    "id": "en11-03-11",
+    "reviewed": {
+      "unit": 3,
+      "page": 130,
+      "text": "operate",
+      "pos": "v",
+      "meaning": "vận hành"
+    }
+  },
+  {
+    "id": "en11-03-12",
+    "reviewed": {
+      "unit": 3,
+      "page": 130,
+      "text": "pedestrian",
+      "pos": "n",
+      "meaning": "người đi bộ"
+    }
+  },
+  {
+    "id": "en11-03-13",
+    "reviewed": {
+      "unit": 3,
+      "page": 130,
+      "text": "privacy",
+      "pos": "n",
+      "meaning": "sự riêng tư"
+    }
+  },
+  {
+    "id": "en11-03-14",
+    "reviewed": {
+      "unit": 3,
+      "page": 130,
+      "text": "roof garden",
+      "pos": "n",
+      "meaning": "vườn trên sân thượng"
+    }
+  },
+  {
+    "id": "en11-03-15",
+    "reviewed": {
+      "unit": 3,
+      "page": 130,
+      "text": "sense of community",
+      "pos": "n",
+      "meaning": "ý thức cộng đồng"
+    }
+  },
+  {
+    "id": "en11-03-16",
+    "reviewed": {
+      "unit": 3,
+      "page": 130,
+      "text": "sensor",
+      "pos": "n",
+      "meaning": "cảm biến"
+    }
+  },
+  {
+    "id": "en11-03-17",
+    "reviewed": {
+      "unit": 3,
+      "page": 130,
+      "text": "skyscraper",
+      "pos": "n",
+      "meaning": "tòa nhà chọc trời"
+    }
+  },
+  {
+    "id": "en11-03-18",
+    "reviewed": {
+      "unit": 3,
+      "page": 130,
+      "text": "smart city",
+      "pos": "n",
+      "meaning": "thành phố thông minh"
+    }
+  },
+  {
+    "id": "en11-03-19",
+    "reviewed": {
+      "unit": 3,
+      "page": 130,
+      "text": "sustainable",
+      "pos": "adj",
+      "meaning": "bền vững"
+    }
+  },
+  {
+    "id": "en11-03-20",
+    "reviewed": {
+      "unit": 3,
+      "page": 130,
+      "text": "urban centre",
+      "pos": "n",
+      "meaning": "khu đô thị, trung tâm đô thị"
+    }
+  },
+  {
+    "id": "en11-04-01",
+    "reviewed": {
+      "unit": 4,
+      "page": 130,
+      "text": "apply (for)",
+      "pos": "v",
+      "meaning": "xin việc, ứng cử"
+    }
+  },
+  {
+    "id": "en11-04-02",
+    "reviewed": {
+      "unit": 4,
+      "page": 130,
+      "text": "celebration",
+      "pos": "n",
+      "meaning": "lễ kỉ niệm, lễ tổ chức"
+    }
+  },
+  {
+    "id": "en11-04-03",
+    "reviewed": {
+      "unit": 4,
+      "page": 130,
+      "text": "community",
+      "pos": "n",
+      "meaning": "cộng đồng"
+    }
+  },
+  {
+    "id": "en11-04-04",
+    "reviewed": {
+      "unit": 4,
+      "page": 130,
+      "text": "compliment",
+      "pos": "n",
+      "meaning": "lời khen"
+    }
+  },
+  {
+    "id": "en11-04-05",
+    "reviewed": {
+      "unit": 4,
+      "page": 130,
+      "text": "contribution",
+      "pos": "n",
+      "meaning": "sự đóng góp, cống hiến"
+    }
+  },
+  {
+    "id": "en11-04-06",
+    "reviewed": {
+      "unit": 4,
+      "page": 130,
+      "text": "cultural exchange",
+      "pos": "n",
+      "meaning": "sự trao đổi văn hóa"
+    }
+  },
+  {
+    "id": "en11-04-07",
+    "reviewed": {
+      "unit": 4,
+      "page": 130,
+      "text": "current",
+      "pos": "adj",
+      "meaning": "hiện tại, đương đại"
+    }
+  },
+  {
+    "id": "en11-04-08",
+    "reviewed": {
+      "unit": 4,
+      "page": 130,
+      "text": "development",
+      "pos": "n",
+      "meaning": "sự phát triển"
+    }
+  },
+  {
+    "id": "en11-04-09",
+    "reviewed": {
+      "unit": 4,
+      "page": 130,
+      "text": "eye-opening",
+      "pos": "adj",
+      "meaning": "mở mang tầm mắt"
+    }
+  },
+  {
+    "id": "en11-04-10",
+    "reviewed": {
+      "unit": 4,
+      "page": 130,
+      "text": "honour",
+      "pos": "v",
+      "meaning": "thể hiện sự kính trọng"
+    }
+  },
+  {
+    "id": "en11-04-11",
+    "reviewed": {
+      "unit": 4,
+      "page": 130,
+      "text": "issue",
+      "pos": "n",
+      "meaning": "vấn đề"
+    }
+  },
+  {
+    "id": "en11-04-12",
+    "reviewed": {
+      "unit": 4,
+      "page": 130,
+      "text": "leadership skills",
+      "pos": "n",
+      "meaning": "kĩ năng lãnh đạo"
+    }
+  },
+  {
+    "id": "en11-04-13",
+    "reviewed": {
+      "unit": 4,
+      "page": 130,
+      "text": "live-stream",
+      "pos": "v",
+      "meaning": "phát sóng trực tuyến"
+    }
+  },
+  {
+    "id": "en11-04-14",
+    "reviewed": {
+      "unit": 4,
+      "page": 130,
+      "text": "politics",
+      "pos": "n",
+      "meaning": "chính trị"
+    }
+  },
+  {
+    "id": "en11-04-15",
+    "reviewed": {
+      "unit": 4,
+      "page": 130,
+      "text": "promote",
+      "pos": "v",
+      "meaning": "thúc đẩy, khuyến mãi, quảng bá"
+    }
+  },
+  {
+    "id": "en11-04-16",
+    "reviewed": {
+      "unit": 4,
+      "page": 130,
+      "text": "proposal",
+      "pos": "n",
+      "meaning": "lời đề xuất, bản đề xuất"
+    }
+  },
+  {
+    "id": "en11-04-17",
+    "reviewed": {
+      "unit": 4,
+      "page": 130,
+      "text": "propose",
+      "pos": "v",
+      "meaning": "đề xuất"
+    }
+  },
+  {
+    "id": "en11-04-18",
+    "reviewed": {
+      "unit": 4,
+      "page": 131,
+      "text": "qualify",
+      "pos": "v",
+      "meaning": "đủ tiêu chuẩn, đủ khả năng"
+    }
+  },
+  {
+    "id": "en11-04-19",
+    "reviewed": {
+      "unit": 4,
+      "page": 131,
+      "text": "region",
+      "pos": "n",
+      "meaning": "vùng"
+    }
+  },
+  {
+    "id": "en11-04-20",
+    "reviewed": {
+      "unit": 4,
+      "page": 131,
+      "text": "relation",
+      "pos": "n",
+      "meaning": "mối quan hệ"
+    }
+  },
+  {
+    "id": "en11-04-21",
+    "reviewed": {
+      "unit": 4,
+      "page": 131,
+      "text": "represent",
+      "pos": "v",
+      "meaning": "đại diện, tượng trưng"
+    }
+  },
+  {
+    "id": "en11-04-22",
+    "reviewed": {
+      "unit": 4,
+      "page": 131,
+      "text": "representative",
+      "pos": "n",
+      "meaning": "người đại diện"
+    }
+  },
+  {
+    "id": "en11-04-23",
+    "reviewed": {
+      "unit": 4,
+      "page": 131,
+      "text": "strengthen",
+      "pos": "v",
+      "meaning": "tăng cường, đẩy mạnh"
+    }
+  },
+  {
+    "id": "en11-04-24",
+    "reviewed": {
+      "unit": 4,
+      "page": 131,
+      "text": "support",
+      "pos": "v",
+      "meaning": "hỗ trợ"
+    }
+  },
+  {
+    "id": "en11-04-25",
+    "reviewed": {
+      "unit": 4,
+      "page": 131,
+      "text": "take part (in)",
+      "pos": "v",
+      "meaning": "tham gia"
+    }
+  },
+  {
+    "id": "en11-04-26",
+    "reviewed": {
+      "unit": 4,
+      "page": 131,
+      "text": "volunteer",
+      "pos": "v, n",
+      "meaning": "tình nguyện; tình nguyện viên"
+    }
+  },
+  {
+    "id": "en11-04-27",
+    "reviewed": {
+      "unit": 4,
+      "page": 131,
+      "text": "youth",
+      "pos": "n",
+      "meaning": "tuổi trẻ"
+    }
+  },
+  {
+    "id": "en11-05-01",
+    "reviewed": {
+      "unit": 5,
+      "page": 131,
+      "text": "atmosphere",
+      "pos": "n",
+      "meaning": "khí quyển"
+    }
+  },
+  {
+    "id": "en11-05-02",
+    "reviewed": {
+      "unit": 5,
+      "page": 131,
+      "text": "balance",
+      "pos": "n",
+      "meaning": "sự cân bằng"
+    }
+  },
+  {
+    "id": "en11-05-03",
+    "reviewed": {
+      "unit": 5,
+      "page": 131,
+      "text": "carbon dioxide",
+      "pos": "n",
+      "meaning": "khí cacbonic (CO₂)"
+    }
+  },
+  {
+    "id": "en11-05-04",
+    "reviewed": {
+      "unit": 5,
+      "page": 131,
+      "text": "coal",
+      "pos": "n",
+      "meaning": "than đá"
+    }
+  },
+  {
+    "id": "en11-05-05",
+    "reviewed": {
+      "unit": 5,
+      "page": 131,
+      "text": "consequence",
+      "pos": "n",
+      "meaning": "hậu quả, kết quả"
+    }
+  },
+  {
+    "id": "en11-05-06",
+    "reviewed": {
+      "unit": 5,
+      "page": 131,
+      "text": "cut down",
+      "pos": "v",
+      "meaning": "chặt, đốn cây"
+    }
+  },
+  {
+    "id": "en11-05-07",
+    "reviewed": {
+      "unit": 5,
+      "page": 131,
+      "text": "deforestation",
+      "pos": "n",
+      "meaning": "sự phá rừng"
+    }
+  },
+  {
+    "id": "en11-05-08",
+    "reviewed": {
+      "unit": 5,
+      "page": 131,
+      "text": "emission",
+      "pos": "n",
+      "meaning": "sự phát thải"
+    }
+  },
+  {
+    "id": "en11-05-09",
+    "reviewed": {
+      "unit": 5,
+      "page": 131,
+      "text": "environment",
+      "pos": "n",
+      "meaning": "môi trường"
+    }
+  },
+  {
+    "id": "en11-05-10",
+    "reviewed": {
+      "unit": 5,
+      "page": 131,
+      "text": "farming",
+      "pos": "n",
+      "meaning": "nghề nông"
+    }
+  },
+  {
+    "id": "en11-05-11",
+    "reviewed": {
+      "unit": 5,
+      "page": 131,
+      "text": "farmland",
+      "pos": "n",
+      "meaning": "đất chăn nuôi, trồng trọt"
+    }
+  },
+  {
+    "id": "en11-05-12",
+    "reviewed": {
+      "unit": 5,
+      "page": 131,
+      "text": "fossil fuel",
+      "pos": "n",
+      "meaning": "nhiên liệu hóa thạch"
+    }
+  },
+  {
+    "id": "en11-05-13",
+    "reviewed": {
+      "unit": 5,
+      "page": 131,
+      "text": "global warming",
+      "pos": "n",
+      "meaning": "sự nóng lên toàn cầu"
+    }
+  },
+  {
+    "id": "en11-05-14",
+    "reviewed": {
+      "unit": 5,
+      "page": 131,
+      "text": "heat-trapping",
+      "pos": "adj",
+      "meaning": "giữ nhiệt"
+    }
+  },
+  {
+    "id": "en11-05-15",
+    "reviewed": {
+      "unit": 5,
+      "page": 131,
+      "text": "human activity",
+      "pos": "n",
+      "meaning": "hoạt động của con người"
+    }
+  },
+  {
+    "id": "en11-05-16",
+    "reviewed": {
+      "unit": 5,
+      "page": 131,
+      "text": "impact",
+      "pos": "n",
+      "meaning": "tác động, ảnh hưởng"
+    }
+  },
+  {
+    "id": "en11-05-17",
+    "reviewed": {
+      "unit": 5,
+      "page": 131,
+      "text": "leaflet",
+      "pos": "n",
+      "meaning": "tờ rơi"
+    }
+  },
+  {
+    "id": "en11-05-18",
+    "reviewed": {
+      "unit": 5,
+      "page": 131,
+      "text": "methane",
+      "pos": "n",
+      "meaning": "khí metan (CH₄)"
+    }
+  },
+  {
+    "id": "en11-05-19",
+    "reviewed": {
+      "unit": 5,
+      "page": 131,
+      "text": "pollutant",
+      "pos": "n",
+      "meaning": "chất gây ô nhiễm"
+    }
+  },
+  {
+    "id": "en11-05-20",
+    "reviewed": {
+      "unit": 5,
+      "page": 131,
+      "text": "release",
+      "pos": "v",
+      "meaning": "thoát ra, phát thải"
+    }
+  },
+  {
+    "id": "en11-05-21",
+    "reviewed": {
+      "unit": 5,
+      "page": 131,
+      "text": "renewable",
+      "pos": "adj",
+      "meaning": "tái tạo"
+    }
+  },
+  {
+    "id": "en11-05-22",
+    "reviewed": {
+      "unit": 5,
+      "page": 131,
+      "text": "sea level",
+      "pos": "n",
+      "meaning": "mực nước biển"
+    }
+  },
+  {
+    "id": "en11-05-23",
+    "reviewed": {
+      "unit": 5,
+      "page": 131,
+      "text": "soil",
+      "pos": "n",
+      "meaning": "đất trồng"
+    }
+  },
+  {
+    "id": "en11-05-24",
+    "reviewed": {
+      "unit": 5,
+      "page": 131,
+      "text": "soot",
+      "pos": "n",
+      "meaning": "bồ hóng, muội"
+    }
+  },
+  {
+    "id": "en11-05-25",
+    "reviewed": {
+      "unit": 5,
+      "page": 131,
+      "text": "temperature",
+      "pos": "n",
+      "meaning": "nhiệt độ"
+    }
+  },
+  {
+    "id": "en11-05-26",
+    "reviewed": {
+      "unit": 5,
+      "page": 131,
+      "text": "waste",
+      "pos": "n",
+      "meaning": "rác, chất thải"
+    }
+  },
+  {
+    "id": "en11-06-01",
+    "reviewed": {
+      "unit": 6,
+      "page": 132,
+      "text": "ancient",
+      "pos": "adj",
+      "meaning": "cổ kính"
+    }
+  },
+  {
+    "id": "en11-06-02",
+    "reviewed": {
+      "unit": 6,
+      "page": 132,
+      "text": "appreciate",
+      "pos": "v",
+      "meaning": "hiểu rõ giá trị, đánh giá cao"
+    }
+  },
+  {
+    "id": "en11-06-03",
+    "reviewed": {
+      "unit": 6,
+      "page": 132,
+      "text": "citadel",
+      "pos": "n",
+      "meaning": "thành trì"
+    }
+  },
+  {
+    "id": "en11-06-04",
+    "reviewed": {
+      "unit": 6,
+      "page": 132,
+      "text": "complex",
+      "pos": "n",
+      "meaning": "quần thể, tổ hợp"
+    }
+  },
+  {
+    "id": "en11-06-05",
+    "reviewed": {
+      "unit": 6,
+      "page": 132,
+      "text": "crowdfunding",
+      "pos": "n",
+      "meaning": "việc huy động vốn từ cộng đồng"
+    }
+  },
+  {
+    "id": "en11-06-06",
+    "reviewed": {
+      "unit": 6,
+      "page": 132,
+      "text": "festive",
+      "pos": "adj",
+      "meaning": "thuộc ngày lễ, có không khí lễ hội"
+    }
+  },
+  {
+    "id": "en11-06-07",
+    "reviewed": {
+      "unit": 6,
+      "page": 132,
+      "text": "fine",
+      "pos": "n",
+      "meaning": "tiền phạt"
+    }
+  },
+  {
+    "id": "en11-06-08",
+    "reviewed": {
+      "unit": 6,
+      "page": 132,
+      "text": "folk",
+      "pos": "adj",
+      "meaning": "thuộc về dân gian"
+    }
+  },
+  {
+    "id": "en11-06-09",
+    "reviewed": {
+      "unit": 6,
+      "page": 132,
+      "text": "heritage",
+      "pos": "n",
+      "meaning": "di sản"
+    }
+  },
+  {
+    "id": "en11-06-10",
+    "reviewed": {
+      "unit": 6,
+      "page": 132,
+      "text": "historic",
+      "pos": "adj",
+      "meaning": "quan trọng, có giá trị lịch sử"
+    }
+  },
+  {
+    "id": "en11-06-11",
+    "reviewed": {
+      "unit": 6,
+      "page": 132,
+      "text": "historical",
+      "pos": "adj",
+      "meaning": "thuộc về lịch sử, mang tính lịch sử"
+    }
+  },
+  {
+    "id": "en11-06-12",
+    "reviewed": {
+      "unit": 6,
+      "page": 132,
+      "text": "imperial",
+      "pos": "adj",
+      "meaning": "thuộc về hoàng tộc"
+    }
+  },
+  {
+    "id": "en11-06-13",
+    "reviewed": {
+      "unit": 6,
+      "page": 132,
+      "text": "landscape",
+      "pos": "n",
+      "meaning": "phong cảnh"
+    }
+  },
+  {
+    "id": "en11-06-14",
+    "reviewed": {
+      "unit": 6,
+      "page": 132,
+      "text": "limestone",
+      "pos": "n",
+      "meaning": "đá vôi"
+    }
+  },
+  {
+    "id": "en11-06-15",
+    "reviewed": {
+      "unit": 6,
+      "page": 132,
+      "text": "monument",
+      "pos": "n",
+      "meaning": "lăng mộ, đài kỉ niệm, công trình kiến trúc"
+    }
+  },
+  {
+    "id": "en11-06-16",
+    "reviewed": {
+      "unit": 6,
+      "page": 132,
+      "text": "performing arts",
+      "pos": "n",
+      "meaning": "nghệ thuật biểu diễn"
+    }
+  },
+  {
+    "id": "en11-06-17",
+    "reviewed": {
+      "unit": 6,
+      "page": 132,
+      "text": "preserve",
+      "pos": "v",
+      "meaning": "bảo tồn"
+    }
+  },
+  {
+    "id": "en11-06-18",
+    "reviewed": {
+      "unit": 6,
+      "page": 132,
+      "text": "restore",
+      "pos": "v",
+      "meaning": "khôi phục, sửa lại"
+    }
+  },
+  {
+    "id": "en11-06-19",
+    "reviewed": {
+      "unit": 6,
+      "page": 132,
+      "text": "state",
+      "pos": "n",
+      "meaning": "hiện trạng, tình trạng"
+    }
+  },
+  {
+    "id": "en11-06-20",
+    "reviewed": {
+      "unit": 6,
+      "page": 132,
+      "text": "temple",
+      "pos": "n",
+      "meaning": "đền, miếu"
+    }
+  },
+  {
+    "id": "en11-06-21",
+    "reviewed": {
+      "unit": 6,
+      "page": 132,
+      "text": "trending",
+      "pos": "adj",
+      "meaning": "theo xu hướng"
+    }
+  },
+  {
+    "id": "en11-06-22",
+    "reviewed": {
+      "unit": 6,
+      "page": 132,
+      "text": "valley",
+      "pos": "n",
+      "meaning": "thung lũng"
+    }
+  },
+  {
+    "id": "en11-07-01",
+    "reviewed": {
+      "unit": 7,
+      "page": 132,
+      "text": "academic",
+      "pos": "adj",
+      "meaning": "có tính chất học thuật, liên quan tới học tập"
+    }
+  },
+  {
+    "id": "en11-07-02",
+    "reviewed": {
+      "unit": 7,
+      "page": 132,
+      "text": "apprenticeship",
+      "pos": "n",
+      "meaning": "thời gian học nghề, học việc thực tế"
+    }
+  },
+  {
+    "id": "en11-07-03",
+    "reviewed": {
+      "unit": 7,
+      "page": 132,
+      "text": "bachelor's degree",
+      "pos": "n",
+      "meaning": "bằng cử nhân"
+    }
+  },
+  {
+    "id": "en11-07-04",
+    "reviewed": {
+      "unit": 7,
+      "page": 132,
+      "text": "brochure",
+      "pos": "n",
+      "meaning": "ấn phẩm quảng cáo, giới thiệu"
+    }
+  },
+  {
+    "id": "en11-07-05",
+    "reviewed": {
+      "unit": 7,
+      "page": 132,
+      "text": "doctorate",
+      "pos": "n",
+      "meaning": "bằng tiến sĩ"
+    }
+  },
+  {
+    "id": "en11-07-06",
+    "reviewed": {
+      "unit": 7,
+      "page": 133,
+      "text": "entrance exam",
+      "pos": "n",
+      "meaning": "kì thi đầu vào"
+    }
+  },
+  {
+    "id": "en11-07-07",
+    "reviewed": {
+      "unit": 7,
+      "page": 133,
+      "text": "formal",
+      "pos": "adj",
+      "meaning": "chính quy, có hệ thống"
+    }
+  },
+  {
+    "id": "en11-07-08",
+    "reviewed": {
+      "unit": 7,
+      "page": 133,
+      "text": "graduation",
+      "pos": "n",
+      "meaning": "sự tốt nghiệp, lễ tốt nghiệp"
+    }
+  },
+  {
+    "id": "en11-07-09",
+    "reviewed": {
+      "unit": 7,
+      "page": 133,
+      "text": "higher education",
+      "pos": "n",
+      "meaning": "giáo dục đại học"
+    }
+  },
+  {
+    "id": "en11-07-10",
+    "reviewed": {
+      "unit": 7,
+      "page": 133,
+      "text": "institution",
+      "pos": "n",
+      "meaning": "cơ sở, viện đào tạo"
+    }
+  },
+  {
+    "id": "en11-07-11",
+    "reviewed": {
+      "unit": 7,
+      "page": 133,
+      "text": "manage",
+      "pos": "v",
+      "meaning": "cố gắng làm được việc gì đó"
+    }
+  },
+  {
+    "id": "en11-07-12",
+    "reviewed": {
+      "unit": 7,
+      "page": 133,
+      "text": "master's degree",
+      "pos": "n",
+      "meaning": "bằng thạc sĩ"
+    }
+  },
+  {
+    "id": "en11-07-13",
+    "reviewed": {
+      "unit": 7,
+      "page": 133,
+      "text": "mechanic",
+      "pos": "n",
+      "meaning": "thợ cơ khí"
+    }
+  },
+  {
+    "id": "en11-07-14",
+    "reviewed": {
+      "unit": 7,
+      "page": 133,
+      "text": "professional",
+      "pos": "adj",
+      "meaning": "chuyên nghiệp, nhà nghề"
+    }
+  },
+  {
+    "id": "en11-07-15",
+    "reviewed": {
+      "unit": 7,
+      "page": 133,
+      "text": "qualification",
+      "pos": "n",
+      "meaning": "trình độ chuyên môn, văn bằng"
+    }
+  },
+  {
+    "id": "en11-07-16",
+    "reviewed": {
+      "unit": 7,
+      "page": 133,
+      "text": "school-leaver",
+      "pos": "n",
+      "meaning": "học sinh tốt nghiệp trung học phổ thông"
+    }
+  },
+  {
+    "id": "en11-07-17",
+    "reviewed": {
+      "unit": 7,
+      "page": 133,
+      "text": "sixth-form college",
+      "pos": "n",
+      "meaning": "trường dành cho học sinh 16–19 tuổi chuẩn bị vào đại học"
+    }
+  },
+  {
+    "id": "en11-07-18",
+    "reviewed": {
+      "unit": 7,
+      "page": 133,
+      "text": "vocational school",
+      "pos": "n",
+      "meaning": "trường dạy nghề"
+    }
+  },
+  {
+    "id": "en11-08-01",
+    "reviewed": {
+      "unit": 8,
+      "page": 133,
+      "text": "achieve",
+      "pos": "v",
+      "meaning": "đạt được, giành được"
+    }
+  },
+  {
+    "id": "en11-08-02",
+    "reviewed": {
+      "unit": 8,
+      "page": 133,
+      "text": "carry out",
+      "pos": "v",
+      "meaning": "tiến hành"
+    }
+  },
+  {
+    "id": "en11-08-03",
+    "reviewed": {
+      "unit": 8,
+      "page": 133,
+      "text": "combine",
+      "pos": "v",
+      "meaning": "kết hợp"
+    }
+  },
+  {
+    "id": "en11-08-04",
+    "reviewed": {
+      "unit": 8,
+      "page": 133,
+      "text": "come up with",
+      "pos": "v",
+      "meaning": "nghĩ ra, nảy ra"
+    }
+  },
+  {
+    "id": "en11-08-05",
+    "reviewed": {
+      "unit": 8,
+      "page": 133,
+      "text": "confidence",
+      "pos": "n",
+      "meaning": "sự tự tin"
+    }
+  },
+  {
+    "id": "en11-08-06",
+    "reviewed": {
+      "unit": 8,
+      "page": 133,
+      "text": "confident",
+      "pos": "adj",
+      "meaning": "tự tin"
+    }
+  },
+  {
+    "id": "en11-08-07",
+    "reviewed": {
+      "unit": 8,
+      "page": 133,
+      "text": "deal with",
+      "pos": "v",
+      "meaning": "giải quyết, đối phó"
+    }
+  },
+  {
+    "id": "en11-08-08",
+    "reviewed": {
+      "unit": 8,
+      "page": 133,
+      "text": "decision-making skills",
+      "pos": "n",
+      "meaning": "kĩ năng đưa ra quyết định"
+    }
+  },
+  {
+    "id": "en11-08-09",
+    "reviewed": {
+      "unit": 8,
+      "page": 133,
+      "text": "get around",
+      "pos": "v",
+      "meaning": "đi lại"
+    }
+  },
+  {
+    "id": "en11-08-10",
+    "reviewed": {
+      "unit": 8,
+      "page": 133,
+      "text": "get into the habit of",
+      "pos": "v",
+      "meaning": "tạo thói quen"
+    }
+  },
+  {
+    "id": "en11-08-11",
+    "reviewed": {
+      "unit": 8,
+      "page": 133,
+      "text": "independence",
+      "pos": "n",
+      "meaning": "sự độc lập"
+    }
+  },
+  {
+    "id": "en11-08-12",
+    "reviewed": {
+      "unit": 8,
+      "page": 133,
+      "text": "independent",
+      "pos": "adj",
+      "meaning": "độc lập, không lệ thuộc"
+    }
+  },
+  {
+    "id": "en11-08-13",
+    "reviewed": {
+      "unit": 8,
+      "page": 133,
+      "text": "learner",
+      "pos": "n",
+      "meaning": "người học"
+    }
+  },
+  {
+    "id": "en11-08-14",
+    "reviewed": {
+      "unit": 8,
+      "page": 133,
+      "text": "learning goal",
+      "pos": "n",
+      "meaning": "mục tiêu học tập"
+    }
+  },
+  {
+    "id": "en11-08-15",
+    "reviewed": {
+      "unit": 8,
+      "page": 133,
+      "text": "life skill",
+      "pos": "n",
+      "meaning": "kĩ năng sống"
+    }
+  },
+  {
+    "id": "en11-08-16",
+    "reviewed": {
+      "unit": 8,
+      "page": 133,
+      "text": "make use of",
+      "pos": "v",
+      "meaning": "tận dụng"
+    }
+  },
+  {
+    "id": "en11-08-17",
+    "reviewed": {
+      "unit": 8,
+      "page": 133,
+      "text": "manage",
+      "pos": "v",
+      "meaning": "quản lí"
+    }
+  },
+  {
+    "id": "en11-08-18",
+    "reviewed": {
+      "unit": 8,
+      "page": 133,
+      "text": "measure",
+      "pos": "v",
+      "meaning": "đo"
+    }
+  },
+  {
+    "id": "en11-08-19",
+    "reviewed": {
+      "unit": 8,
+      "page": 134,
+      "text": "money-management skills",
+      "pos": "n",
+      "meaning": "kĩ năng quản lí tiền"
+    }
+  },
+  {
+    "id": "en11-08-20",
+    "reviewed": {
+      "unit": 8,
+      "page": 134,
+      "text": "remove",
+      "pos": "v",
+      "meaning": "lấy ra, loại bỏ"
+    }
+  },
+  {
+    "id": "en11-08-21",
+    "reviewed": {
+      "unit": 8,
+      "page": 134,
+      "text": "responsibility",
+      "pos": "n",
+      "meaning": "sự chịu trách nhiệm, trách nhiệm"
+    }
+  },
+  {
+    "id": "en11-08-22",
+    "reviewed": {
+      "unit": 8,
+      "page": 134,
+      "text": "responsible",
+      "pos": "adj",
+      "meaning": "có trách nhiệm"
+    }
+  },
+  {
+    "id": "en11-08-23",
+    "reviewed": {
+      "unit": 8,
+      "page": 134,
+      "text": "rice cooker",
+      "pos": "n",
+      "meaning": "nồi cơm điện"
+    }
+  },
+  {
+    "id": "en11-08-24",
+    "reviewed": {
+      "unit": 8,
+      "page": 134,
+      "text": "self-motivated",
+      "pos": "adj",
+      "meaning": "có động lực, năng nổ"
+    }
+  },
+  {
+    "id": "en11-08-25",
+    "reviewed": {
+      "unit": 8,
+      "page": 134,
+      "text": "self-study",
+      "pos": "n",
+      "meaning": "sự tự học"
+    }
+  },
+  {
+    "id": "en11-08-26",
+    "reviewed": {
+      "unit": 8,
+      "page": 134,
+      "text": "time-management skills",
+      "pos": "n",
+      "meaning": "kĩ năng quản lí thời gian"
+    }
+  },
+  {
+    "id": "en11-09-01",
+    "reviewed": {
+      "unit": 9,
+      "page": 134,
+      "text": "admit",
+      "pos": "v",
+      "meaning": "thừa nhận"
+    }
+  },
+  {
+    "id": "en11-09-02",
+    "reviewed": {
+      "unit": 9,
+      "page": 134,
+      "text": "alcohol",
+      "pos": "n",
+      "meaning": "đồ uống có cồn"
+    }
+  },
+  {
+    "id": "en11-09-03",
+    "reviewed": {
+      "unit": 9,
+      "page": 134,
+      "text": "anxiety",
+      "pos": "n",
+      "meaning": "sự lo lắng"
+    }
+  },
+  {
+    "id": "en11-09-04",
+    "reviewed": {
+      "unit": 9,
+      "page": 134,
+      "text": "ashamed",
+      "pos": "adj",
+      "meaning": "xấu hổ"
+    }
+  },
+  {
+    "id": "en11-09-05",
+    "reviewed": {
+      "unit": 9,
+      "page": 134,
+      "text": "awareness",
+      "pos": "n",
+      "meaning": "nhận thức"
+    }
+  },
+  {
+    "id": "en11-09-06",
+    "reviewed": {
+      "unit": 9,
+      "page": 134,
+      "text": "body shaming",
+      "pos": "n",
+      "meaning": "sự chế nhạo ngoại hình của người khác"
+    }
+  },
+  {
+    "id": "en11-09-07",
+    "reviewed": {
+      "unit": 9,
+      "page": 134,
+      "text": "bully",
+      "pos": "v",
+      "meaning": "bắt nạt"
+    }
+  },
+  {
+    "id": "en11-09-08",
+    "reviewed": {
+      "unit": 9,
+      "page": 134,
+      "text": "campaign",
+      "pos": "n",
+      "meaning": "chiến dịch"
+    }
+  },
+  {
+    "id": "en11-09-09",
+    "reviewed": {
+      "unit": 9,
+      "page": 134,
+      "text": "crime",
+      "pos": "n",
+      "meaning": "tội phạm"
+    }
+  },
+  {
+    "id": "en11-09-10",
+    "reviewed": {
+      "unit": 9,
+      "page": 134,
+      "text": "cyberbullying",
+      "pos": "n",
+      "meaning": "bắt nạt trên mạng"
+    }
+  },
+  {
+    "id": "en11-09-11",
+    "reviewed": {
+      "unit": 9,
+      "page": 134,
+      "text": "depression",
+      "pos": "n",
+      "meaning": "sự trầm cảm"
+    }
+  },
+  {
+    "id": "en11-09-12",
+    "reviewed": {
+      "unit": 9,
+      "page": 134,
+      "text": "hang out",
+      "pos": "v",
+      "meaning": "đi chơi"
+    }
+  },
+  {
+    "id": "en11-09-13",
+    "reviewed": {
+      "unit": 9,
+      "page": 134,
+      "text": "lie",
+      "pos": "n",
+      "meaning": "lời nói dối"
+    }
+  },
+  {
+    "id": "en11-09-14",
+    "reviewed": {
+      "unit": 9,
+      "page": 134,
+      "text": "make fun of",
+      "pos": "v",
+      "meaning": "trêu chọc, chế giễu"
+    }
+  },
+  {
+    "id": "en11-09-15",
+    "reviewed": {
+      "unit": 9,
+      "page": 134,
+      "text": "obey",
+      "pos": "v",
+      "meaning": "tuân thủ"
+    }
+  },
+  {
+    "id": "en11-09-16",
+    "reviewed": {
+      "unit": 9,
+      "page": 134,
+      "text": "offensive",
+      "pos": "adj",
+      "meaning": "gây xúc phạm"
+    }
+  },
+  {
+    "id": "en11-09-17",
+    "reviewed": {
+      "unit": 9,
+      "page": 134,
+      "text": "overpopulation",
+      "pos": "n",
+      "meaning": "sự quá tải dân số"
+    }
+  },
+  {
+    "id": "en11-09-18",
+    "reviewed": {
+      "unit": 9,
+      "page": 134,
+      "text": "peer pressure",
+      "pos": "n",
+      "meaning": "áp lực từ bạn bè"
+    }
+  },
+  {
+    "id": "en11-09-19",
+    "reviewed": {
+      "unit": 9,
+      "page": 134,
+      "text": "physical",
+      "pos": "adj",
+      "meaning": "về mặt thể chất"
+    }
+  },
+  {
+    "id": "en11-09-20",
+    "reviewed": {
+      "unit": 9,
+      "page": 134,
+      "text": "poverty",
+      "pos": "n",
+      "meaning": "sự nghèo đói"
+    }
+  },
+  {
+    "id": "en11-09-21",
+    "reviewed": {
+      "unit": 9,
+      "page": 134,
+      "text": "self-confidence",
+      "pos": "n",
+      "meaning": "sự tự tin vào bản thân"
+    }
+  },
+  {
+    "id": "en11-09-22",
+    "reviewed": {
+      "unit": 9,
+      "page": 135,
+      "text": "skip",
+      "pos": "v",
+      "meaning": "trốn, bỏ"
+    }
+  },
+  {
+    "id": "en11-09-23",
+    "reviewed": {
+      "unit": 9,
+      "page": 135,
+      "text": "stand up to",
+      "pos": "v",
+      "meaning": "đứng lên chống lại"
+    }
+  },
+  {
+    "id": "en11-09-24",
+    "reviewed": {
+      "unit": 9,
+      "page": 135,
+      "text": "struggle",
+      "pos": "v",
+      "meaning": "đấu tranh"
+    }
+  },
+  {
+    "id": "en11-09-25",
+    "reviewed": {
+      "unit": 9,
+      "page": 135,
+      "text": "the odd one out",
+      "pos": "n",
+      "meaning": "người khác biệt"
+    }
+  },
+  {
+    "id": "en11-09-26",
+    "reviewed": {
+      "unit": 9,
+      "page": 135,
+      "text": "the poverty line",
+      "pos": "n",
+      "meaning": "mức nghèo"
+    }
+  },
+  {
+    "id": "en11-09-27",
+    "reviewed": {
+      "unit": 9,
+      "page": 135,
+      "text": "verbal",
+      "pos": "adj",
+      "meaning": "bằng lời"
+    }
+  },
+  {
+    "id": "en11-09-28",
+    "reviewed": {
+      "unit": 9,
+      "page": 135,
+      "text": "victim",
+      "pos": "n",
+      "meaning": "nạn nhân"
+    }
+  },
+  {
+    "id": "en11-09-29",
+    "reviewed": {
+      "unit": 9,
+      "page": 135,
+      "text": "violent",
+      "pos": "adj",
+      "meaning": "sử dụng vũ lực, bạo lực"
+    }
+  },
+  {
+    "id": "en11-10-01",
+    "reviewed": {
+      "unit": 10,
+      "page": 135,
+      "text": "biodiversity",
+      "pos": "n",
+      "meaning": "đa dạng sinh học"
+    }
+  },
+  {
+    "id": "en11-10-02",
+    "reviewed": {
+      "unit": 10,
+      "page": 135,
+      "text": "conservation",
+      "pos": "n",
+      "meaning": "sự bảo tồn thiên nhiên"
+    }
+  },
+  {
+    "id": "en11-10-03",
+    "reviewed": {
+      "unit": 10,
+      "page": 135,
+      "text": "coral reef",
+      "pos": "n",
+      "meaning": "rạn san hô"
+    }
+  },
+  {
+    "id": "en11-10-04",
+    "reviewed": {
+      "unit": 10,
+      "page": 135,
+      "text": "delta",
+      "pos": "n",
+      "meaning": "đồng bằng"
+    }
+  },
+  {
+    "id": "en11-10-05",
+    "reviewed": {
+      "unit": 10,
+      "page": 135,
+      "text": "destroy",
+      "pos": "v",
+      "meaning": "phá hủy"
+    }
+  },
+  {
+    "id": "en11-10-06",
+    "reviewed": {
+      "unit": 10,
+      "page": 135,
+      "text": "ecosystem",
+      "pos": "n",
+      "meaning": "hệ sinh thái"
+    }
+  },
+  {
+    "id": "en11-10-07",
+    "reviewed": {
+      "unit": 10,
+      "page": 135,
+      "text": "endangered",
+      "pos": "adj",
+      "meaning": "bị nguy hiểm, có nguy cơ tuyệt chủng"
+    }
+  },
+  {
+    "id": "en11-10-08",
+    "reviewed": {
+      "unit": 10,
+      "page": 135,
+      "text": "fauna",
+      "pos": "n",
+      "meaning": "động vật"
+    }
+  },
+  {
+    "id": "en11-10-09",
+    "reviewed": {
+      "unit": 10,
+      "page": 135,
+      "text": "flora",
+      "pos": "n",
+      "meaning": "thực vật"
+    }
+  },
+  {
+    "id": "en11-10-10",
+    "reviewed": {
+      "unit": 10,
+      "page": 135,
+      "text": "food chain",
+      "pos": "n",
+      "meaning": "chuỗi thức ăn"
+    }
+  },
+  {
+    "id": "en11-10-11",
+    "reviewed": {
+      "unit": 10,
+      "page": 135,
+      "text": "green",
+      "pos": "adj",
+      "meaning": "có lối sống xanh"
+    }
+  },
+  {
+    "id": "en11-10-12",
+    "reviewed": {
+      "unit": 10,
+      "page": 135,
+      "text": "habitat",
+      "pos": "n",
+      "meaning": "khu vực sống"
+    }
+  },
+  {
+    "id": "en11-10-13",
+    "reviewed": {
+      "unit": 10,
+      "page": 135,
+      "text": "living things",
+      "pos": "n",
+      "meaning": "các sinh vật sống"
+    }
+  },
+  {
+    "id": "en11-10-14",
+    "reviewed": {
+      "unit": 10,
+      "page": 135,
+      "text": "mammal",
+      "pos": "n",
+      "meaning": "động vật có vú"
+    }
+  },
+  {
+    "id": "en11-10-15",
+    "reviewed": {
+      "unit": 10,
+      "page": 135,
+      "text": "national park",
+      "pos": "n",
+      "meaning": "vườn quốc gia"
+    }
+  },
+  {
+    "id": "en11-10-16",
+    "reviewed": {
+      "unit": 10,
+      "page": 135,
+      "text": "native",
+      "pos": "adj",
+      "meaning": "tự nhiên, bản địa"
+    }
+  },
+  {
+    "id": "en11-10-17",
+    "reviewed": {
+      "unit": 10,
+      "page": 135,
+      "text": "natural resources",
+      "pos": "n",
+      "meaning": "tài nguyên thiên nhiên"
+    }
+  },
+  {
+    "id": "en11-10-18",
+    "reviewed": {
+      "unit": 10,
+      "page": 135,
+      "text": "pangolin",
+      "pos": "n",
+      "meaning": "con tê tê"
+    }
+  },
+  {
+    "id": "en11-10-19",
+    "reviewed": {
+      "unit": 10,
+      "page": 135,
+      "text": "resource",
+      "pos": "n",
+      "meaning": "nguồn lực"
+    }
+  },
+  {
+    "id": "en11-10-20",
+    "reviewed": {
+      "unit": 10,
+      "page": 135,
+      "text": "species",
+      "pos": "n",
+      "meaning": "loài"
+    }
+  },
+  {
+    "id": "en11-10-21",
+    "reviewed": {
+      "unit": 10,
+      "page": 135,
+      "text": "tropical forest",
+      "pos": "n",
+      "meaning": "rừng nhiệt đới"
+    }
+  },
+  {
+    "id": "en11-10-22",
+    "reviewed": {
+      "unit": 10,
+      "page": 135,
+      "text": "wildlife",
+      "pos": "n",
+      "meaning": "động vật hoang dã"
+    }
+  }
+]

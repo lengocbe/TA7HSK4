@@ -23,3 +23,11 @@ source-audit.json giữ dòng OCR và trang PDF cho từng mã từ, kèm bản 
 extract_english_grades.py tạo cache OCR từ các PDF nguồn; parse_english_grades.py tách hàng Glossary. build_english_grades.py chỉ thay dữ liệu grade 6/8/9, bảo toàn bản ghi lớp 7 và tiếng Hoa. Sau đó chạy generate_audio.py, build:web, build_apk.py.
 
 Bộ lọc lớp áp dụng cho bài học, kho từ, tiến độ, từ hay sai, ôn đến hạn và đáp án trắc nghiệm. Sao lưu cũ vẫn nhập được; bài lớp 7 cũ dùng grade mặc định 7 và giữ mã từ cũ. Chưa thử trên điện thoại thật.
+
+## Global Success lớp 10–11 — 1.16.0
+
+Hai PDF tải từ thư viện THPT Huỳnh Thúc Kháng (Quảng Ngãi), được xác nhận bìa/mục lục Global Success. Lớp 10: 132 trang PDF, Glossary trang PDF 125–132; lớp 11: 137 trang, Glossary 128–135. SHA-256 và URL nguồn nằm trong upper-sources.json. Giữ PDF gốc ngoài repo/APK.
+
+Danh sách đã biên tập: grade10.txt (217 mục), grade11.txt (241 mục). Mỗi dòng theo chỉ thị @Unit|trang PDF, sau đó từ|từ loại|nghĩa. Dùng Glossary, không tuyên bố bao gồm mọi từ xuất hiện trong bài khóa. Ghép các cụm bị xuống dòng, khôi phục dấu tiếng Việt; sửa từ loại destroy thành động từ. OCR thô chỉ phục vụ đối chiếu, được lưu riêng upper-ocr.json; không tự động phát hành OCR thành nội dung học. upper-source-audit.json liên kết mã từ ổn định với dòng đã biên tập và trang nguồn.
+
+Mỗi lớp 10 Unit và 4 Review theo nhóm 1–3, 4–5, 6–8, 9–10. Từ lặp giữa các Unit có mã riêng theo ngữ cảnh. Không thay dữ liệu hoặc mã cũ. Phiên âm IPA và câu ví dụ chưa được bổ sung; thẻ thông báo rõ. Audio tổng hợp Anh Anh, không phải audio gốc sách. live dùng live broadcast để rõ nghĩa trực tiếp; estimate dùng to estimate, các chữ viết tắt có văn bản đọc riêng. Builder chỉ thay hai lớp mới và không sửa nguồn khác.

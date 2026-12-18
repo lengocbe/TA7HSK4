@@ -1,0 +1,231 @@
+# unit|PDF page; entries: word|part of speech|Vietnamese meaning
+@1|125
+benefit|n|lợi ích
+bond|n|sự gắn bó, kết nối
+breadwinner|n|người trụ cột đi làm nuôi gia đình
+character|n|tính cách
+cheer up|v|cổ vũ, làm cho vui lên
+damage|v|phá hỏng, làm hư hại
+gratitude|n|sự biết ơn
+grocery|n|thực phẩm và tạp hóa
+heavy lifting|n|việc mang vác nặng
+homemaker|n|người nội trợ
+laundry|n|quần áo, đồ giặt là
+manner|n|tác phong, cách ứng xử
+responsibility|n|trách nhiệm
+routine|n|lệ thường, công việc hằng ngày
+rubbish|n|rác rưởi
+spotlessly|adv|không tì vết
+strengthen|v|củng cố, làm mạnh thêm
+support|n, v|sự ủng hộ; ủng hộ, hỗ trợ
+truthful|adj|trung thực
+value|n|giá trị
+washing-up|n|việc rửa chén bát
+@2|125
+adopt|v|theo, chọn theo
+appliance|n|thiết bị, đồ dùng
+awareness|n|nhận thức
+calculate|v|tính toán
+carbon footprint|n|dấu chân cacbon, lượng khí thải cacbon
+chemical|n|hóa chất
+@2|126
+eco-friendly|adj|thân thiện với môi trường
+electrical|adj|thuộc về điện
+emission|n|sự thải ra, thoát ra
+encourage|v|khuyến khích, động viên
+energy|n|năng lượng
+estimate|v|ước tính, ước lượng
+global|adj|toàn cầu
+human|n, adj|con người; thuộc về con người
+issue|n|vấn đề
+lifestyle|n|lối sống, cách sống
+litter|n|rác thải
+material|n|nguyên liệu
+organic|adj|hữu cơ
+public transport|n|phương tiện giao thông công cộng
+refillable|adj|có thể làm đầy lại
+resource|n|tài nguyên, nguồn lực
+sustainable|adj|bền vững
+@3|126
+bamboo clapper|n|phách tre
+comment|n|lời bình luận
+competition|n|cuộc tranh tài, cuộc thi
+concert|n|buổi hòa nhạc
+decoration|n|việc trang trí
+delay|v|hoãn lại
+eliminate|v|loại ra, loại trừ
+judge|n|giám khảo
+live|adj, adv|trực tiếp
+location|n|vị trí, địa điểm
+moon-shaped lute|n|đàn nguyệt
+musical instrument|n|nhạc cụ
+participant|n|người tham dự, thí sinh
+performance|n|buổi biểu diễn, trình diễn
+reach|v|đạt được
+single|n|đĩa đơn
+social media|n|mạng xã hội
+talented|adj|tài năng
+trumpet|n|kèn trumpet
+upload|v|tải lên
+@4|127
+access|n|sự tiếp cận
+announcement|n|thông báo
+boost|v|thúc đẩy, làm tăng thêm
+cheerful|adj|vui vẻ
+community|n|cộng đồng
+community service|n|dịch vụ cộng đồng
+confidence|n|sự tự tin
+confused|adj|bối rối
+deliver|v|phân phát, giao hàng
+donate|v|cho, hiến tặng
+donation|n|đồ mang cho, đồ hiến tặng
+generous|adj|hào phóng
+involved|adj|tham gia
+life-saving|adj|cứu nạn, cứu sống
+non-governmental|adj|phi chính phủ
+orphanage|n|trại trẻ mồ côi
+participate|v|tham gia
+practical|adj|thực tế, thiết thực
+raise|v|quyên góp
+remote|adj|hẻo lánh, xa xôi
+various|adj|khác nhau, đa dạng
+volunteer|n, v|tình nguyện viên; làm việc thiện nguyện
+@5|128
+3D printing|n|in ba chiều
+AI (artificial intelligence)|n|trí tuệ nhân tạo
+app|n|ứng dụng trên điện thoại
+application|n|ứng dụng
+apply|v|áp dụng
+button|n|nút bấm
+charge|v|sạc pin
+communicate|v|giao tiếp
+computer|n|máy tính
+device|n|thiết bị
+display|v|hiển thị, trưng bày
+driverless|adj|không người lái
+e-reader|n|thiết bị đọc sách điện tử
+experiment|n|thí nghiệm
+hardware|n|phần cứng máy tính
+install|v|cài phần mềm, chương trình
+invention|n|phát minh
+laboratory|n|phòng thí nghiệm
+laptop|n|máy tính xách tay
+processor|n|bộ xử lí máy tính
+RAM (Random Access Memory)|n|bộ nhớ khả biến của máy tính
+smartphone|n|điện thoại thông minh
+software|n|phần mềm máy tính
+stain|n|vết bẩn
+storage space|n|dung lượng lưu trữ
+store|v|lưu trữ
+suitable|adj|phù hợp
+valuable|adj|có giá trị
+@6|129
+cosmonaut|n|nhà du hành vũ trụ
+domestic violence|n|bạo lực gia đình
+equal|adj|bằng nhau, bình đẳng
+equality|n|sự bình đẳng
+eyesight|n|thị lực
+firefighter|n|lính cứu hỏa
+kindergarten|n|trường mẫu giáo
+mental|adj|thuộc tinh thần, tâm thần
+officer|n|sĩ quan
+operation|n|cuộc phẫu thuật
+parachute|v|nhảy dù
+parachutist|n|người nhảy dù
+patient|n|bệnh nhân
+physical|adj|thuộc thể chất
+pilot|n|phi công
+shop assistant|n|nhân viên bán hàng
+skilful|adj|lành nghề, khéo léo
+Soviet|n, adj|Liên Xô; thuộc Liên Xô
+surgeon|n|bác sĩ phẫu thuật
+uneducated|adj|được học ít, không được học
+victim|n|nạn nhân
+@7|129
+aim|n, v|mục tiêu; đặt ra mục tiêu
+commit|v|cam kết
+competitive|adj|cạnh tranh
+economic|adj|thuộc về kinh tế
+@7|130
+economy|n|nền kinh tế
+enter|v|thâm nhập, đi vào
+essential|adj|cần thiết, cấp thiết
+expert|adj|thuộc về chuyên môn
+harm|n|hiểm họa, sự nguy hiểm
+invest|v|đầu tư
+peacekeeping|adj|gìn giữ hòa bình
+poverty|n|tình trạng đói nghèo
+promote|v|quảng bá, khuếch trương
+quality|n, adj|chất lượng; có chất lượng
+regional|adj|thuộc về khu vực
+relation|n|mối quan hệ
+respect|v|tôn trọng, ghi nhận
+technical|adj|thuộc về kĩ thuật
+trade|n|thương mại, buôn bán
+vaccinate|v|tiêm vắc-xin
+welcome|v|đón chào, hoan nghênh
+@8|130
+blended learning|n|phương pháp học tập kết hợp
+communicate|v|giao tiếp, trao đổi
+control|n|sự kiểm soát
+digital|adj|kĩ thuật số
+distraction|n|sự xao nhãng, mất tập trung
+exchange|v|trao đổi
+face-to-face|adj|trực tiếp
+flow chart|n|lưu đồ, sơ đồ quy trình
+focus|v|tập trung
+high-speed|adj|tốc độ cao
+@8|131
+immediately|adv|ngay lập tức
+online learning|n|học trực tuyến
+original|adj|sáng tạo, độc đáo
+real-world|adj|thực tế
+schedule|n|lịch trình
+strategy|n|chiến lược
+teamwork|n|hoạt động nhóm
+voice recorder|n|máy thu âm
+@9|131
+balance|n|sự cân bằng
+biodiversity|n|đa dạng sinh học
+climate change|n|sự thay đổi khí hậu
+consequence|n|hậu quả
+deforestation|n|nạn phá rừng
+ecosystem|n|hệ sinh thái
+endangered|adj|bị nguy hiểm, có nguy cơ tuyệt chủng
+environmental protection|n|bảo vệ môi trường
+extreme|adj|cực đoan, khắc nghiệt
+giant|adj|to lớn, khổng lồ
+gorilla|n|khỉ đột
+habitat|n|môi trường sống
+heatwave|n|sóng nhiệt, đợt không khí nóng
+ice melting|n|sự tan băng
+panda|n|gấu trúc
+practical|adj|thực tế, thiết thực
+respiratory|adj|thuộc về hô hấp
+tortoise|n|con rùa
+upset|v|làm rối loạn, xáo trộn
+wildlife|n|động vật hoang dã
+@10|132
+aware|adj|có nhận thức, ý thức được
+brochure|n|tờ quảng cáo
+craft|n|đồ thủ công
+crowd|v|đổ về, kéo về
+culture|n|văn hóa
+ecotourism|n|du lịch sinh thái
+explore|v|khám phá
+floating market|n|chợ nổi
+follow|v|đi theo
+host|n|chủ nhà
+hunt|v|săn bắn
+impact|n|tác động
+local|adj|tại địa phương
+mass|adj|theo số đông
+path|n|lối đi
+profit|n|lợi nhuận
+protect|v|bảo vệ
+responsible|adj|có trách nhiệm
+souvenir|n|quà lưu niệm
+stalactite|n|nhũ đá trong hang động
+trail|n|đường mòn
+waste|v|lãng phí
+weave|v|dệt

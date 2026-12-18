@@ -1,0 +1,14 @@
+{
+  "result": "passed",
+  "newWords": 458,
+  "counts": {
+    "10": 217,
+    "11": 241
+  },
+  "newUnits": 20,
+  "newReviewGroups": 8,
+  "oldWordsUnchanged": 20085,
+  "sameSigningCertificate": true,
+  "version": "1.16.0",
+  "physicalDeviceTested": false
+}

@@ -1,6 +1,14 @@
 # Lingo · Sổ từ vựng Android
 
-App Android học từ vựng tiếng Anh và tiếng Hoa, giao diện tiếng Việt, hoạt động ngoại tuyến. Bản cài: `output/Lingo-SoTuVung-1.13.0.apk`.
+App Android học từ vựng tiếng Anh và tiếng Hoa, giao diện tiếng Việt, hoạt động ngoại tuyến. Bản cài: `output/Lingo-SoTuVung-1.16.0.apk`.
+
+## Cập nhật 1.16.0
+
+Thêm **Tiếng Anh 10 và 11 Global Success**: 217 và 241 mục từ/cụm từ theo Glossary cuối hai PDF, 20 Unit và 8 nhóm Review. Review theo các nhóm Unit 1–3, 4–5, 6–8, 9–10 trong sách và dùng chung tiến độ với Unit gốc. Bộ chọn lớp hiện có lớp 1–11; lớp 12 chưa có dữ liệu.
+
+Mỗi mục mới có từ loại, nghĩa tiếng Việt được biên tập theo ngữ cảnh, trang PDF nguồn và giọng tổng hợp Anh Anh ngoại tuyến. Chưa bổ sung IPA và câu ví dụ cho lớp 10–11; thẻ học ghi rõ. Không đóng gói PDF vào APK. Giữ nguyên 20.085 mục và audio cũ; tổng mới 20.543 mục từ. Dùng cùng package và khóa ký, versionCode 17; chưa thử cài mới/cài đè trên điện thoại thật.
+
+Dữ liệu: `content/english-grades/grade10.txt`, `grade11.txt`; dấu vết nguồn: `upper-sources.json`, `upper-source-audit.json`, `upper-ocr.json`. Tái tạo bằng `scripts/build_upper_english.py`, `scripts/generate_audio.py`, `pnpm run build:web`, `scripts/build_apk.py`. Kiểm tra giao diện/sao lưu: `tests/test_english_grades.py`; kiểm tra dữ liệu cũ, audio và chữ ký APK: `tests/test_upper_english.py`.
 
 ## Cập nhật 1.13.0
 

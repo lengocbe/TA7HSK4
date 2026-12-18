@@ -159727,5 +159727,3669 @@
     "textHash": "0f5c2b79a79e7d8daa170a63e695601641bc9568b4de777beccfa77eb80718ac",
     "sha256": "103664c5d45ad099a523ad8e46385b645670237606ad6190f12bd0af20a33d0c",
     "bytes": 14112
+  },
+  "en10-01-01": {
+    "text": "benefit",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "1fffc56978ecaf7c79b5e213fd7efd4d48de67750ac2096d55f57300698ee683",
+    "sha256": "0a62a8c49e49d169aa6beaa101ad327e47842554b8d8da185cd37e826d56e09d",
+    "bytes": 11232,
+    "speechText": "benefit"
+  },
+  "en10-01-04": {
+    "text": "character",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "47898785fcc47c412075aa352497e3cd28e55496f5b9111e6689d35f1f4ef96d",
+    "sha256": "8746f811e819b817463adf7f47cf443185fb9102931ba3db50fea87addf78064",
+    "bytes": 11232,
+    "speechText": "character"
+  },
+  "en10-01-06": {
+    "text": "damage",
+    "speechText": "damage",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "eec536dc6e8810c4d24ac0101ed2a1a0f9fd32e4970f554a894c08b561d35242",
+    "sha256": "33c0202be2fd95faef9eebb7591b0c3c14b0adfc60cfcb9210c5c7a1484843a2",
+    "bytes": 11232
+  },
+  "en10-01-13": {
+    "text": "responsibility",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "0e3fe3963e5921f8b0c0d7d3f608ab431780e85cd2667dab5e4271b2146394f4",
+    "sha256": "09c5009010f3badd5c1858c7cfd422027173bcda0e3a4c00f0a0182e060b68d4",
+    "bytes": 11232,
+    "speechText": "responsibility"
+  },
+  "en10-01-15": {
+    "text": "rubbish",
+    "speechText": "rubbish",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "4e5f98210764176fc3d93fbbef1256f12146be5a150b381d54cb276540d19052",
+    "sha256": "511c997cfc4904eab33c8d72a0cc2a1193d5cbfcbb1ffea09c7c60b9c10b0cbb",
+    "bytes": 11232
+  },
+  "en10-01-18": {
+    "text": "support",
+    "speechText": "support",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "64855baa9239c2b4d201086eec75979ba42eb4a0b7248a29f7fdf11389283943",
+    "sha256": "ad761a7b1d298a0ea7dcdcd34d3c75a799fb2786b1ade5624e22eeffbffc823e",
+    "bytes": 11232
+  },
+  "en10-02-02": {
+    "text": "appliance",
+    "speechText": "appliance",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "1cd65c78d04386c4c65751b2bde7b91600aa80e398e7e227116e6f957fc495ab",
+    "sha256": "c81d3ecb4623fe4aeb009e5167664eb8b9ee01d850473f9cde9f0e488420a401",
+    "bytes": 11232
+  },
+  "en10-02-05": {
+    "text": "carbon footprint",
+    "speechText": "carbon footprint",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "4c2c0019506d73a8d129fc0d56981c04e7d2feab169d87e5daa0418b660e0585",
+    "sha256": "553f42aca8c7941d9cfec7423ff767e7a971da9ae7797efa69919f9337e2d1d8",
+    "bytes": 11520
+  },
+  "en10-02-07": {
+    "text": "eco-friendly",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "5fb50eaa07a41ea4e8fcd2f4baa179d5d94c92a171d1a94473160066e942e3ad",
+    "sha256": "a715e443d6e1ca073f74b5ef2fdd794d4897aeeb5821281da81a22b13e3c0dff",
+    "bytes": 11232,
+    "speechText": "eco-friendly"
+  },
+  "en10-02-11": {
+    "text": "energy",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "755b70ec8ff5b526420ea2d3c7e699f6ae10ad30b258e56d1951bee2fd6965c0",
+    "sha256": "cc29347e288c475c71187bf7f1081dfbf6e80800c9f6b034cf8b419830816991",
+    "bytes": 11232,
+    "speechText": "energy"
+  },
+  "en10-02-12": {
+    "text": "estimate",
+    "speechText": "to estimate",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "5e1a6ea9b8ec0d725f40c0e4bd1b51972e21bb72705665d45254b63ebb573c4d",
+    "sha256": "86d9eb4a0535fe25cdb8feb98544609f529f3c11dc76353b9daf5841d722231a",
+    "bytes": 11232
+  },
+  "en10-02-16": {
+    "text": "lifestyle",
+    "speechText": "lifestyle",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "5675eb538e97118ee52796c1150635d50360f7a371672e4fd48990b80bb2d79d",
+    "sha256": "e40b2e8a06d080913f17605eb3a2c933be972674ed6728860497e2eaedcbc844",
+    "bytes": 11232
+  },
+  "en10-02-17": {
+    "text": "litter",
+    "speechText": "litter",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "b17f7caaace49c4be97fc61859d6ddce29f395b73f408d51fa2654b05cea2a76",
+    "sha256": "ab958a7c9cd9a82fa23b08cc00f9aee57093d0b379000751fdc36b947445aaec",
+    "bytes": 11232
+  },
+  "en10-02-22": {
+    "text": "resource",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "7864fd7c88f9c6bd419a5127b3d9a4520f7610da99c1d7cf474f6a55c239e237",
+    "sha256": "67816086d3aac9c07971509993c66e4d31f2ffc20bb0f242aa31998a00a37caf",
+    "bytes": 11232,
+    "speechText": "resource"
+  },
+  "en10-02-23": {
+    "text": "sustainable",
+    "speechText": "sustainable",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "c4b13adeafbee5d57ae56151dad23d744a92be9547a9bd5ed8bc0ebee80e07e0",
+    "sha256": "4f31196fe07f7ace1b6199f9472110ae4d5845daee07d2ca66b5399638a9e802",
+    "bytes": 11232
+  },
+  "en10-03-03": {
+    "text": "competition",
+    "speechText": "competition",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "96f7d8c1a22846004c0a3a98162f0621dd57b4e9f8d8a88231f6573c4274576c",
+    "sha256": "57fde5fde381aeea2b3aedff12a5d2c6bc6498d8b33d92346953a6149f914c5e",
+    "bytes": 11232
+  },
+  "en10-03-04": {
+    "text": "concert",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "007f392fa539f577dc0c058030d72545372bf4e4977f48380d4c00d5132f30c5",
+    "sha256": "497c137361e35086949a1f9a9739af5a7c4bf7796aefcb39eb60f06b711271d0",
+    "bytes": 11232,
+    "speechText": "concert"
+  },
+  "en10-03-05": {
+    "text": "decoration",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "1c16e2d1b5657742af6a706bf355528a4e273a499eda5a5e7a494d2c08d707af",
+    "sha256": "7e742f8274b1be348f1d72e999e65dc4aa6db97b3fa99d83eeff0b0524a70488",
+    "bytes": 11232,
+    "speechText": "decoration"
+  },
+  "en10-03-06": {
+    "text": "delay",
+    "speechText": "delay",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "81ede4d0fbe9eb1fc8bbd75b71dadbbe3da69cc313c4260fcc716de461cf25e6",
+    "sha256": "7353d247b2c0f9433b7a44ef5f92d09f104eb0f019f225e208fb10996ec5f8c4",
+    "bytes": 11232
+  },
+  "en10-03-09": {
+    "text": "live",
+    "speechText": "live broadcast",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "29a3e07275cec51f0c555e49dd88fa005c8065e40f5d9bc66c97c022c6ee4f3a",
+    "sha256": "b5c1acb2d59be8e65d57632fda99fa7cd7383795b047c9e023a70eb5df23e0c4",
+    "bytes": 11664
+  },
+  "en10-03-10": {
+    "text": "location",
+    "speechText": "location",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "a673114dcdb0542f85d322fd91e825945b79906d80a3aab27e314ffe59d02e19",
+    "sha256": "d74a194340fc32326773987180c795587def5a290b44c5350a5470e7ae38d151",
+    "bytes": 11232
+  },
+  "en10-03-12": {
+    "text": "musical instrument",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "fe0967f3f901d6b4f72cc5a1e4dc05893b2dcfd87134f673fa6757a875e5fdfe",
+    "sha256": "0135848bdb5efe9a8bd41f2f46be099909632d19d203ecd635a9f8904157da63",
+    "bytes": 12384,
+    "speechText": "musical instrument"
+  },
+  "en10-03-14": {
+    "text": "performance",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "44cfddf005b6ac3de0472499ea67ace0dde39a135cad453cbe128a8294f527a1",
+    "sha256": "9986af2f4698059d977397051f2c2493cb16691a499f40fcdf8386895cb85a81",
+    "bytes": 11232,
+    "speechText": "performance"
+  },
+  "en10-03-18": {
+    "text": "talented",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "d0a79dda33d290b1e88c6166e48075363dcb501affb29e3fad1fc08c4ffccc91",
+    "sha256": "e56605c78f7af2b0dbf8e1f8c4bc81284f320a51de665178d353f3a4c9185837",
+    "bytes": 11232,
+    "speechText": "talented"
+  },
+  "en10-03-20": {
+    "text": "upload",
+    "speechText": "upload",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "0a344bca4ea785b0b5f2a259296e03ad88bb07853099c5efadd5751bfa448eab",
+    "sha256": "24dccc4961f8807de07523d2ca047dc0100cc1722b3293bd1e018d595f704b8a",
+    "bytes": 11232
+  },
+  "en10-04-01": {
+    "text": "access",
+    "speechText": "access",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "0033dc6f0193d2998f39975478ae07b4f244a75c7d9b2fc2c6ce2b3b2e0f77cf",
+    "sha256": "eed5fae21192815507216249af3543726898fa419e845ce1770bcb84f8dbff23",
+    "bytes": 11232
+  },
+  "en10-04-05": {
+    "text": "community",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "5c2fdd7ac7808367041ec87c93c578ded13c604e75f0601ce3bc8e636e1f080d",
+    "sha256": "b003669a89b6451adcc53e984c338439087c5d48110162352c07a25b23183975",
+    "bytes": 11232,
+    "speechText": "community"
+  },
+  "en10-04-06": {
+    "text": "community service",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "48910e29f2f0ffcf9683a086a71416d7dec5f3e3c4a415a280fb54350bed7b38",
+    "sha256": "55b82a9e142206198fac14054409cc31980f10d2934c1a087e0b81d0adf46b89",
+    "bytes": 12096,
+    "speechText": "community service"
+  },
+  "en10-04-07": {
+    "text": "confidence",
+    "speechText": "confidence",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "803435447f238531bc292903c46a8fb8f41c6f202a8f366528c526b112c518b1",
+    "sha256": "e860a5602af7045a8d0c0b01fd4dcc222061793bdbf1476380e6cdeee025882c",
+    "bytes": 11232
+  },
+  "en10-04-10": {
+    "text": "donate",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "1987fab0dd7c710ddb93f2f05baa5635721edcc5c9f2dc3893fd0d2ab79cc910",
+    "sha256": "a69a16eb68c1300ade02a8bebed4bfbf71f7c3c3e935d85b5832b6a74294c5a6",
+    "bytes": 11232,
+    "speechText": "donate"
+  },
+  "en10-04-16": {
+    "text": "orphanage",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "0625fd6d32717088f3981a8a12efd17e67369a1e11997f794ff4fe600a2fee5b",
+    "sha256": "2d2edb4ab2bce42695cfbbe18d7df2a257369572dd85ec2dfc505d9c1afe099a",
+    "bytes": 11232,
+    "speechText": "orphanage"
+  },
+  "en10-04-17": {
+    "text": "participate",
+    "speechText": "participate",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "57987e60d49918bb9d3ffa2719024bdacdd9f76cc86363049b54587263b8e76a",
+    "sha256": "a08feafc0e592c495617bac8e44cef33975c64c2a5dd51d18dd449eb13528869",
+    "bytes": 11232
+  },
+  "en10-04-19": {
+    "text": "raise",
+    "speechText": "raise",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "1aa3c4187ac8cf444919af792342c138195c61b0557fd9969dc695a004cb2905",
+    "sha256": "0c3fe81e394eb5df3b7fb3ca48a20097275c2457db93d35dad951256139c70c7",
+    "bytes": 11232
+  },
+  "en10-04-22": {
+    "text": "volunteer",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "2a4b24790e791c6603b03f5aba125559943f69e0ea80c3a40cfa85ae06dbccd0",
+    "sha256": "424225e45a73237da0afe14ed8da0efdfc7bb54c376fa55150507850555e7ad3",
+    "bytes": 11232,
+    "speechText": "volunteer"
+  },
+  "en10-05-04": {
+    "text": "application",
+    "speechText": "application",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "e0df84f27d9985880d310f1a0e04813b202315e36ccb5df0ee0d400a559f958f",
+    "sha256": "bf67041623d1c5d77e52c6d5302a60adcc8a474aadd580697edbe8653c09aa86",
+    "bytes": 11232
+  },
+  "en10-05-07": {
+    "text": "charge",
+    "speechText": "charge",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "7c9b54dcac492cdef2dc85803c438b9a9b93536cc7b850d8f1d115e39ea63039",
+    "sha256": "48f82b995667e3f3186a588102b098b8ffa4187ed517d62e0cb2ee87e448f48b",
+    "bytes": 11232
+  },
+  "en10-05-11": {
+    "text": "display",
+    "speechText": "display",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "837bef927fb28a71ff5cf96745c29c94bb4d36030db9e883d1159b21f2293da9",
+    "sha256": "27d6970476fb8a5f17a304e0cf98ab4b974582f3ec95a535e1618e7005f0aa1f",
+    "bytes": 11232
+  },
+  "en10-05-12": {
+    "text": "driverless",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "8a74060e11eec9543d04f983e2c412b77e8a2f658d9cf940b949241c1b492044",
+    "sha256": "1b3ae6ce48924121d7905738a659590419bbaf11b1cdf9b72dbf3de0394ca742",
+    "bytes": 11232,
+    "speechText": "driverless"
+  },
+  "en10-05-13": {
+    "text": "e-reader",
+    "speechText": "e-reader",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "8257d9f383718b1829388f00a448bb346d3e1a5255e63ef90f3519ad135402e6",
+    "sha256": "c9c82494cb1c04c7ac2a70db1ce971462b0f81f055c62e0593b7707635d8a2f9",
+    "bytes": 11232
+  },
+  "en10-05-14": {
+    "text": "experiment",
+    "speechText": "experiment",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "e9f695273290a2bd7012b525feea8ee506bc4e7f54025130afea69149f9d4cec",
+    "sha256": "c1479ed27301a51faa53b2e23bcac7496809532551344c6b2b5ef67d78d34731",
+    "bytes": 11232
+  },
+  "en10-05-17": {
+    "text": "invention",
+    "speechText": "invention",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "cd1d2041c905ef732cbbd10d49e2494bee7e6d62a2c089497d8a29a51161ba67",
+    "sha256": "29e12d77a1dc8ca45c6aa32e1f921aa25d8eaeb9aa9da686064dc691c24cd8d7",
+    "bytes": 11232
+  },
+  "en10-05-18": {
+    "text": "laboratory",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "b45473d5de3eb0d0da71ee8d601e99817d929987e7870a161de39234c8b6da89",
+    "sha256": "695a268bbd69c25fb9b6d10c5c101e14fa6d6a23e976ec8d61814c6411e8e510",
+    "bytes": 11232,
+    "speechText": "laboratory"
+  },
+  "en10-05-22": {
+    "text": "smartphone",
+    "speechText": "smartphone",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "8e32ac5b473327891c320615a29e410060eec19b58c4b17f637c4d95094ada09",
+    "sha256": "ef0411c348dacdb82723f14d4c0c621c9d8e37edeb68f4072f97e841a2626590",
+    "bytes": 11232
+  },
+  "en10-05-28": {
+    "text": "valuable",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "87d6c6fc4be86b6b12a28a24f8aea5d2683e94c665fef75c2216ef286327b1f7",
+    "sha256": "f629305ab4da3be033f981a149b5fc70b1617d1c4b5fafc952b30390813dfd2a",
+    "bytes": 11232,
+    "speechText": "valuable"
+  },
+  "en10-06-06": {
+    "text": "firefighter",
+    "speechText": "firefighter",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "1a0f30ac941c696d4b729a0f94d0c59b86b2032230ca2447f61e90f31d056c09",
+    "sha256": "8831dc8e0e5009bea26bd6eee370999c18dfcfcf91cb885a1970f6389c2aff4f",
+    "bytes": 11232
+  },
+  "en10-06-08": {
+    "text": "mental",
+    "speechText": "mental",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "ea3d5e8026d71a7b6a08ce9011b22c946269fde4340673826e3a8329e2ffcbcd",
+    "sha256": "6d4788901511fcaa42152b83a5fefc9dd402558c8c4516e717ab8ffd45f20155",
+    "bytes": 11232
+  },
+  "en10-06-13": {
+    "text": "patient",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "6de790d4e74221bb350578bfe9b899ff13573f064a957afba43d34019743fe22",
+    "sha256": "e969b6dbc8007b1daf6f6939a9f9efc7bb5a89d6052c3c550c9544b4518a8c66",
+    "bytes": 11232,
+    "speechText": "patient"
+  },
+  "en10-06-14": {
+    "text": "physical",
+    "speechText": "physical",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "b237826e50554e32ad481547039dacdc689c56fc709d4c62536f21737cd661ba",
+    "sha256": "987f91a606a61a6a3ec33797a075671cefdd846983488011d0921c9e19654a21",
+    "bytes": 11232
+  },
+  "en10-06-19": {
+    "text": "surgeon",
+    "speechText": "surgeon",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "ab97eb31033f4782b8baa2044fc94ffc8375e043e100eb4f932eca6bb95894d8",
+    "sha256": "fd3bd36c3dd47fd8b139bfec3d9668b1ac73f94b8fe7fdb116d7e61dac12b196",
+    "bytes": 11232
+  },
+  "en10-06-21": {
+    "text": "victim",
+    "speechText": "victim",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "754242456c4c28c9544872ddbbf079eaa5ac9c043d5272155ac2ca984dec047e",
+    "sha256": "b2a8c45993e4823a30baa018d806bc6452a57d8fce3536d892709bc9a41efa2c",
+    "bytes": 11232
+  },
+  "en10-07-07": {
+    "text": "essential",
+    "speechText": "essential",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "abba301d56a3126b6dd7cef90c718f2eda1537f88212c82fb50075ea27aa3f86",
+    "sha256": "4f4f375630425be9977d1afcb8497f107d7cfe74ac41e2b85cf244de0aee2996",
+    "bytes": 11232
+  },
+  "en10-07-09": {
+    "text": "harm",
+    "speechText": "harm",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "95ca8010b05f71f1b70afae68ac42c20c0e74691ba945793e5fcbf4086caf35c",
+    "sha256": "5cba8b126ba05e5b14f7feda8adc6fe4f396a716db5661cd989773d972ed6c4f",
+    "bytes": 11232
+  },
+  "en10-07-13": {
+    "text": "promote",
+    "speechText": "promote",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "2ac96f748ae493887775343a033cc2ad9dc14e3b9d6e24f95d38a1d77450e37d",
+    "sha256": "95137349b4dbb329d303033bfeecfc4ef25c938a6bc75db67c04e7c52ea1eb02",
+    "bytes": 11232
+  },
+  "en10-07-21": {
+    "text": "welcome",
+    "speechText": "welcome",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "94ed2ad2e4aeb7659e753b2d4e56a2d666bb019c806b395a08c8dd76751ef8b3",
+    "sha256": "f5b602aac4b396645de84c9ffe67ae200c24b464172a70486eb379fd913c0857",
+    "bytes": 11232
+  },
+  "en10-08-03": {
+    "text": "control",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "6ef15faf220596876fdb352112ecce3e28e67c6f7fa1f8ce29e9b29ecaa95b5d",
+    "sha256": "9b86032d1b41777280930451bd020009cca632cd9fa2158073ac49563a8773a2",
+    "bytes": 11232,
+    "speechText": "control"
+  },
+  "en10-08-04": {
+    "text": "digital",
+    "speechText": "digital",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "b81bfe50b4dcba9bb9e9986fea4b08842764fc676c8a5e33ad38083b01ef559d",
+    "sha256": "518059815610335e8836fcea4669ee881d7e8c500a3b78b57c25152770bfd272",
+    "bytes": 11232
+  },
+  "en10-08-05": {
+    "text": "distraction",
+    "speechText": "distraction",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "57fd7d4f6b0736c79b3a99f8ae5032b5e46c2eba02a7a8b58c97ad0265419a24",
+    "sha256": "482932680d0c6660b51293fb72fa5b347835022ca66369cb4232f5913ef28bb1",
+    "bytes": 11232
+  },
+  "en10-08-06": {
+    "text": "exchange",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "647fb3f571e263e7490ebbcc500357eeb6d6acd3c4d0e262701c739e76aef2a1",
+    "sha256": "a747d9630227d97bea7948866c0199d50cbefe17b5bc34b4ff29ac0ae7c9bfb1",
+    "bytes": 11232,
+    "speechText": "exchange"
+  },
+  "en10-08-07": {
+    "text": "face-to-face",
+    "speechText": "face-to-face",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "5dea8033e67015b2528a073b2139717b11558be289af3dc704ff6130886e6e99",
+    "sha256": "52c5ec0a8f54046d8feaf809de49c5dffb04c4974c289041702231f19374271e",
+    "bytes": 11232
+  },
+  "en10-08-12": {
+    "text": "online learning",
+    "speechText": "online learning",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "61de3a8e45ab166573066608b5315dff87be304099e1856485450a27975e682a",
+    "sha256": "a3c16d3dff43a1e68a625a69b19edb81c0f676b3d0f3971432d7feb98664c3ca",
+    "bytes": 11232
+  },
+  "en10-08-13": {
+    "text": "original",
+    "speechText": "original",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "904a9f6b5c23abe0a60aca91e44dd09f2af03f6229d3a943eccd113ab29aec21",
+    "sha256": "55c01a87e3b55bebe3a77c908365d685fdc592b57cf82e20a3fa6fe39ab5384e",
+    "bytes": 11232
+  },
+  "en10-08-15": {
+    "text": "schedule",
+    "speechText": "schedule",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "c3b552fb49495ae2e610d4e576272dc238d717f3b65e2f6c64e566aa05d88750",
+    "sha256": "5d5ea45b1cc49d4b4923551e3c5eab55c7079c6f58877558423ad0d6a72aaa56",
+    "bytes": 11232
+  },
+  "en10-09-01": {
+    "text": "balance",
+    "speechText": "balance",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "cddc9bc12898c0018f003c565012bfecd602dd911d6675cd2d5e040d99c6350d",
+    "sha256": "6b4be3376fda72a6f8aef514d59370ac31031988eb03952caf504fe2601554f5",
+    "bytes": 11232
+  },
+  "en10-09-02": {
+    "text": "biodiversity",
+    "speechText": "biodiversity",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "315058581be754d6bef8470b00affdcfff13671446f0df9ad5f47ca6c7428152",
+    "sha256": "44d232452d546974a894d8d0d74ba5859717eb20587f3ebb01a0aeb895607c8c",
+    "bytes": 11376
+  },
+  "en10-09-03": {
+    "text": "climate change",
+    "speechText": "climate change",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "6edcd88566b6455085d102b3070c4acf0b73f5c99c86b53519ec2853fbe24fd3",
+    "sha256": "756bdb86eebc2ec998f60afb91821c759e368e3f2352717f0f0c027eb4ceb72c",
+    "bytes": 11232
+  },
+  "en10-09-06": {
+    "text": "ecosystem",
+    "speechText": "ecosystem",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "adfaac958e909394deabed8d36bf46b8d327de160044e084f205fefe711f6f8e",
+    "sha256": "c0bdee505ffbb6475b3c78efae95086e81f1f2cccd2c40ad62f6d12dab5467e3",
+    "bytes": 11232
+  },
+  "en10-09-12": {
+    "text": "habitat",
+    "speechText": "habitat",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "764b0e312ae4036691a7c044c6082b5a38978a4f77248bdda5c734aa9e67ea01",
+    "sha256": "f1e60176f3c55aecee45e338f3889aa6ee879870ff073c92d571a8e8414399a5",
+    "bytes": 11232
+  },
+  "en10-09-18": {
+    "text": "tortoise",
+    "speechText": "tortoise",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "7435e99468c0821370fdd63c2c225a6df69416ba91a169380b76db457edfb914",
+    "sha256": "030d43f770f7574d23ed3f63fa905018334ccdb3045ddd7af285e81c76214af5",
+    "bytes": 11232
+  },
+  "en10-10-02": {
+    "text": "brochure",
+    "speechText": "brochure",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "853c0ed0f5effc1422943f365d50ef10d0936d9a7032e7652f1378d7bfd39a86",
+    "sha256": "2d2ed36dbacf6d38e30ac976ab701ce512e11fd1e24582922d0ea19ee40f3cb7",
+    "bytes": 11232
+  },
+  "en10-10-03": {
+    "text": "craft",
+    "speechText": "craft",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "dc8deabba18606cf20fc4dfc364f541574b42953c1fbfd4cac615df191cc4f20",
+    "sha256": "61ee5a79432f731973a5bf27a06fe27175a0800c844c3f1fd9f43ad532b81329",
+    "bytes": 11232
+  },
+  "en10-10-05": {
+    "text": "culture",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "fcc5626648320e05de25ac00c467ef30ed9cff863577076a6be377569a0e7abf",
+    "sha256": "ad6a63c552d14e843d51893e888e4573c3b6792d268dd79a2c00b5c19188dedf",
+    "bytes": 11232,
+    "speechText": "culture"
+  },
+  "en10-10-07": {
+    "text": "explore",
+    "speechText": "explore",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "229e9ac6949611b1c470c0064ac97499c443509e7bd269c134ec923db71904e7",
+    "sha256": "8095630ca2700656200fd684979fe8f1f1c17b4f692d3c19c754f94fe7e98dee",
+    "bytes": 11232
+  },
+  "en10-10-08": {
+    "text": "floating market",
+    "speechText": "floating market",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "e530bd1561b8e5130e8c72fb1f7c6dee6798773ee2db4141232263ba3000685e",
+    "sha256": "91d65d97063f3007471f75fb306179e7c50de49fc6beb4b81bcdaf688e9cc607",
+    "bytes": 11232
+  },
+  "en10-10-11": {
+    "text": "hunt",
+    "speechText": "hunt",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "5aa588eda104d62401dbe0864b5fccb5ee2560ca9e657e4a9747e50dbb9cd480",
+    "sha256": "c8df7ec538136f6c910f0966f00c7f7114b09b00c7bab7483644ff981f898b31",
+    "bytes": 11232
+  },
+  "en10-10-12": {
+    "text": "impact",
+    "speechText": "impact",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "5a2d1cb44287bb4bdf014aea2b5a93fd4d835eb4a1cee62c44ebd6b3d837437f",
+    "sha256": "52ea17d250b79fc54825e76cdda64f61308add23abf433f382bf05a7313281e3",
+    "bytes": 11232
+  },
+  "en10-10-13": {
+    "text": "local",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "d57daa86be350f2204ba912834fff7755931d1b6cd4efc3404a82dc3ee0b60a0",
+    "sha256": "eff3ec562a5793861d6db3a7157979ef1b440f6749f300fcc2872aba88f9d301",
+    "bytes": 11232,
+    "speechText": "local"
+  },
+  "en10-10-17": {
+    "text": "protect",
+    "speechText": "protect",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "b946345e699c0731ee087312a589894188a0d23684c4bd49b3927ced1a5aa711",
+    "sha256": "225ff58c310d25ea268064d7aef664c1ec9776d2dd7a3740c42e8398a44a4d1a",
+    "bytes": 11232
+  },
+  "en10-10-23": {
+    "text": "weave",
+    "speechText": "weave",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "06c8b9fc5fa5f9f0e3bd5fe538b9a6dcd74eb947d62e883638c68dd45f8ea41d",
+    "sha256": "6f13b0eccaba91ebc07ee4afc3c4ac8b2412b1e0f492e77a7faf787479b5d126",
+    "bytes": 11232
+  },
+  "en11-01-04": {
+    "text": "cut down on",
+    "speechText": "cut down on",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "33c1d6d9d0004e7027e0c4c8f57749b4761d0c67862de5a2ef8e11dfb1e97109",
+    "sha256": "032ae325fc7963478da4efa05842b3c744c8a37458f25035bdae02838ea3297f",
+    "bytes": 11232
+  },
+  "en11-01-06": {
+    "text": "disease",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "4c3c5114cc05032d14a68bf1dd72a6b6674b99694810d652fb534d8e09f38875",
+    "sha256": "949aeb2cb2caedf14a045c73d6d2d70d4295162801df36176f5f45e2ff76bee0",
+    "bytes": 11232,
+    "speechText": "disease"
+  },
+  "en11-01-07": {
+    "text": "energy",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "755b70ec8ff5b526420ea2d3c7e699f6ae10ad30b258e56d1951bee2fd6965c0",
+    "sha256": "cc29347e288c475c71187bf7f1081dfbf6e80800c9f6b034cf8b419830816991",
+    "bytes": 11232,
+    "speechText": "energy"
+  },
+  "en11-01-15": {
+    "text": "ingredient",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "40874a4f838a034050788f94a07a056b10111c5764042016f4ba04e4bccd7248",
+    "sha256": "6a3aaaa8a42fba438b058b096e9d7c9c73ee70de799aaca796d7d307c8616ee9",
+    "bytes": 11232,
+    "speechText": "ingredient"
+  },
+  "en11-01-17": {
+    "text": "muscle",
+    "speechText": "muscle",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "2e821eeb1cda168908f2081585b1f29d5012d7e7e20bc80f50fe676e8076a0c5",
+    "sha256": "aa246a938c5ce0c47e167cd3220361d85c3e00e19dfc9d84afe77156a37a3bf1",
+    "bytes": 11232
+  },
+  "en11-01-22": {
+    "text": "recipe",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "071b4552097dae962308d78712d5df69096507f0bddbd61b0be65c5c52cab6f9",
+    "sha256": "c9f15417cba6f5d53a40fffedc5a19f14b6dfb28aa3a58a57bbdd2cf9ee37e1a",
+    "bytes": 11232,
+    "speechText": "recipe"
+  },
+  "en11-01-30": {
+    "text": "virus",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "d420c8c06c166fa6e0061582c922642a008f8dcc2c560272f120e6ed71fa561c",
+    "sha256": "7891d9e1339960fb2bcc1a7f94e9ae832e452080177b3310275a1456b6dd0ed5",
+    "bytes": 11232,
+    "speechText": "virus"
+  },
+  "en11-01-31": {
+    "text": "work out",
+    "speechText": "work out",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "2bd6c6192a54f539e8b881148592fdc7d894f2e8f3faff442112b23de0878d25",
+    "sha256": "8447ab4ac85007e0b367669f7bfa168fc27b9e8f7cf44344d9777292f71098f0",
+    "bytes": 11232
+  },
+  "en11-02-07": {
+    "text": "experience",
+    "speechText": "experience",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "04cfc744f770c768352547d4015f6c0491755f7b3d9bfcb7fc1afacc150e15c6",
+    "sha256": "3a804701303a82b5eda73e9849d0c68f446ef841cdad74a766cd9b3e4a82eb5d",
+    "bytes": 11232
+  },
+  "en11-03-08": {
+    "text": "interact",
+    "speechText": "interact",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "5cc42893eec46d382bad588d9dc634c67e801140ce019464461d5f7a8fcab825",
+    "sha256": "226f78d507134a67794ccc8f3b18daaba3bc1e6b56b825c72f187426ba60e1fd",
+    "bytes": 11232
+  },
+  "en11-03-09": {
+    "text": "liveable",
+    "speechText": "liveable",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "6cf17a46f78f331fcfe67e81b6fbf2ed6dcae5400f3437f83d7f12e2d55452d6",
+    "sha256": "b39b697cc83b73a2062cc7650a0a8348c0168f060849ad52a960a039fce5966a",
+    "bytes": 11232
+  },
+  "en11-03-12": {
+    "text": "pedestrian",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "5fa58215b3258f11e5d377c92d71e7fa46fdc6d2f2d2ce93c0ef768cb33eecd7",
+    "sha256": "5a66fce7c437c8e243fb02cc0b19f7df164911f0edf6f9c12eb0120e49674a19",
+    "bytes": 11232,
+    "speechText": "pedestrian"
+  },
+  "en11-03-13": {
+    "text": "privacy",
+    "speechText": "privacy",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "b34da2f78a8f7fb69c28224d9bd780a9a2475d6ac1585649405fb54a9bfbec97",
+    "sha256": "e31673da4c671e95a137b5838eb80a395ddc508e765fb4279a8ad70ca26bf60a",
+    "bytes": 11232
+  },
+  "en11-03-19": {
+    "text": "sustainable",
+    "speechText": "sustainable",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "c4b13adeafbee5d57ae56151dad23d744a92be9547a9bd5ed8bc0ebee80e07e0",
+    "sha256": "4f31196fe07f7ace1b6199f9472110ae4d5845daee07d2ca66b5399638a9e802",
+    "bytes": 11232
+  },
+  "en11-04-03": {
+    "text": "community",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "5c2fdd7ac7808367041ec87c93c578ded13c604e75f0601ce3bc8e636e1f080d",
+    "sha256": "b003669a89b6451adcc53e984c338439087c5d48110162352c07a25b23183975",
+    "bytes": 11232,
+    "speechText": "community"
+  },
+  "en11-04-15": {
+    "text": "promote",
+    "speechText": "promote",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "2ac96f748ae493887775343a033cc2ad9dc14e3b9d6e24f95d38a1d77450e37d",
+    "sha256": "95137349b4dbb329d303033bfeecfc4ef25c938a6bc75db67c04e7c52ea1eb02",
+    "bytes": 11232
+  },
+  "en11-04-17": {
+    "text": "propose",
+    "speechText": "propose",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "23416c5df929ffadbda74781a14cf30d143df4ec80ccf32ed5971ddebfbac37a",
+    "sha256": "dd7495d16d0f9751fec4712634d2e89d5c4a88d23c1100f6d9092e3e6b33bae3",
+    "bytes": 11232
+  },
+  "en11-04-24": {
+    "text": "support",
+    "speechText": "support",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "64855baa9239c2b4d201086eec75979ba42eb4a0b7248a29f7fdf11389283943",
+    "sha256": "ad761a7b1d298a0ea7dcdcd34d3c75a799fb2786b1ade5624e22eeffbffc823e",
+    "bytes": 11232
+  },
+  "en11-04-26": {
+    "text": "volunteer",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "2a4b24790e791c6603b03f5aba125559943f69e0ea80c3a40cfa85ae06dbccd0",
+    "sha256": "424225e45a73237da0afe14ed8da0efdfc7bb54c376fa55150507850555e7ad3",
+    "bytes": 11232,
+    "speechText": "volunteer"
+  },
+  "en11-05-02": {
+    "text": "balance",
+    "speechText": "balance",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "cddc9bc12898c0018f003c565012bfecd602dd911d6675cd2d5e040d99c6350d",
+    "sha256": "6b4be3376fda72a6f8aef514d59370ac31031988eb03952caf504fe2601554f5",
+    "bytes": 11232
+  },
+  "en11-05-03": {
+    "text": "carbon dioxide",
+    "speechText": "carbon dioxide",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "0c1b2bcf9553825a65cc735107c6059bc092926ea90ae82a48306ceff73bd11a",
+    "sha256": "4efdcf877636c3045fa0757cc0dea69b9e2b2f0fb4f97dd856ce78afb2ccda66",
+    "bytes": 11952
+  },
+  "en11-05-09": {
+    "text": "environment",
+    "speechText": "environment",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "bab1c4afc770f00f4e0abc5c335944dd6fc927462a476931c5c87623216e7663",
+    "sha256": "1f42ec2ee2a0d03b95f54cf3289b93fd5a3ef334c5d8c0dea16fc9a454454214",
+    "bytes": 11232
+  },
+  "en11-05-16": {
+    "text": "impact",
+    "speechText": "impact",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "5a2d1cb44287bb4bdf014aea2b5a93fd4d835eb4a1cee62c44ebd6b3d837437f",
+    "sha256": "52ea17d250b79fc54825e76cdda64f61308add23abf433f382bf05a7313281e3",
+    "bytes": 11232
+  },
+  "en11-05-17": {
+    "text": "leaflet",
+    "speechText": "leaflet",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "a7e0c960810adf97fac7ec99fe8fdb091ec22cc8097ce8673146ff8fcb1f3540",
+    "sha256": "0d9d78d6cd51f3d301d3eeac5020cabe6eef88bf3768cfa76a90230d7411fcc6",
+    "bytes": 11232
+  },
+  "en11-05-20": {
+    "text": "release",
+    "speechText": "release",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "9f9c34c65978a2c4e88f1663873bd3c66ba9697ad57ae1254479cee47b0f7c61",
+    "sha256": "e014fd1a864f287f6bf160eea62bdae0c585e9a2497a9870fcc94a08a49c1f7b",
+    "bytes": 11232
+  },
+  "en11-05-21": {
+    "text": "renewable",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "69176a798e3e1c067a413e017eb12dc846ceb7b0fdab62ce0536c7f1235f8579",
+    "sha256": "a4fff9a58fd2c4b3ce29451b8b3227ca3e1b3ed24189e102deb0b686bf9f4b06",
+    "bytes": 11232,
+    "speechText": "renewable"
+  },
+  "en11-05-23": {
+    "text": "soil",
+    "speechText": "soil",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "452f44d7f6d7bfe46fdbef8b8a6930d3ce6913030efcb8443b37454f0ff6e24d",
+    "sha256": "9c98673f8fd11b6f4bbf1cce93ec6002ff76cc756503a794405285e279a87ffa",
+    "bytes": 11232
+  },
+  "en11-06-01": {
+    "text": "ancient",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "b60ff91cd19f2bf5523692357bbc6c58d08d1d72eae28fa2a6975289836f408d",
+    "sha256": "89233672dac84741bb70e79d1274a78521d0b4cf2034cef2d9ed6430f84ca8ec",
+    "bytes": 11232,
+    "speechText": "ancient"
+  },
+  "en11-06-02": {
+    "text": "appreciate",
+    "speechText": "appreciate",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "1fd49356fd53240686ab1943df4b67260a73f111f2ebb1d227b777715eaf01cb",
+    "sha256": "0d64958c402f382ba420350f55a2b5506f0483dee5b69cb696b4ac2f354bff89",
+    "bytes": 11232
+  },
+  "en11-06-04": {
+    "text": "complex",
+    "speechText": "complex",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "7e78513de15f02568b5bf96d05146e7aa22fcb9159d7a7e7bacedbff39fc2edc",
+    "sha256": "a56f1b4a6e6f92b36d594b9ff535fe0d9ca53cf86ec3be985ce5f04ca2d6fec0",
+    "bytes": 11232
+  },
+  "en11-06-07": {
+    "text": "fine",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "6730b1f0479237fe3bd9887138e120f5abdf9997f6962364815424068c137329",
+    "sha256": "efaec154b280a70ae8a050ab5ad57b513469de64eea4297cd77c802f246dfb14",
+    "bytes": 11232,
+    "speechText": "fine"
+  },
+  "en11-06-08": {
+    "text": "folk",
+    "speechText": "folk",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "9babdb99e0b30ad2b7a94e42d32944f874af4bbfc3b48376b276f1911987adfa",
+    "sha256": "7ff55a899be41d98e1570ef1da57b0d843a2f9e5f58d45efc0137efe64746723",
+    "bytes": 11232
+  },
+  "en11-06-10": {
+    "text": "historic",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "fed9e08c37e1ccf94bc632b1ba2aaa43800cb3614b4e04ad9db541e43f108929",
+    "sha256": "74c8dc190f1c8319744e595275f3ff17b992e9f6eb8de3c464e8bfc912073b4f",
+    "bytes": 11232,
+    "speechText": "historic"
+  },
+  "en11-06-13": {
+    "text": "landscape",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "ba58e9301c880f2651b1ab1d90b52dba404fd2a408a815341a51958c3f09d99a",
+    "sha256": "2bbc5c01410d6430874c17d47ade4ab8d3e589055a6929d3a1540c3a93ca88a4",
+    "bytes": 11232,
+    "speechText": "landscape"
+  },
+  "en11-06-15": {
+    "text": "monument",
+    "speechText": "monument",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "fa87c8ab8aa0e65ecb0351c4969a5ddc35ddb18c0b0e87c2a7b60960299f2300",
+    "sha256": "239cadecf476cd67cc219b99229cf8cb38f617fbbd9db82b65b68cb2660db5fa",
+    "bytes": 11232
+  },
+  "en11-06-17": {
+    "text": "preserve",
+    "speechText": "preserve",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "d2e59bfee3686fdb677715661f284af165c7c667ad9f11db149370687ca9ffb3",
+    "sha256": "bfff7348d879ed2d0b34b05e2f92bb2db9c46b27e4a9dd55acaaf9ae0b99fd2b",
+    "bytes": 11232
+  },
+  "en11-06-20": {
+    "text": "temple",
+    "speechText": "temple",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "28d056acf817fa6580856697826492aded60b7d359dca3ba1a55ae8375069590",
+    "sha256": "286b6f698d8eccd08d0d129731a266faaeb8a48210251a57204bd44091bd4010",
+    "bytes": 11232
+  },
+  "en11-07-04": {
+    "text": "brochure",
+    "speechText": "brochure",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "853c0ed0f5effc1422943f365d50ef10d0936d9a7032e7652f1378d7bfd39a86",
+    "sha256": "2d2ed36dbacf6d38e30ac976ab701ce512e11fd1e24582922d0ea19ee40f3cb7",
+    "bytes": 11232
+  },
+  "en11-07-06": {
+    "text": "entrance exam",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "86212124616500526f7a021f153d6ea42e376faf40f12987b2383ec2b30dbadf",
+    "sha256": "870cffa390e3a2cb8bb5badfcf86d5012bac8cb91f1653256e7c64475ee5302a",
+    "bytes": 11232,
+    "speechText": "entrance exam"
+  },
+  "en11-07-13": {
+    "text": "mechanic",
+    "speechText": "mechanic",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "a260aa41eb8bfb981a8027d99b710265827c1630a69847f5826d9dd78e86f9fe",
+    "sha256": "5ffcf70fec41df4a763e6aa8b0e0cab478da3adeb8dc9f778a8f540493102c39",
+    "bytes": 11232
+  },
+  "en11-08-02": {
+    "text": "carry out",
+    "speechText": "carry out",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "1cbf589670d72ed34a3752f40c1019801a7e10d54df9349ad4a1b8b81791077a",
+    "sha256": "c49a48c279c77910dc37339b0c27a6e0ec32b285dd2a9719d1af4e898d155d3a",
+    "bytes": 11232
+  },
+  "en11-08-05": {
+    "text": "confidence",
+    "speechText": "confidence",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "803435447f238531bc292903c46a8fb8f41c6f202a8f366528c526b112c518b1",
+    "sha256": "e860a5602af7045a8d0c0b01fd4dcc222061793bdbf1476380e6cdeee025882c",
+    "bytes": 11232
+  },
+  "en11-08-06": {
+    "text": "confident",
+    "speechText": "confident",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "945e9d1ce2029b68bf8fe89b33197f1b5e251db523e7fcab4141b568ff9cfdcd",
+    "sha256": "92e4247a2283b107662c003435598d311b858430978eccff709adf3c583f0e69",
+    "bytes": 11232
+  },
+  "en11-08-09": {
+    "text": "get around",
+    "speechText": "get around",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "dbb03f7e51cbab374d8dd77199211fd9cb5b34b5b5d3cba3a6604f5549e2d4fe",
+    "sha256": "4f893e8faca9fb280db38e53fffa5311d513bc8f98f31ac8c5c9d6aa423f1eed",
+    "bytes": 11232
+  },
+  "en11-08-12": {
+    "text": "independent",
+    "speechText": "independent",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "e12ff07563ed3067fa160dea8bfc7cbddf479eeb3972b27d2e302adbd06feddb",
+    "sha256": "e54b203e1b33f209b5b90026140b97646c24b6c7bd69666c8069dc36a795b14e",
+    "bytes": 11232
+  },
+  "en11-08-21": {
+    "text": "responsibility",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "0e3fe3963e5921f8b0c0d7d3f608ab431780e85cd2667dab5e4271b2146394f4",
+    "sha256": "09c5009010f3badd5c1858c7cfd422027173bcda0e3a4c00f0a0182e060b68d4",
+    "bytes": 11232,
+    "speechText": "responsibility"
+  },
+  "en11-09-03": {
+    "text": "anxiety",
+    "speechText": "anxiety",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "0409813bcd4a7c6b8939ea4fb271578253d54cd3f718d606de8d413cc621306a",
+    "sha256": "53f205daa22d10912c0e5795ee3bb9fe21cbb7cbf52d591ae7afd59dc6dbd2cb",
+    "bytes": 11232
+  },
+  "en11-09-07": {
+    "text": "bully",
+    "speechText": "bully",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "fd7dfca712e80b355c9a89099fad8dab5487db498ce5cd7fa7abcf8bfe665993",
+    "sha256": "da0b694ed0f10696c0aedadb83a5037f37a1a6b18cf7320931ae53837cabb5a0",
+    "bytes": 11232
+  },
+  "en11-09-19": {
+    "text": "physical",
+    "speechText": "physical",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "b237826e50554e32ad481547039dacdc689c56fc709d4c62536f21737cd661ba",
+    "sha256": "987f91a606a61a6a3ec33797a075671cefdd846983488011d0921c9e19654a21",
+    "bytes": 11232
+  },
+  "en11-09-28": {
+    "text": "victim",
+    "speechText": "victim",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "754242456c4c28c9544872ddbbf079eaa5ac9c043d5272155ac2ca984dec047e",
+    "sha256": "b2a8c45993e4823a30baa018d806bc6452a57d8fce3536d892709bc9a41efa2c",
+    "bytes": 11232
+  },
+  "en11-09-29": {
+    "text": "violent",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "b51f7aba9f5eb7dbb6f47eb15d7e6c48739db5bbdfb7049567cc9503b78fa8c9",
+    "sha256": "4540c103c1c46c9886a18f10484ecfa8cf2b2ceb561abddf1d0875a08032fbe3",
+    "bytes": 11232,
+    "speechText": "violent"
+  },
+  "en11-10-01": {
+    "text": "biodiversity",
+    "speechText": "biodiversity",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "315058581be754d6bef8470b00affdcfff13671446f0df9ad5f47ca6c7428152",
+    "sha256": "44d232452d546974a894d8d0d74ba5859717eb20587f3ebb01a0aeb895607c8c",
+    "bytes": 11376
+  },
+  "en11-10-03": {
+    "text": "coral reef",
+    "speechText": "coral reef",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "453e2133d56a1d1a02f285f73d38fc217203a3c49701247f80625f081179a2eb",
+    "sha256": "f787a567789265e5cd020f69f9455a170dd381088839a9afce2ac2d24468d87a",
+    "bytes": 11232
+  },
+  "en11-10-05": {
+    "text": "destroy",
+    "speechText": "destroy",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "3035f70ff791253f49be370dc84684b2d7e08b42aae2c19de4819bcf04d3e538",
+    "sha256": "1fcdc8e57703c95f559bd30b4a3ae89e630e802122af0b90abff1db2768bec02",
+    "bytes": 11232
+  },
+  "en11-10-06": {
+    "text": "ecosystem",
+    "speechText": "ecosystem",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "adfaac958e909394deabed8d36bf46b8d327de160044e084f205fefe711f6f8e",
+    "sha256": "c0bdee505ffbb6475b3c78efae95086e81f1f2cccd2c40ad62f6d12dab5467e3",
+    "bytes": 11232
+  },
+  "en11-10-08": {
+    "text": "fauna",
+    "speechText": "fauna",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "cbfcb9727efe3fb5c0cc8228a59fd891a3665148e4540f60c4fba9bc47d2cae3",
+    "sha256": "64815e76e37c957bcf4152ff20902a7e985dfdc0c17b2613e1f9c6792dcd3310",
+    "bytes": 11232
+  },
+  "en11-10-09": {
+    "text": "flora",
+    "speechText": "flora",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "316488fa3ae8d4fee24dd4c1b3ba101fb94ef64de492b8f531eadb138845798f",
+    "sha256": "15ad6f0f5f0147561240f27035fad6bb2b794291cef147a3e47c70ce6e68afe3",
+    "bytes": 11232
+  },
+  "en11-10-10": {
+    "text": "food chain",
+    "speechText": "food chain",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "4e13e33070fc5c2dddd2e4018dec165af259fa3f3a6523a9bc9fcf2697ecc859",
+    "sha256": "1ab3deaed3daa3f57156bdba8840768a7df61f6f450e56314c75423f00edb718",
+    "bytes": 11232
+  },
+  "en11-10-11": {
+    "text": "green",
+    "speechText": "green",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "04676360ada9d46b2ce5a6d02fd93edea236bcdb4fd397e9aeadecbb19908bfc",
+    "sha256": "6a4bbd177f2f2c0e951d9bf4eecea789a10f86ce284d938f6b09711896865481",
+    "bytes": 11232
+  },
+  "en11-10-12": {
+    "text": "habitat",
+    "speechText": "habitat",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "764b0e312ae4036691a7c044c6082b5a38978a4f77248bdda5c734aa9e67ea01",
+    "sha256": "f1e60176f3c55aecee45e338f3889aa6ee879870ff073c92d571a8e8414399a5",
+    "bytes": 11232
+  },
+  "en11-10-16": {
+    "text": "native",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "5090282421fca7b0afe18ff37c482a827ccbb1d1e23f0463340a521a19ad922e",
+    "sha256": "dda375f76c189f4201c6aa6e378804dcb8586d3884a48d1cbb04bd787c403ea5",
+    "bytes": 11232,
+    "speechText": "native"
+  },
+  "en11-10-19": {
+    "text": "resource",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "7864fd7c88f9c6bd419a5127b3d9a4520f7610da99c1d7cf474f6a55c239e237",
+    "sha256": "67816086d3aac9c07971509993c66e4d31f2ffc20bb0f242aa31998a00a37caf",
+    "bytes": 11232,
+    "speechText": "resource"
+  },
+  "en11-10-20": {
+    "text": "species",
+    "speechText": "species",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "a3ba7deb1232ffe2de75df2a2724c9eb84dda059957bc9c33155f07811e5da10",
+    "sha256": "df37ad9d6d5341236c63279e518893fce3c7e1f1243c857dd096c57fff4fdc60",
+    "bytes": 11232
+  },
+  "en10-01-02": {
+    "text": "bond",
+    "speechText": "bond",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "c6e7d5114bff9a0c7dd9ac81b11ae28d1d5c60469011f87c9c041ce370616f31",
+    "sha256": "667c03cdf915e457e96832e2b28a6b95279e93983963c810bdfc242a8babe57f",
+    "bytes": 11232
+  },
+  "en10-01-08": {
+    "text": "grocery",
+    "speechText": "grocery",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "ad47a3dcb80ecce18432dea615ec933f7c4c5f73089c655bcf55e53dad71433b",
+    "sha256": "b18632633b0e71d70b30a7905cdbc07112bf133b5799c513265fcb3e14963127",
+    "bytes": 11232
+  },
+  "en10-01-03": {
+    "text": "breadwinner",
+    "speechText": "breadwinner",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "54e604fd3c795d6f3067d683e70d930a5cef9dbd2f4458b3668be39cdf27d272",
+    "sha256": "87d79d76199ad705f45a0d2645bd94a72fb8b66aa395a7fc4dc5a68c7ebfa8ec",
+    "bytes": 11232
+  },
+  "en10-01-07": {
+    "text": "gratitude",
+    "speechText": "gratitude",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "cddeeae3c1c3661d96b477d7d36e3feef6d0010aa8af7fc398dc08bf6cc28165",
+    "sha256": "540b3dd965dafaca50430d65f280c2f318329875bb78039fc09a1353228bda03",
+    "bytes": 11664
+  },
+  "en10-01-10": {
+    "text": "homemaker",
+    "speechText": "homemaker",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "110c663c3d95c48d66d735f28c1bfaf34c34d3d9f65de3248d78d6df46293723",
+    "sha256": "f589064924d5c9bc1e71088bddf1a8c7787914be5c6b04a097393de2959465f7",
+    "bytes": 11376
+  },
+  "en10-01-12": {
+    "text": "manner",
+    "speechText": "manner",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "7e5dd874544cc56bb1d3d36143f6a3bb87df14bcbae1c6e6382a0940dd4b25f7",
+    "sha256": "edfe42301284de892d2b4c65bab63c8183b97c55d77af3c3ec0ddf6dd24e2c6a",
+    "bytes": 11232
+  },
+  "en10-01-11": {
+    "text": "laundry",
+    "speechText": "laundry",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "9a69b9cbcddaa086902a6f9be368399cf1230cc07bc96225c8d7cc6412d7787f",
+    "sha256": "a3ed914d3fb6f59e5a0fddaf815a06e32263566d331beb9d02c7e936fa8a3744",
+    "bytes": 11232
+  },
+  "en10-01-09": {
+    "text": "heavy lifting",
+    "speechText": "heavy lifting",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "81db3fca762d563c4eddcdf0d7c23f31e24eb774f6cbfd9828f597405a1c393e",
+    "sha256": "a5230f929db36db2c7ecd801cfb058568fe0085fb8071be6627dff4cdf62a6c8",
+    "bytes": 12528
+  },
+  "en10-01-14": {
+    "text": "routine",
+    "speechText": "routine",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "43de366bf19fb1c7a4ef1b284189ddbf88dd867ce5de26c9b3d0d733cd78e1eb",
+    "sha256": "c8a6d55f89641de2b96c7e33e28517092fdce8c05a7fd1d11129d36c967df122",
+    "bytes": 11232
+  },
+  "en10-01-16": {
+    "text": "spotlessly",
+    "speechText": "spotlessly",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "c7ebc8f6378db6682c1000c4830e03fde77c7494fd0d12b37e36ec97eea3fe41",
+    "sha256": "54a856a749761599c1ed4d3cb1a519434d532d5195de96a674dbbf93bdcf1275",
+    "bytes": 11664
+  },
+  "en10-01-17": {
+    "text": "strengthen",
+    "speechText": "strengthen",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "2b9352e4fda0e2a4a577f873b5bc3a817bb51d157087abb536a24180cb674eae",
+    "sha256": "a1f8f4b5149e2c92be4f37a4d0a244f048d479c4c1627378c3b5a8d386de7768",
+    "bytes": 11520
+  },
+  "en10-01-19": {
+    "text": "truthful",
+    "speechText": "truthful",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "922d42c395be9ed38993e29d58da258655324d183b1e00a0200c74c60b60a65f",
+    "sha256": "fbf22c86055e7d01cf0be60de5cd3f966aabaa220565b48f0da3e9fc89e4eab7",
+    "bytes": 11232
+  },
+  "en10-02-01": {
+    "text": "adopt",
+    "speechText": "adopt",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "faab84966a84c8ba6bcb077f106ec0a59507e0a866ae65a24f25607c07cdd025",
+    "sha256": "d539bc3a03190dea49cbb5061980636cdcac88ece907e59b44a65722611cbd97",
+    "bytes": 11232
+  },
+  "en10-01-20": {
+    "text": "value",
+    "speechText": "value",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "a7376493a20797c05089655a71b88148bc2e89aa283231f5fb9528c70c44ad3d",
+    "sha256": "637780e01318ad1b2ba42abdc6dbb1150f2602661c5fa1dbe9856735cd149e84",
+    "bytes": 11232
+  },
+  "en10-01-21": {
+    "text": "washing-up",
+    "speechText": "washing-up",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "a67623bd86fbcc14f8791b65858fdbcbf4cbd1b14941b5a81013d7346a98a77a",
+    "sha256": "6c26004b37787f36c0091895e00b19575b159553ec33dcee0d3f1d25d826cd87",
+    "bytes": 11232
+  },
+  "en10-02-04": {
+    "text": "calculate",
+    "speechText": "calculate",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "3ed5f5f1ab4f47e150280ee97075ce292bc20a3fc70eb3693462a0f924bb81e5",
+    "sha256": "5420861db513fd1617d506690c3f7d39095a475ada2f185b3aaf6f801d3e02bb",
+    "bytes": 11664
+  },
+  "en10-02-06": {
+    "text": "chemical",
+    "speechText": "chemical",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "70ee7a6721b5c9a13446a98ef4b0a2b452db0fc28af958526f394b2275cf0e80",
+    "sha256": "b85177040cab43fd2432eeeb60a925c1d557c9c9c5fa88e60614a68e019e67c2",
+    "bytes": 11232
+  },
+  "en10-02-03": {
+    "text": "awareness",
+    "speechText": "awareness",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "db1eb0655e5b8d72028492dff416c6e822bcdab94340de5d886e5ca84cf7d5dc",
+    "sha256": "f2d081eb7075a01e93391e714b333ace889a365efbcbeb0bff5b92defc77c4d2",
+    "bytes": 11232
+  },
+  "en10-02-08": {
+    "text": "electrical",
+    "speechText": "electrical",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "ebf67f46117951aa9acfc461f6f5664560c92f29c4bef042aff0b22b35bf7ca8",
+    "sha256": "101dec62187c08e6f5938ac4438b4398e1cc523a36e67a7055d0db770246703a",
+    "bytes": 11808
+  },
+  "en10-02-09": {
+    "text": "emission",
+    "speechText": "emission",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "634f498e9a821d38e8303a2746719a8b987103f6fbf0e98750ae74c08d6aa7ee",
+    "sha256": "ac0987668e31473ce2008a98f99fddecda6684298d88528544703403e2d47d71",
+    "bytes": 11232
+  },
+  "en10-02-10": {
+    "text": "encourage",
+    "speechText": "encourage",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "ca092d036ff6058f5e75e3e76c208d7b6278bbecd59e97d1886bc0052c6220cd",
+    "sha256": "42a3bde87c0f354b40933d67aea8ddd81717f848da80f7fcc32731d8d3b0ce84",
+    "bytes": 11232
+  },
+  "en10-02-14": {
+    "text": "human",
+    "speechText": "human",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "dcf2575b834b1f2fc5291fcac570ce6a6c4a2c9469987839107179eec286899e",
+    "sha256": "56caba51828f3538c791094af06e19f4558f899389b424e976eae6656674e0a9",
+    "bytes": 11232
+  },
+  "en10-02-13": {
+    "text": "global",
+    "speechText": "global",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "8d3676b5fc1732f1b2b11d8f59ca42086d056d61eda4ff155a950ca7fe097db3",
+    "sha256": "265fca734e9a6b3e848b744266a62ca40d7197b4d238db646bb47005ee14d64b",
+    "bytes": 11232
+  },
+  "en10-02-18": {
+    "text": "material",
+    "speechText": "material",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "9d55e1a008d2ef0f52ef3d51d116fc1ee0efee769250478ebfebb40f1fdabfe2",
+    "sha256": "aa14bd447704f66165814ace89b4a77078168bef0975f2f8931846faad1c431b",
+    "bytes": 11232
+  },
+  "en10-02-15": {
+    "text": "issue",
+    "speechText": "issue",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "0f9dcdef6cb4b4aa91b1d4fb848c3872d512040908b34a6d0fc0a76f91eff37a",
+    "sha256": "1812c8f8f4d90e8b501099b602848a0175ef2da0edff24f15a863b34cc0abe78",
+    "bytes": 11232
+  },
+  "en10-02-19": {
+    "text": "organic",
+    "speechText": "organic",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "3930ef92a49539db21bfc13c983cd094e9dac22fb4843f6b25f80f633919a7f9",
+    "sha256": "25e79f07e35516579c6cb8717812db5852141857b890fd7fcc8863c9640861d8",
+    "bytes": 11232
+  },
+  "en10-02-21": {
+    "text": "refillable",
+    "speechText": "refillable",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "e0f68dc88e113c6afb7fda3861c6007e89985428a79c7e853ce5d7429d961e5e",
+    "sha256": "e708333dc6889bab5304804989016e7499b3df740b8d888cebf99294582595e2",
+    "bytes": 11232
+  },
+  "en10-02-20": {
+    "text": "public transport",
+    "speechText": "public transport",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "8d972c91f5eca8857d9468379a3b302a433fadfc3b865bdd0c6dc407a8b49a56",
+    "sha256": "d09e75cd3c050e6471a05dd1f1970bc409a911236653f5e44fddae9b0153d814",
+    "bytes": 13824
+  },
+  "en10-03-02": {
+    "text": "comment",
+    "speechText": "comment",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "d9af137fbbd7e296b33b37c3d228fe35311bc8bf1e41d22e48f59944467936d3",
+    "sha256": "57917e525af9296b265221d04f68719428c1662a36b93131b090229f0a729dae",
+    "bytes": 11232
+  },
+  "en10-03-01": {
+    "text": "bamboo clapper",
+    "speechText": "bamboo clapper",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "320a10a549b6a899873835c1d8c43fcb439f812197eecc84e42b015b6748a770",
+    "sha256": "caab462450136e2e28a872d0448907b1f86c94bc2db0cb47aa8449e587267c18",
+    "bytes": 12816
+  },
+  "en10-03-07": {
+    "text": "eliminate",
+    "speechText": "eliminate",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "41a6211f1f87d571c40a7b4ff62cbc60cfd2fcfbf82ef507bde2a4c53efb235e",
+    "sha256": "821323fa2abea3738b88137619fbb267e0443e0e4d49e228cee52d2204364ecd",
+    "bytes": 11520
+  },
+  "en10-03-08": {
+    "text": "judge",
+    "speechText": "judge",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "3a8e098969684b6fe2d23df5895729fe34352302c362687457cb0cb37de08356",
+    "sha256": "b0dc421a0b75df4e3c92e62f1393dba072466fd0279e22dab77967ed7213bd0c",
+    "bytes": 11232
+  },
+  "en10-03-11": {
+    "text": "moon-shaped lute",
+    "speechText": "moon-shaped lute",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "08379cd2c074d2c09810f29692b363a4372a527a6713bc89494c6ee695501772",
+    "sha256": "53ee204e76014d128529b7a31e31bc6adac8e4d2d7c536ea379ba1cb2c64c568",
+    "bytes": 13680
+  },
+  "en10-03-16": {
+    "text": "single",
+    "speechText": "single",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "8ef451c6d2c4b148c68e6aa9c434ea03ebd98c294a5d16414287e660c4dca5a0",
+    "sha256": "a991b94321c02a84e59a989c69c6e7bac6656c9eec5fd73b1747f4493e357b3f",
+    "bytes": 11232
+  },
+  "en10-01-05": {
+    "text": "cheer up",
+    "speechText": "cheer up",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "5abe1b2e4afab7b353654784a7d0f76a9566feda366dc3e49004c0ca78dd061b",
+    "sha256": "80b8c9e150f0d07805a0953853b631172177c45ae31aa9fdbc331de174b0e43c",
+    "bytes": 11232
+  },
+  "en10-03-15": {
+    "text": "reach",
+    "speechText": "reach",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "032a7f28c9d594918e8f18871ab25c3fdcb56d79f19bfb4194790c882b14e4b6",
+    "sha256": "7bcd9df0e5694b8588dd57b558ca417823ca47130f0b74d8f13ef76d8d73c969",
+    "bytes": 11232
+  },
+  "en10-03-13": {
+    "text": "participant",
+    "speechText": "participant",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "5957f76fdf9430905712d977c6a08d1723ca9e7626b7cc07226007e741eca59c",
+    "sha256": "cbbf065c33d3012c1e663a380a95b4e2bd2a55f615e5032be8fef8f25174cda4",
+    "bytes": 11520
+  },
+  "en10-03-17": {
+    "text": "social media",
+    "speechText": "social media",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "51cffc9c5ebd1e00e3eb9a6478c42e54637723cba8c9f0033dd3cd5be12357de",
+    "sha256": "75940ace205f1be7c877231e1d1e490f64d45de58cc9878cf3dd0b837a1d0afd",
+    "bytes": 13248
+  },
+  "en10-04-02": {
+    "text": "announcement",
+    "speechText": "announcement",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "f55e2f5f9176888edbb6d63f16eb712eb97b9cf212ac158ce9391170b5bc61bd",
+    "sha256": "2e42ac53cd1469c8cafa616cde581455f214556dc456dbb774ee76444af44eca",
+    "bytes": 11232
+  },
+  "en10-03-19": {
+    "text": "trumpet",
+    "speechText": "trumpet",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "fd7fb96a5b53b2981bb31aad80a7d55c6a8c200272678acd2cc17af6766b38ea",
+    "sha256": "876e3e55b4791a2431ab33c46321fedcfad99a8535dfd8149047f1922b3fac08",
+    "bytes": 11232
+  },
+  "en10-04-04": {
+    "text": "cheerful",
+    "speechText": "cheerful",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "bba64605daacdca54f08a54839667efe9c4ae756c5b9eaa48154ae76b0bdda70",
+    "sha256": "00c40acf384e2bd43f9ee734314270dc37616a6f2bb293f4eebfc091708b8da4",
+    "bytes": 11232
+  },
+  "en10-04-03": {
+    "text": "boost",
+    "speechText": "boost",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "f3caca162f13b888394b36b7bf83771f43aeae9f5167310fb049e47c7f467407",
+    "sha256": "a580a823fd0cf758ea9bdba58760b946768dcbdf74cb594508fec084a59ede41",
+    "bytes": 11232
+  },
+  "en10-04-11": {
+    "text": "donation",
+    "speechText": "donation",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "4591938ae16721c24eabd5a7b7963c9b236ec62fd993200694afcd71db9e261f",
+    "sha256": "dd6895434a2d4413c4afe533a956717ad6dbb57ee4955e2054aac3ee269c1a71",
+    "bytes": 11232
+  },
+  "en10-04-09": {
+    "text": "deliver",
+    "speechText": "deliver",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "3d64fd768131e4ee411ec21a57cd5d4ea682ffa439722e80b2f0cc9ed3160934",
+    "sha256": "d7339e2a7699dc1d3b4947f4a2c10f73e9f3b162750684e3a3e05b267ff02f80",
+    "bytes": 11232
+  },
+  "en10-04-08": {
+    "text": "confused",
+    "speechText": "confused",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "d836f6c10c2e8fa4816a5586277a0b2875d6010307c23856052cf51b99740700",
+    "sha256": "e8be6d0aa77d36f14e05ce97e03f66777a27fcaae04ebac78f7430b94f50b621",
+    "bytes": 11232
+  },
+  "en10-04-12": {
+    "text": "generous",
+    "speechText": "generous",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "b0bd68fbbb2f514939cf932819eafeab8b99980b2f74c31547ef353499bbe8a4",
+    "sha256": "060ae788dd4abdfa1998d613606d3613827597126b3047ffb2bcf81f8f489e8a",
+    "bytes": 11232
+  },
+  "en10-04-13": {
+    "text": "involved",
+    "speechText": "involved",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "207dfe2399abfe16cba692498a1b93af6d7a9d11b814d506369d2277c59aecd4",
+    "sha256": "d65f87eb5ae65799c51f7bee58e0571f130364ae1a13f0c25e1b0ec4497bdeff",
+    "bytes": 11232
+  },
+  "en10-04-14": {
+    "text": "life-saving",
+    "speechText": "life-saving",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "82e82b2fdfce0c92b3b3a1b1705be29555104abaf110b6c4781068320d448272",
+    "sha256": "6fcc337e15b01b39e66ec566ba90226d3574565f70362fcc5fd87aa93870a64a",
+    "bytes": 12096
+  },
+  "en10-04-18": {
+    "text": "practical",
+    "speechText": "practical",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "7fec99910b55209bfd5dc9d3f30f8cb387158f40ac782f77fa77ca0f3e831122",
+    "sha256": "570d74b16e07080bcc97d280dd6917fc05c021929d10a1dd6dabe70a4e6d726b",
+    "bytes": 11232
+  },
+  "en10-04-20": {
+    "text": "remote",
+    "speechText": "remote",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "c6c6cfcbb4d61c6809d99b9334b6bf09a85a0920a340ce345c1f16f9560fccde",
+    "sha256": "7f1a08f0e105ca029275f6731e91c4cbd3e84eaeedbbbdcb8261c25b5d5652e5",
+    "bytes": 11232
+  },
+  "en10-04-15": {
+    "text": "non-governmental",
+    "speechText": "non-governmental",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "b36fbfc517bb9a67cc64474557bb5a24d982be262b06de5c43522717ce7b9663",
+    "sha256": "8d0212d71fd4de680a38d3420172230df006b754e852500464d1e04c4672910f",
+    "bytes": 13536
+  },
+  "en10-04-21": {
+    "text": "various",
+    "speechText": "various",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "0b09340e1213c7de16304efe89e2586caeb68154bc9e70e70198bb00325a4514",
+    "sha256": "25740c38dfc2a9c401fbee5bafc3e83d3edb9b12fe3354bf9b828d506cfec224",
+    "bytes": 11376
+  },
+  "en10-05-06": {
+    "text": "button",
+    "speechText": "button",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "0508b4c9249042dc6916e4b0b59cc598ba29e5a4699654f1a680584176d2f423",
+    "sha256": "a65166a648e39ac1c014bda2ba70dfca6ae8d04bd9193eb55e9cd199e1a889c6",
+    "bytes": 11232
+  },
+  "en10-05-01": {
+    "text": "3D printing",
+    "speechText": "3D printing",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "53bd1b3820f6f8a84d9d529e6965825eb7a9689b37f9f21844f440bc8760eb7a",
+    "sha256": "f4d9040554cdc12c5f3a2b60ce49f6503d960d376b8805288174b5e30288e4b3",
+    "bytes": 14400
+  },
+  "en10-05-03": {
+    "text": "app",
+    "speechText": "app",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "6c700236b49f33e62e8a32abd50e59d29b0c83b80ae55159dad0838bcdd72325",
+    "sha256": "a27042d1d2e695f194d682f1296169b381cc9cda7d13041bba48de9bfefde8c8",
+    "bytes": 11232
+  },
+  "en10-05-05": {
+    "text": "apply",
+    "speechText": "apply",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "c6e9864420b76abc793d48a738f120fac873197ff3d43cff8db824638f99536a",
+    "sha256": "2925a066c4806362d1b4f7e94bad888af613e27b90072f9b6d51ebfd9fc18af5",
+    "bytes": 11232
+  },
+  "en10-05-08": {
+    "text": "communicate",
+    "speechText": "communicate",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "a60afe2d939d1a7ecadd255c118ab76e5d7afe75175719e22539e5bab7315893",
+    "sha256": "cec17d2586df8a8d84e90185434869b7ab3d3949b0ef292877249d7a6ebc0753",
+    "bytes": 11952
+  },
+  "en10-05-02": {
+    "text": "AI (artificial intelligence)",
+    "speechText": "A I, artificial intelligence",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "e4a7f1bd6cd84736d121e525bec452644c6d5bf2bad41463b57f585a1cee6a8a",
+    "sha256": "4bc4824591123c1af49052e477523de53336a06027b43e13785f9dda35479579",
+    "bytes": 19872
+  },
+  "en10-05-15": {
+    "text": "hardware",
+    "speechText": "hardware",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "1412623aa5e662967f9417e33948b14cc0c6c0f3611d63d3f641aafb1fd45a63",
+    "sha256": "009c0b895df70241984ef518bcc4c500172195c112caa2a87be6d45c1c738122",
+    "bytes": 11232
+  },
+  "en10-05-09": {
+    "text": "computer",
+    "speechText": "computer",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "de773ba67bd5357f31c9a8fc1df425e69136daf46bff755eadf1c399b3be612a",
+    "sha256": "03d4580ad8d874b6007b15142f6cd6031c045c8aa15c7e9a485b83bbb43f2066",
+    "bytes": 11232
+  },
+  "en10-05-10": {
+    "text": "device",
+    "speechText": "device",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "d4ec5a2428f588507b5f3e21accc436281dc324ed5511deb560353a87b8ed59a",
+    "sha256": "463cb6675481cc3933bc5ae5ac7492d8a80abaa9a2cec1d4efc9ca6b6707cd65",
+    "bytes": 11232
+  },
+  "en10-05-19": {
+    "text": "laptop",
+    "speechText": "laptop",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "bc41677278db4f9ba33c1af95b9dff22afdbe91e7458e707c809634ea65534b0",
+    "sha256": "591e47af23988e871c42be982ff283f44823625ff8d39b4d774f398916401eb6",
+    "bytes": 11232
+  },
+  "en10-05-16": {
+    "text": "install",
+    "speechText": "install",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "5665b0fbe166d86a4c9b2c663b3f317d98cecf9d048ad242ba46b55fa5ecc543",
+    "sha256": "58e7617ae56600f11ba112702ac3fe4329953537a53c6246c9ba783abe9f96df",
+    "bytes": 11232
+  },
+  "en10-05-23": {
+    "text": "software",
+    "speechText": "software",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "902db57e591af7e9769f7aaced00b8d7b94497aaa882af049a7a290d7988e513",
+    "sha256": "334a9d1abd7192d55f008a1c70801ac3ea39060aa635823fbdb9af86a70ff7b2",
+    "bytes": 11232
+  },
+  "en10-05-20": {
+    "text": "processor",
+    "speechText": "processor",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "326567b4dfe23d427822f9a77eb18cab116e344d65b8cab300c8c3263a15fddf",
+    "sha256": "187b7268891399aa4ec4ee76a18cd876e7ff61ecd349f76e70b705f6e487a48e",
+    "bytes": 11232
+  },
+  "en10-05-21": {
+    "text": "RAM (Random Access Memory)",
+    "speechText": "RAM, random access memory",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "093d5a40993fa189657008f8fcefce6de72fdd64159d15f5f5f4450ad1e7e684",
+    "sha256": "472b5ae72dc7ab8c8b7451a948fffb79f54f9e668c9243f2112e7b745f5b760c",
+    "bytes": 18720
+  },
+  "en10-05-24": {
+    "text": "stain",
+    "speechText": "stain",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "b2f73e2c485a7c82bd332b3f8f7cc7c7deaddbfcc36c4751cde2d80786bcc717",
+    "sha256": "1a3819ed2147a770ef5d5e011b905d623eaf224e9cc7f704040c21ef2209ff06",
+    "bytes": 11232
+  },
+  "en10-05-26": {
+    "text": "store",
+    "speechText": "store",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "0d9009768c9989b119f5e117d903c16f0e8e89d6a0c82baeabe426a5ec4b071b",
+    "sha256": "ef5a0db3d2cd501e3b26542e5006a84d5fe516d9d48d05adac0ff65469b4a5a3",
+    "bytes": 11232
+  },
+  "en10-05-27": {
+    "text": "suitable",
+    "speechText": "suitable",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "91bf1a94bb39ee4c718259aa98ea6059f62dd5d56a69667894f75ec4ded223d3",
+    "sha256": "7c8460ea4739641e0842cf635c500e1998f07675f13dc99e5918d2f490f000a9",
+    "bytes": 11232
+  },
+  "en10-05-25": {
+    "text": "storage space",
+    "speechText": "storage space",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "b7a176abc97f0388f2cea118aa1746121e0ff4f8b1a553ef69299a9a5bb6fc70",
+    "sha256": "6d876250083c87a5014bd04788611da1ad80941ef4826f3abdbf3e0cf5e1d306",
+    "bytes": 13104
+  },
+  "en10-06-03": {
+    "text": "equal",
+    "speechText": "equal",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "275692eca9c8b334679e96ee73bdd50b2605b30fda76a06348e9218ee398ecaf",
+    "sha256": "71dce92d695427e785e644825ed2845d60c873d35310ea89584ac03ff1c7ba35",
+    "bytes": 11232
+  },
+  "en10-06-01": {
+    "text": "cosmonaut",
+    "speechText": "cosmonaut",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "f82837036a7d56ddd5e42aa59b9487c3b630bead3f555160b3ee51bb378901ff",
+    "sha256": "d05a3331a743a1140725705644dff94e26085b33db88cb87888c796fdb55b824",
+    "bytes": 11232
+  },
+  "en10-06-02": {
+    "text": "domestic violence",
+    "speechText": "domestic violence",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "956331a2c4fb16aa880baa1dd4c18b3533b050d5e6b65f6d38eff095b66aac1d",
+    "sha256": "aa0e0458e5b00e84406f3df9e8b187b46371b000c0bd152793812fa45e493e1d",
+    "bytes": 14256
+  },
+  "en10-06-05": {
+    "text": "eyesight",
+    "speechText": "eyesight",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "393c5eb6bdb30e76ea7ce10e2a3a1a2c265c311c6589c4bc08773deb657d0183",
+    "sha256": "21b8699c260a938bdb49c28157bd041b2b27f0ddb6d8d23d7a8d2f44c2e96579",
+    "bytes": 11232
+  },
+  "en10-06-07": {
+    "text": "kindergarten",
+    "speechText": "kindergarten",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "363279de348dea5e8ac2573b21caa675ae1ea2282d053527b8a5df697f6a2227",
+    "sha256": "13f1fb750dd69509d8eb5f7fd7d7224a1de7a4d89b69c647ba7d0c58bc87ac4f",
+    "bytes": 11952
+  },
+  "en10-06-09": {
+    "text": "officer",
+    "speechText": "officer",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "f7bb9efdcf7763905b8ceda939d50d7dbd57a56d856707b5ce156eb1b9163f25",
+    "sha256": "0a03eeed0b33853861866ea7e2d0cebfed46000139d40cc6f995bb3f2a739b17",
+    "bytes": 11232
+  },
+  "en10-06-10": {
+    "text": "operation",
+    "speechText": "operation",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "243c404b1799703d25b9a8e0e92e360224141b5cc9e2abcdd134bd714fbc1dd7",
+    "sha256": "dcfcdfc3bc33673c23ff640293ec1bf1423aaa40e03af4c03f58224b264d5943",
+    "bytes": 11376
+  },
+  "en10-06-12": {
+    "text": "parachutist",
+    "speechText": "parachutist",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "07c45f2c152c2918f1a20c074a799da1c0994103281fadda8bd9f0bbc60a5c33",
+    "sha256": "9c4b56dc34b8fcf355605893e5a7fdfa0fb2a2e16483620e9170a84b5b97c83d",
+    "bytes": 12384
+  },
+  "en10-06-15": {
+    "text": "pilot",
+    "speechText": "pilot",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "4a21a90f938f94c99edcfc0100adbc9fee2ff0684941d02a1568ac4a6d56d4f2",
+    "sha256": "6e985fdddc7d77bf0a3facc5c01780a07bdec6b4e4e8869442de0791f26e7c3f",
+    "bytes": 11232
+  },
+  "en10-06-11": {
+    "text": "parachute",
+    "speechText": "parachute",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "01a55be9027596d5957e049fe15d1f35c9f5c5133aad6d9c037910274031e0ad",
+    "sha256": "90b12c7d22ffe58f4b270f32d7c5eaaadfe7edeb04efd7c02002dea798d9cbee",
+    "bytes": 11232
+  },
+  "en10-06-16": {
+    "text": "shop assistant",
+    "speechText": "shop assistant",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "80e3af08576b7b5f0dbab037a3b5b23a53cbe23da15e730c7df6ece3eafd575b",
+    "sha256": "ae9fb3d69c76b95374b9009bf739c94073bfe0720140a8e013a0247de486a9a7",
+    "bytes": 12816
+  },
+  "en10-06-18": {
+    "text": "Soviet",
+    "speechText": "Soviet",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "379cf9bed9c5779ede022aab1b1c88e177b761edc9e6426825cf4e3c50bc7ac2",
+    "sha256": "c47ae8067440296a5249aafa92cdcbd040c828e7eff9929d7c8e27626356a340",
+    "bytes": 11232
+  },
+  "en10-06-20": {
+    "text": "uneducated",
+    "speechText": "uneducated",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "b5c4a7d3ecd2d29aac1cb7e4a34a6ca52c0aea9eaaebecaaae3085a6d306452f",
+    "sha256": "3b7b9f3c0f1a583ea5ad2afa0812a6fc636a4d8bd39b118627dca4981cf73ea7",
+    "bytes": 12528
+  },
+  "en10-06-17": {
+    "text": "skilful",
+    "speechText": "skilful",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "539a303c690dd069f2b9fa9015b8a42042780d393f863b04305f61dc0d36508f",
+    "sha256": "3971fcafe2baf8ba1e0d63f0cb8336a03b5dccee1bba3534d61563e1d129d03e",
+    "bytes": 11232
+  },
+  "en10-07-01": {
+    "text": "aim",
+    "speechText": "aim",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "a43b68f0a2053839c862c9ed5d7e6f568998846864aa69316042eb0dda00d47f",
+    "sha256": "7605986c9228c6fb8def71d60c9317eba2acdb5bc84580d694e1d76193045608",
+    "bytes": 11232
+  },
+  "en10-07-02": {
+    "text": "commit",
+    "speechText": "commit",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "4fac7b934f80727d3f372561c455945d4a155d6e513a4da7b531d47a3d1d1d86",
+    "sha256": "66b4277d46b3060338ca038cd13df121510b8e5776ff779579c2ec8046b40641",
+    "bytes": 11232
+  },
+  "en10-07-03": {
+    "text": "competitive",
+    "speechText": "competitive",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "ed67f7e9dac58eaec71c7d61e19deef2849fbea9634a8cf2a529307589fb698d",
+    "sha256": "31844ab54b353c852d5afd32b14449159532d380ac4250a92b4ece62bba17a0c",
+    "bytes": 11952
+  },
+  "en10-07-04": {
+    "text": "economic",
+    "speechText": "economic",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "75a44381698549d687f1e5d5526787a5403d3ef63a84feac93cf80ab06cb4b29",
+    "sha256": "f6a3cb2fc844b46e9360dd69e9516622327b8d30238ca35cb8f222ef2ee3638d",
+    "bytes": 11232
+  },
+  "en10-07-05": {
+    "text": "economy",
+    "speechText": "economy",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "872fdc1e971b7ae16de9c06783980247ce80301442d2f9c133cbd10bc0fc99ae",
+    "sha256": "1b440148ab396860870fc0c0766a35e6ffcc56b297e5b792e16aed33bbe9a9c3",
+    "bytes": 11232
+  },
+  "en10-07-06": {
+    "text": "enter",
+    "speechText": "enter",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "b483503f3b8478f452331088a525e4f145b3dc8cb9a295267d2591e21d2790e7",
+    "sha256": "2be4b2b9da032a60a0c5f38f173f9d410a84795dd143ae84cbf48c86d1824525",
+    "bytes": 11232
+  },
+  "en10-07-08": {
+    "text": "expert",
+    "speechText": "expert",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "17ec7ab0b47fbf9a3f197da4d683560fdc7c6c12720cef6a6ce0f56a17141d19",
+    "sha256": "babafcc198ab805ab71f48ef370b99b203c8dfe292f3a75d34aedd9c2a998d89",
+    "bytes": 11232
+  },
+  "en10-07-10": {
+    "text": "invest",
+    "speechText": "invest",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "ebde43e304d771e38653bf5050d78a8ba6a32a6feffc8e3beed64ef164e52a64",
+    "sha256": "3e80983243413352c8f9a0675f362ea890b560da5e4d8af0e8c5801a493dcf32",
+    "bytes": 11232
+  },
+  "en10-07-11": {
+    "text": "peacekeeping",
+    "speechText": "peacekeeping",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "724290b2695b6427402a13ac2686b4e77c467f7608f439089873b3794d392d1e",
+    "sha256": "4358b5fdb7711d89256c4128fb10c1dafbefdec1bd516fb9b968330646d2374a",
+    "bytes": 11664
+  },
+  "en10-07-12": {
+    "text": "poverty",
+    "speechText": "poverty",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "fc694563d13978e5d77d22f289f2c65c7fadf13f02c01826dc4f7c52bd307d7c",
+    "sha256": "d9f0821b0c81fb37d43199074c4b4f3dd32a12b98fe6505ba28f13e6a98d216f",
+    "bytes": 11232
+  },
+  "en10-07-14": {
+    "text": "quality",
+    "speechText": "quality",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "c8ee67ca844c1b125468767e9f22c84daf2bb8022de1351aea83e405d66b20db",
+    "sha256": "af6fd5deb617b77c2ca7d72fcc139d9612c9678cde285bd7db0cefcc310e4337",
+    "bytes": 11232
+  },
+  "en10-07-15": {
+    "text": "regional",
+    "speechText": "regional",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "0a2155b4cd5af5a9486b1a4aa0fb9ae720de0a0c58b38ee5c1e457565c8709b2",
+    "sha256": "6985af698beff152d7e15b9b5d5192d5d08d89ba51c0d08d1ca4afeab41cbdf7",
+    "bytes": 11232
+  },
+  "en10-07-16": {
+    "text": "relation",
+    "speechText": "relation",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "86601c691ef813efd2fa4704a1bdeae1714c4b32f8df8593cc5cb7ffe1a75637",
+    "sha256": "42e3833616a3a53bdf63ee47887b09e0c36937c63648d72815cf6273258ae3eb",
+    "bytes": 11232
+  },
+  "en10-07-17": {
+    "text": "respect",
+    "speechText": "respect",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "2fdb946de78094f622767550877302b354ff897f75a1f5780605892999fc7ef3",
+    "sha256": "a2b977c7228271ced1eb11789e8811f1e3030a79a4ee6f6581975a767a454795",
+    "bytes": 11232
+  },
+  "en10-07-19": {
+    "text": "trade",
+    "speechText": "trade",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "fcb0d3dfe411fcef114946a2f279b03440f8a7b9c1135de19eda57b561bb67a3",
+    "sha256": "0bed4eb5c74166d0c9d4512589a7a0aa81321601587621e112205d848c9f964b",
+    "bytes": 11232
+  },
+  "en10-07-18": {
+    "text": "technical",
+    "speechText": "technical",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "7056d3a14292a4251239ca24c89936238406162511cfa2e74028cf750ef5ac10",
+    "sha256": "f66c5633457ce90a07494e1a7ea5d56a298bb83fcbf289de52fdeaac1696b2e3",
+    "bytes": 11232
+  },
+  "en10-08-01": {
+    "text": "blended learning",
+    "speechText": "blended learning",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "bf252a2b2cc49e5dd75e7f8b1f369f8008443dd2f1f8f9ccfd046a90a1322733",
+    "sha256": "0c6d6ef8333737976ed0617a9486fe29b6dd42313cddc6fde5be25efaba7a87c",
+    "bytes": 13104
+  },
+  "en10-07-20": {
+    "text": "vaccinate",
+    "speechText": "vaccinate",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "9baedf27be8cf258b254d679855e92fd1f300a2d16996256d3a80c7e71134eef",
+    "sha256": "ce1c8181213c689e1cbe55dc7900851fafedd495c33527798834f61f5a9b3c42",
+    "bytes": 11520
+  },
+  "en10-08-02": {
+    "text": "communicate",
+    "speechText": "communicate",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "a60afe2d939d1a7ecadd255c118ab76e5d7afe75175719e22539e5bab7315893",
+    "sha256": "896278110d573fe6403c982652ab2a305658225ac7d46c824f8b27dd0b5f36f7",
+    "bytes": 11952
+  },
+  "en10-08-09": {
+    "text": "focus",
+    "speechText": "focus",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "8e98486122cdbdd34afb0378b9cecd801ea2767a50b0817a746f647693f9dd05",
+    "sha256": "8a30894c5179a86ed77751570dc8916ba20780e470ea7e7d3900c36f9c8d0891",
+    "bytes": 11232
+  },
+  "en10-08-10": {
+    "text": "high-speed",
+    "speechText": "high-speed",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "b765ac4b299a7a4b2d9a307a7fc580f6024e313323f7b25498828b12f3f90f18",
+    "sha256": "c4260d5ddda119511e68b6d90c5bf30648e5329230b0d433c9d375e3bdb74e10",
+    "bytes": 11232
+  },
+  "en10-08-08": {
+    "text": "flow chart",
+    "speechText": "flow chart",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "4c221e8f76737a54b11b747a244eee4821deffe825f2298d4628c9db1f4a44c8",
+    "sha256": "4ab6b500f949363f68e86e24afb9ab9d9b1cb7e573d43c51448536f0b225eb0e",
+    "bytes": 11952
+  },
+  "en10-08-11": {
+    "text": "immediately",
+    "speechText": "immediately",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "aeabba1e6f8c5dc1ea368b22b09b00cd0604aa1389238c0ed1296aa4485fe6b2",
+    "sha256": "6b24ed7eec46c3c6e08c5c02a1b5c589fef39d53544e17171315aae55adb6b4a",
+    "bytes": 11376
+  },
+  "en10-08-14": {
+    "text": "real-world",
+    "speechText": "real-world",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "dd3ae8022f9a1468aee09b662598f012c70cd4b5a7a32f7425a83bf66d0ea531",
+    "sha256": "4f9344c509dfbbd17ae96c0933d9171d55b556cb1659b6d740ac5eb96a3e4f23",
+    "bytes": 11232
+  },
+  "en10-08-16": {
+    "text": "strategy",
+    "speechText": "strategy",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "e84461bec7b7c4bf49658c1b4c30601a64f4004ef532f81be45c6aba78e4f4f5",
+    "sha256": "e3fba059a3282843280a730d4401043b02ab117afe92537b66b5a53c57037347",
+    "bytes": 11232
+  },
+  "en10-08-17": {
+    "text": "teamwork",
+    "speechText": "teamwork",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "5ab045ffe4b56f036969d79f63f99546090a9b683522abe9b0d384745dd4a394",
+    "sha256": "64fae14116e79c46038ef648e9e21b3eefface42afea87cb9569f2389ef8180c",
+    "bytes": 11232
+  },
+  "en10-08-18": {
+    "text": "voice recorder",
+    "speechText": "voice recorder",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "00ba6c7c21860953b1ed5cf0cd59cf68602d949df70d8fbd00020671e4639a9c",
+    "sha256": "2170801f9697e4300eeac9fa6b7a8aaa60c5c165f8af75c9382a2423a513abe3",
+    "bytes": 12384
+  },
+  "en10-06-04": {
+    "text": "equality",
+    "speechText": "equality",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "658741b780ce63251290569e87ad068a2eb12a1b684dff75104096b0b6e4f8a3",
+    "sha256": "b8130835614ae5e33895d86b55c96a3781873874f049a0777f952661757efd4b",
+    "bytes": 11232
+  },
+  "en10-09-04": {
+    "text": "consequence",
+    "speechText": "consequence",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "5367f06835a03d9c5300b507f9c7fe325eef48cf75e5dbd8ac82e947dd55d166",
+    "sha256": "1914bb21f4e1cbc6b9fec4f62de01806c4c03705aecf549516c246fab6f9149b",
+    "bytes": 11952
+  },
+  "en10-09-05": {
+    "text": "deforestation",
+    "speechText": "deforestation",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "47330a151640177b7060b45ce3dd5a0423ce99b2033c02e013d305b2aada2859",
+    "sha256": "31faf7b2eb7bcfe6121fa3572b2c8dbd6f1a8f4a7c62fea640fd280359046514",
+    "bytes": 13392
+  },
+  "en10-09-10": {
+    "text": "giant",
+    "speechText": "giant",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "b058c72ab4973a23affac85555af306976b029b5822d4e1b1c80658dccb7b9a8",
+    "sha256": "a5a30480b8ece145d93964b809035e8961379feb402f6022547496d123c39509",
+    "bytes": 11232
+  },
+  "en10-09-09": {
+    "text": "extreme",
+    "speechText": "extreme",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "9e8bc4df5c38d486547e40cb1bb0fe2b92a1d8ac543d682fded331c5f27084d5",
+    "sha256": "c0c15f6ad306d4fc3680259b048303ab767c341db2dfe1db437032c253b4956a",
+    "bytes": 11232
+  },
+  "en10-09-08": {
+    "text": "environmental protection",
+    "speechText": "environmental protection",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "158cace667eebfdcf621f51cc884e4b8071feca62aaab5c56ef076e20b1b6284",
+    "sha256": "fab7d2d270b4451be013fbf5c15dd36d456f26800658aa1a27457b5516c0dc75",
+    "bytes": 16416
+  },
+  "en10-09-11": {
+    "text": "gorilla",
+    "speechText": "gorilla",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "da891961a9347006ecb9f41a8f76be7d2638759483ebc1890ef7238677630da6",
+    "sha256": "7568446016aa5d036ce7a3554697339ff2ae213eee20933624121d0a20b45a53",
+    "bytes": 11232
+  },
+  "en10-09-07": {
+    "text": "endangered",
+    "speechText": "endangered",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "54ae43b7aec1cde09304ba477d6d8c8214c42bce1855b07d8511a8aab57ea2c3",
+    "sha256": "e31251f3de09228d7ad26d7309670ffb8d9d7f72eb93c8f83215d305649ddd6f",
+    "bytes": 11232
+  },
+  "en10-09-13": {
+    "text": "heatwave",
+    "speechText": "heatwave",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "42b35acbb712f37b624ed2d584a5b41908349523ff45e9147163808b4bc2a812",
+    "sha256": "6763714a8e90caeff971fe475381521b18d6b66023271ee28543d2dc19cff593",
+    "bytes": 11232
+  },
+  "en10-09-15": {
+    "text": "panda",
+    "speechText": "panda",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "f1daf3de72aacc2343c7f04925fa56c7fed662707654516b87b4b2bf5c9cad7b",
+    "sha256": "eb2cf2e7d9b49d256824dc812fea8b65b67c66350561e6f56d859bff006dfbcb",
+    "bytes": 11232
+  },
+  "en10-09-14": {
+    "text": "ice melting",
+    "speechText": "ice melting",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "63f60938aeaf98eca1005cb19519c4a5da1d9e74f083e3a1b9772fb1a2ea3b3e",
+    "sha256": "9359f19abc4f9fa6113c313e5b4036e0b04ed32d5f744837452f9a7286ff3b5a",
+    "bytes": 11952
+  },
+  "en10-09-16": {
+    "text": "practical",
+    "speechText": "practical",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "7fec99910b55209bfd5dc9d3f30f8cb387158f40ac782f77fa77ca0f3e831122",
+    "sha256": "4baa12517b558f23129c7fcdc1cf864bf3a23c38e2ec84abe2f378bc4c7bb329",
+    "bytes": 11232
+  },
+  "en10-09-17": {
+    "text": "respiratory",
+    "speechText": "respiratory",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "b3e0b918dbe14dcd5dbedb695ef23f5280b717358b8919584a78264d1c7bfadf",
+    "sha256": "b0a6c7249bf69a5c100fa5b0d5c22feec3d1c4a4446feefbe7992a3e44270642",
+    "bytes": 11664
+  },
+  "en10-09-20": {
+    "text": "wildlife",
+    "speechText": "wildlife",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "9b19e00ccb3d4b5fc755cd3b5cb18f98fa94771187ad07cc89f321c064e8d834",
+    "sha256": "746677360e2ab007680cd11f7ad707ca982571cd385e03cd63b3b872a944f92e",
+    "bytes": 11520
+  },
+  "en10-10-01": {
+    "text": "aware",
+    "speechText": "aware",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "56acfdfe7454643cd5d1cd459779c9f5946e46c13c38053277be75476c48d315",
+    "sha256": "0456983fbfe4c540dd252e07e651e55697135cfe86e07a904af8658b46b726fc",
+    "bytes": 11232
+  },
+  "en10-09-19": {
+    "text": "upset",
+    "speechText": "upset",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "0145c95340b92095c488bf8e410a126984b2c0a6a345b035160b4927e3c16673",
+    "sha256": "12d286b4f01ed29b17afe88c0378f867fcf878f21e5bfc45a143db9339d2a9be",
+    "bytes": 11232
+  },
+  "en10-10-04": {
+    "text": "crowd",
+    "speechText": "crowd",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "0f6df3ec703a023c9a6461256304f6e689785efac5e7e2ceeecf65d0bfb74ebb",
+    "sha256": "eeadb291e236a5e40a03b77a1dbb1c030be994a3a2f2bce7cc4a1f5a3dcef153",
+    "bytes": 11232
+  },
+  "en10-10-06": {
+    "text": "ecotourism",
+    "speechText": "ecotourism",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "c621bfea552f1e65d4aa434a86ef2476d59201e7c7eb3038f40f8250121d48b8",
+    "sha256": "3f7a941b7f1dc252619f80a38c2eb63b9415da11863e0c35ec1badea76fe4bf4",
+    "bytes": 12528
+  },
+  "en10-10-10": {
+    "text": "host",
+    "speechText": "host",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "4f72b510f035a09b4634ccfe2c025163231d03f4dac1845a3aa8c74b90e59f75",
+    "sha256": "75a8a8a907c4e565ca74a0a61234e7dc4f4203f94c5b51044d31032595478da0",
+    "bytes": 11232
+  },
+  "en10-10-09": {
+    "text": "follow",
+    "speechText": "follow",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "c4555e13b604cb540c26e218a1444d718916477911830b1a752d9a1f887f9f0a",
+    "sha256": "eb9eba60222b7d9ee5b6e22d4165c53b9a21aa2f0bb25d50dda91dd2d205b62f",
+    "bytes": 11232
+  },
+  "en10-10-16": {
+    "text": "profit",
+    "speechText": "profit",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "1879ad1c4575cf027b7f9f8346eb4429bca74cd2d3038213a0770c104ae1febb",
+    "sha256": "1940c9f765da03a21e423b891cd5381ccdc1378da2d61dad4b640b1d88ac85a7",
+    "bytes": 11232
+  },
+  "en10-10-15": {
+    "text": "path",
+    "speechText": "path",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "703f6921cb29910bf2895d63e34e2766fa2bea075c361f6265132030f4a03496",
+    "sha256": "2625d985e1c6317c2ca995c3a46387db4700ea87e8903c5846b7fc38b0de6176",
+    "bytes": 11232
+  },
+  "en10-10-14": {
+    "text": "mass",
+    "speechText": "mass",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "675ee640f66c3a0eac259a4f0b7fef9fb71e8a607b75fc631ef41502cd8c146d",
+    "sha256": "a8a913fd804957fd15e8abc378352bfcc4431810594b76c254a5dfdd305ef7e2",
+    "bytes": 11232
+  },
+  "en10-10-19": {
+    "text": "souvenir",
+    "speechText": "souvenir",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "ce38f22d1f98561cae3b27e6016dff3f2c0779ee2bf927b2458a080204dd61f6",
+    "sha256": "dbe1652ec6ed11609242cc519e0d390ddd64a911579c4820e2de55257036bf4b",
+    "bytes": 11232
+  },
+  "en10-10-22": {
+    "text": "waste",
+    "speechText": "waste",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "afa2047154465e3b29407f60280b80df8c435fc4826b42c240f9232deafae8ba",
+    "sha256": "d09451c88982cd8d8e13929c9140a75d2bf6c9e40928f63adad1f62a7efdbeb9",
+    "bytes": 11232
+  },
+  "en10-10-21": {
+    "text": "trail",
+    "speechText": "trail",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "984a82a5b181ba8e1977b10baa33bd786b36855bb36dd36f22d285a2b258dd19",
+    "sha256": "5d2b6f18ab68cec907976c2a3f5595e17c70d3426cdc796a4d3aaa056d4678ef",
+    "bytes": 11232
+  },
+  "en10-10-20": {
+    "text": "stalactite",
+    "speechText": "stalactite",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "939c0a4f12e8d76f2a1a1bb290cec71262908b93050a8e386f521b05e9c8d3c4",
+    "sha256": "7346bf08eaa4bb8a25501999adc90cd7c3e5b3653872cfa568802673a37506b6",
+    "bytes": 12672
+  },
+  "en10-10-18": {
+    "text": "responsible",
+    "speechText": "responsible",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "eae729c6113f383faa04b2c4d464e88f2d9ef4c992a58daa062465065b46f994",
+    "sha256": "6f46c8579fcd79418a7a39808735618a48ed32a9df75726dbfdc3390f3179391",
+    "bytes": 11808
+  },
+  "en11-01-08": {
+    "text": "examine",
+    "speechText": "examine",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "a01d5989e686a200a6ed96a56461246f33ead6b7de1964c318c27f52405890e2",
+    "sha256": "7f445a5e7550143d6c1c88dbca5c2b7889d101b6f7ed863e83f4e11de8fde085",
+    "bytes": 11232
+  },
+  "en11-01-03": {
+    "text": "balanced",
+    "speechText": "balanced",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "0d99e8fb35529e3422767b6273c2c3390eb10928220d38304d9d3e68f7460872",
+    "sha256": "0b1114aac11bbf29d492d7d19a23caf95ded07818f5b212881498cfc328c666f",
+    "bytes": 11232
+  },
+  "en11-01-02": {
+    "text": "bacteria",
+    "speechText": "bacteria",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "a41fbb66b6cfe34899d03fff5c7021c076325ea28c123ebd6f954364690ec679",
+    "sha256": "953d929b79aceffc44579a051bd3326def3c1f5f9cecadafa49347d3fb8e4b03",
+    "bytes": 11664
+  },
+  "en11-01-05": {
+    "text": "diameter",
+    "speechText": "diameter",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "2c697db0d585354fb858c4311a1fe965c277017d202388f207a10660afb58352",
+    "sha256": "857c656775dab8d4becf85b4f1e56cc8cd3068d916ce5d59d9ec2d152f974a4b",
+    "bytes": 11232
+  },
+  "en11-01-01": {
+    "text": "antibiotic",
+    "speechText": "antibiotic",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "e9d3a0b6965d4835bccbf2de53a89cfc0568306a6bffc0dd16a02adf04ac94fa",
+    "sha256": "481f8cb6bbb009ef0d3732c9a177a2edbd2d23e4114c974db4e742be3e6868ec",
+    "bytes": 12816
+  },
+  "en11-01-09": {
+    "text": "fitness",
+    "speechText": "fitness",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "9914039ded8054a92d3db9dc182a6d8371b398329b9bc32ade6c56f97f86db3c",
+    "sha256": "be4e4fcd1add478eda3bd9dbe2c6315742665757b259bdd572366869e627acc9",
+    "bytes": 11232
+  },
+  "en11-01-11": {
+    "text": "germ",
+    "speechText": "germ",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "6c819f7ec43775d4c68ea3bd60ab1600cd5d9d9374b25d71b08a144db47fa083",
+    "sha256": "7bb2fbf565a38826c9a7d9e926558663a21b5586c0dd93360670971bbad280ec",
+    "bytes": 11232
+  },
+  "en11-01-10": {
+    "text": "food poisoning",
+    "speechText": "food poisoning",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "86f3512856c608bb408ffe16bbfe75f73e52a5dfa8a707056dbe57eea3de9555",
+    "sha256": "c7da1c51e8195731208803baa4d9787d0cf4c75b7cc623abfae3131cd4b06535",
+    "bytes": 13104
+  },
+  "en11-01-13": {
+    "text": "illness",
+    "speechText": "illness",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "f7befc0896bc536f723b300d9bd6851ad9a76848ea92920f1abf5e2d9a8e20e0",
+    "sha256": "bd2d0ae8926fd23169f9bbc86a864565518080193ba04830f012e62f3c8f9793",
+    "bytes": 11232
+  },
+  "en11-01-12": {
+    "text": "give up",
+    "speechText": "give up",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "785306a46c94e6b2ca452693e136393060083939a0c836e788b17b7c65767784",
+    "sha256": "85818bca4b82fac6b26842575967a704692f15a993c36444e70afe12527eb227",
+    "bytes": 11232
+  },
+  "en11-01-14": {
+    "text": "infection",
+    "speechText": "infection",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "eede4c235135112086119ccecb9d4536367633c280004020e3ca1641b766dbd8",
+    "sha256": "3b178b3ed96c4c923d3230c0e06e290bb621dde954cc44736a34071e02995569",
+    "bytes": 11232
+  },
+  "en11-01-18": {
+    "text": "nutrient",
+    "speechText": "nutrient",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "9541bfc750aba6ff8a264fdddd240710c911d779dd806555544489342bf48d6d",
+    "sha256": "f67403aff66644f3a40dfae0e5cd16a69bf549f99c1836182864e95bff0dc018",
+    "bytes": 11376
+  },
+  "en11-01-16": {
+    "text": "life expectancy",
+    "speechText": "life expectancy",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "e2ed7f11f499d9e6d5c4c85cf47507c2d8fa73b3781da08f3190e988b538f8c3",
+    "sha256": "904bcadd754fc34be00e25e2618e9ae26a4fabced5beb4dd82819910835faf0a",
+    "bytes": 14256
+  },
+  "en11-01-19": {
+    "text": "organism",
+    "speechText": "organism",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "fe948d89b44f6a436c95f57835bf8fc0142c1311e5dbed6f7137abbece5d3fca",
+    "sha256": "dbfae1cf32cc770d9c22a1e56a097dce5b9d0ae1e158ef7f98d3fbb312ce9e82",
+    "bytes": 11232
+  },
+  "en11-01-20": {
+    "text": "press-up",
+    "speechText": "press-up",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "f318875364bd7fc20ba25072f1568ee7ae64065471bca0610cd3b42a1fa66a04",
+    "sha256": "7a91f07da5e81aa568bc2409499550004fcdc68981e843b4c4336a0df831fa2a",
+    "bytes": 11232
+  },
+  "en11-01-21": {
+    "text": "properly",
+    "speechText": "properly",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "8a489ab0b9db5bf486c3ee627d2b064dc288178159a1f9bdee41e90436f01bfa",
+    "sha256": "d6c25d92da30898d84096f3f61b38d9aedd7e9becf77a4b4c87b42e3a0fd4783",
+    "bytes": 11232
+  },
+  "en11-01-24": {
+    "text": "spread",
+    "speechText": "spread",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "0a64ca27710f6e884b036d4eeeb90ff79cf756ea22bdd1e68848f0b7e4b9d788",
+    "sha256": "b6c411d2b79be01e81265b2eddf625489f169a7f23a86a95f46341e08e8055b1",
+    "bytes": 11232
+  },
+  "en11-01-23": {
+    "text": "regular",
+    "speechText": "regular",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "41410803b11d78a833f8416dd7b666a3c114164179e9365bfffd57892668ff82",
+    "sha256": "8df6eca73799705796f135f083b96d2cc7bfd1139ec7c41dc95b9a179ac4b1e4",
+    "bytes": 11232
+  },
+  "en11-01-26": {
+    "text": "strength",
+    "speechText": "strength",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "f578f17f2f684e2959803fc0d585879e510ac0c5c18de7e76500c335c13cf18b",
+    "sha256": "3720bd82b1210ffdf09edef9a987e2371b33006695e9c38d22a3d11e4b0adaca",
+    "bytes": 11232
+  },
+  "en11-01-25": {
+    "text": "star jump",
+    "speechText": "star jump",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "d78f47f64713dcee834818189d877106d83f2f0ac815a890d5c6fa26812a2311",
+    "sha256": "a86cce1e6a5ec6fa18769195195a58ffa472a8de3212baf8325e306d6d1d1ad0",
+    "bytes": 11952
+  },
+  "en11-01-28": {
+    "text": "treatment",
+    "speechText": "treatment",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "abfcbaf535597ed7b4adde7b8f4a7a83a38a176cb75898b521ee39b7f4620d44",
+    "sha256": "dde93f401d6dc79d7d80d6e8b0941a343b57c1f15af64a8a3cbbde2221fce84f",
+    "bytes": 11232
+  },
+  "en11-01-29": {
+    "text": "tuberculosis",
+    "speechText": "tuberculosis",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "1956f140a4acc4f4ce49b7888d6760b80f967d6bf8dc03e3a37b002d11cb4a28",
+    "sha256": "8647cb0e792e2c32275ee8a93f27cd5c7e46684ddec6a5c809472a2e5ca538ce",
+    "bytes": 14112
+  },
+  "en11-02-01": {
+    "text": "adapt",
+    "speechText": "adapt",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "c0d471b8082f40769d43d713cc7a96fb4be1fb1eff02695c94c655c82689f6b4",
+    "sha256": "e8516602a826101028475d590d61beda7644352e1ac2e0042fdde3dcce769cda",
+    "bytes": 11232
+  },
+  "en11-02-03": {
+    "text": "characteristic",
+    "speechText": "characteristic",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "56bdf8e63a79a338ef2473f5d4e6dcf23ae790e41dc682670185a880e38ca991",
+    "sha256": "a9b729bdad8cfc661fd6f4b4b167f21f7a927a65eda31c1a7010c189f4cb787d",
+    "bytes": 13248
+  },
+  "en11-01-27": {
+    "text": "suffer",
+    "speechText": "suffer",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "54f3f2b8152689bcd14b075f0128df0b702bda9c291704a9b803aecd93c282eb",
+    "sha256": "320b422b67dfb47d5c19fd2210cc888f21befb27da055e2815d225868c190aec",
+    "bytes": 11232
+  },
+  "en11-02-02": {
+    "text": "argument",
+    "speechText": "argument",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "b3b372ace8745a228f9007a28e66896898e5518d7c60b3a34fc98ee076394e3e",
+    "sha256": "22769e9bbe67a1879e714ed71cf225e91cc3fc8d4cf85155fc0b9b50e4b44001",
+    "bytes": 11232
+  },
+  "en11-02-04": {
+    "text": "conflict",
+    "speechText": "conflict",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "7f79b1668e97542558a3f4110b96a455995180f663a281c07110c45805e226bd",
+    "sha256": "6b9511484c36c1c0ff0c9393d5fa9af8e62a20228fb0e587d7dc45374f7066b7",
+    "bytes": 11232
+  },
+  "en11-02-05": {
+    "text": "curious",
+    "speechText": "curious",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "6cdc9fb9b3ddd2a2be8ccd2e6368231f87edd7872294fe5e5f770378734c62ba",
+    "sha256": "73fe79515ef970b8ee3832a782734275b3599aa5c460281092ebb984c95c0ad5",
+    "bytes": 11376
+  },
+  "en11-02-09": {
+    "text": "freedom",
+    "speechText": "freedom",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "038d1442e65ca5b1f27aafe0ba312e5d54d1e5af538fd9dbdd82ba50c3dc8acd",
+    "sha256": "005d9c982fe0c23c2853ab3bd6911415aacf6bbbfd19fbc6829feb284b4df336",
+    "bytes": 11232
+  },
+  "en11-02-06": {
+    "text": "digital native",
+    "speechText": "digital native",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "92d15ca08077b527612fa97b307ea4c189846662371843433695b3f24a13433c",
+    "sha256": "9f349da1296ca2146784670d625dd7184ceb8aa64c5015e8d13b6f22d6776938",
+    "bytes": 13536
+  },
+  "en11-02-10": {
+    "text": "generation gap",
+    "speechText": "generation gap",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "52446effdecfa1b2d83ea78cef4471509d5586de9a038222d0c385bc523b708d",
+    "sha256": "e3b38ce8b62aba69d3b2527ff7788f5ff4634a006645e1f63f49b1a01046f5fa",
+    "bytes": 13392
+  },
+  "en11-02-11": {
+    "text": "hire",
+    "speechText": "hire",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "5e41890f9add5cbb6bcde14db66f555584cf6cf54b534974f956d64b7615a262",
+    "sha256": "fdcc2ae3e50b5173184ce4e8892ee748179753ddd401cce514199f2cb8b4a0a4",
+    "bytes": 11232
+  },
+  "en11-02-08": {
+    "text": "extended family",
+    "speechText": "extended family",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "5bec09654b116aeee1eba2164e7316cdc5615f1083b34077928176372c2d5b80",
+    "sha256": "3a148d94a88157876a44d488c8b84c5c65305031e826226d63ff50638753cafd",
+    "bytes": 14256
+  },
+  "en11-02-12": {
+    "text": "honesty",
+    "speechText": "honesty",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "5b7425618bbe8b04ecda92d26fc726fe5dc9b703f42a54c13e9a95c419d2fdd0",
+    "sha256": "20f7653cd9e6e453e0f09b1071a4a78f010678a6ce9fac1b7130bd984095114f",
+    "bytes": 11232
+  },
+  "en11-02-14": {
+    "text": "influence",
+    "speechText": "influence",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "06f3cb0752fb26a1e00d47f013e180c400cd7c6c7b3ba6faadea5e8ffee7c0e6",
+    "sha256": "cab6a7a10b9a591429bcd1ad77027dae6d0116e047809fb3662a591b9480b866",
+    "bytes": 11232
+  },
+  "en11-02-15": {
+    "text": "limit",
+    "speechText": "limit",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "4c43ed1387cf7fe6727f7912deddca93502d5264e9e8eede38a2c6b65093691d",
+    "sha256": "c9622fb98bcce230c62fbe061ede7970a041d0bfb20afa9b29adf48c11642d3c",
+    "bytes": 11232
+  },
+  "en11-02-13": {
+    "text": "individualism",
+    "speechText": "individualism",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "77ae35319dfb864c02fb94bf33d3547f11968de459dba55cc9236a4cee884e92",
+    "sha256": "c67741ff6826d578fd3f28406aa4f60848446ae41a108c46819065aa3d37bce9",
+    "bytes": 13104
+  },
+  "en11-02-16": {
+    "text": "nuclear family",
+    "speechText": "nuclear family",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "383c03ffa9c12beedafcbe17bbfecf44569a8d87f895ba31cc27c59a580be277",
+    "sha256": "c0aba5d1e6a56d8b175b722060dc1475b0619feb8f5fc91d66b3c398b65300b3",
+    "bytes": 13536
+  },
+  "en11-02-17": {
+    "text": "screen time",
+    "speechText": "screen time",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "af1d3012fe4eb8a62a5620623db675d89d8db5ec473edb01e3048c846ad9525d",
+    "sha256": "1a88d8de3a87dc8f6911c922f9d57e4eb585a79d1285fa15fbd36863732d1e82",
+    "bytes": 12384
+  },
+  "en11-02-18": {
+    "text": "social media",
+    "speechText": "social media",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "51cffc9c5ebd1e00e3eb9a6478c42e54637723cba8c9f0033dd3cd5be12357de",
+    "sha256": "37eb7598eca811314c0824345d1627685f13cc6453a3e693f2e63f1d47c5e4fd",
+    "bytes": 13248
+  },
+  "en11-02-20": {
+    "text": "view",
+    "speechText": "view",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "c6032bd2d457f209a387c7ed7dc30c92b366b76ab32bbdb2b751bafb6bdd2949",
+    "sha256": "a5a48a1004d73532b44544aed0a53d54fa7edfc332dce842c26cf2e7ce765537",
+    "bytes": 11232
+  },
+  "en11-02-19": {
+    "text": "value",
+    "speechText": "value",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "a7376493a20797c05089655a71b88148bc2e89aa283231f5fb9528c70c44ad3d",
+    "sha256": "5a1f1366de3172b5a0be3aad5d0d8b68ffdc33a3fc621101c5d4c9ef9038e786",
+    "bytes": 11232
+  },
+  "en11-03-01": {
+    "text": "article",
+    "speechText": "article",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "d4dcf751ab0b3d9cc3cf0861884ad5a0eddf92415b31074c346fe8b89d66a946",
+    "sha256": "3d3b109303927bac9ee3058c9f94fe074f68efcf64f6e606d8290142470a0eac",
+    "bytes": 11232
+  },
+  "en11-03-05": {
+    "text": "efficiently",
+    "speechText": "efficiently",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "f4c2b343ca8c4c816828e228d7eff47ca98b66f5a1420f0fda6cff385e80cb56",
+    "sha256": "db74aff5d7f5375e637a56d4575dc745ebf89424b6ee413bc0e3640c3460871f",
+    "bytes": 11520
+  },
+  "en11-03-03": {
+    "text": "city dweller",
+    "speechText": "city dweller",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "7e8ff11e5a782c64bf68ee10c072996f5bb2512054c2c91d87f4228b9fbbf0ad",
+    "sha256": "152a490c181ea7c42d046107ecd75456c4dfee7905dd02fbd757b6a2242b337a",
+    "bytes": 12240
+  },
+  "en11-03-02": {
+    "text": "card reader",
+    "speechText": "card reader",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "5a75008795c7754abd17981d10757e45467b1db7ff2e8abbe0dc13deccbc0514",
+    "sha256": "7e793288faf6f0753bd5289647705f77eb52caaad85f32906f748bfeb77d5969",
+    "bytes": 11664
+  },
+  "en11-03-06": {
+    "text": "high-rise",
+    "speechText": "high-rise",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "bab8a4c2509842332cdbbc86d16a44e6c6be331910e5147cefb89f30c2f49e81",
+    "sha256": "e5d63d8532a8d531750b8658c85ca98a389361f9ddde25875ff0b9d019b8d4c7",
+    "bytes": 11232
+  },
+  "en11-03-04": {
+    "text": "cycle path",
+    "speechText": "cycle path",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "d101ea575101d40a7b587f3cf1d814e026f1c9c63b8b9e6276e9931267b3fb5d",
+    "sha256": "7bef2556c2b77ae20177a247ca6cf01938d460df97d49a7da2e42e8c7c94fd29",
+    "bytes": 13104
+  },
+  "en11-03-07": {
+    "text": "infrastructure",
+    "speechText": "infrastructure",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "5249700ab084ecc37242cd03acdf8c0d278fa49a7d0c385a8d68de60338bea4b",
+    "sha256": "4c7ebd49a3fcd18ad880da87f27770d2b52fafd925f01edfc57060967db22cca",
+    "bytes": 12384
+  },
+  "en11-03-11": {
+    "text": "operate",
+    "speechText": "operate",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "ccfed9993194f1899337330df652e7df036bd12847ee431bfdb096a99e381f14",
+    "sha256": "e136c2d26a0b76442f606e5fc16b0543cbd56921a39ce3c1913c18928e961c12",
+    "bytes": 11232
+  },
+  "en11-03-14": {
+    "text": "roof garden",
+    "speechText": "roof garden",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "afbeaec06251d3a1f379b3742c176f5817cd17855eb1b57380084c0311efc241",
+    "sha256": "028e83782dc84664571e7e9f6f7b08b7d742797b40e7090b5d22d1781654bbeb",
+    "bytes": 12240
+  },
+  "en11-03-10": {
+    "text": "neighbourhood",
+    "speechText": "neighbourhood",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "15cd6c14003e6f97aa08797e556403d086620c42d2d0e69bd246dbb421ca5869",
+    "sha256": "f9dae6e760b93c8b60795d34f03b64b6ad56e40d5d2d487ebd2b7ecbeb82e984",
+    "bytes": 11232
+  },
+  "en11-03-15": {
+    "text": "sense of community",
+    "speechText": "sense of community",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "fe696e3f28f47251ad0938c03f2b815bb87798f1785115ca383a63bf99793a94",
+    "sha256": "cfa8fc88a06ac45381ab84dace5c229100d85364f65dac529248dd6dbdad04ae",
+    "bytes": 13968
+  },
+  "en11-03-16": {
+    "text": "sensor",
+    "speechText": "sensor",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "ed1df7278bcf02660bceccf1232a8bd71f0d019c63b9072cc61ae8481e097bdd",
+    "sha256": "71f100f73e0f14819b4a532f7ced86d1466ddad7ba87402c99dd6d7895bb0fde",
+    "bytes": 11232
+  },
+  "en11-03-18": {
+    "text": "smart city",
+    "speechText": "smart city",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "c8c3402a27bf00e27b2740c8d7d44f09cd47f19fb043df473ebb5fe21aab2279",
+    "sha256": "1136d585128ac073d18fef3701c95622011541a49fd50d2a56c7ad6334367502",
+    "bytes": 11952
+  },
+  "en11-04-02": {
+    "text": "celebration",
+    "speechText": "celebration",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "cb77a847e4cbcefe8f743f1ffd2da3bd1f67f070ad75a8f31f7541c87f25ec32",
+    "sha256": "a6f7ebf57bbe250eb6a8ef0183094ff9ecbb768fa74d55a44faa098a97b2f74c",
+    "bytes": 12240
+  },
+  "en11-03-17": {
+    "text": "skyscraper",
+    "speechText": "skyscraper",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "77ac12bfb240f8df7e1c2b6882a529fc44b6c943794956ea42564aa560527bfc",
+    "sha256": "63262e607a2e8790f5ab7720cfb9822a543dfc7edb113ef7381e26b3a603a78a",
+    "bytes": 12672
+  },
+  "en11-04-01": {
+    "text": "apply (for)",
+    "speechText": "apply for",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "72cc3479e7eacc3e2cf44266ccb808a631fe47ec20de09d0ba18fc15d0bc3e1c",
+    "sha256": "c4a6e12a857b160fa6e84ab63e40a1284e389a9e573365397821b86ddc8f8030",
+    "bytes": 11664
+  },
+  "en11-03-20": {
+    "text": "urban centre",
+    "speechText": "urban centre",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "8d2aecf87cc490e3e74f37102323e24d479647db002ca38a437160be8c96a18f",
+    "sha256": "23f4353382be3b525400c13e55276222425e5ab3ef44e0c5fad7db15f6bc7ebe",
+    "bytes": 12384
+  },
+  "en11-04-04": {
+    "text": "compliment",
+    "speechText": "compliment",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "ef6417f1bbf8217782a0f597ddf3bc77dfdbbc7d93da0c7497f29cbb76729878",
+    "sha256": "fc47b19facb2ce9cc6039fcbdfb590bfe3136efb79ae9532dbe7cb1e175688d9",
+    "bytes": 11232
+  },
+  "en11-04-05": {
+    "text": "contribution",
+    "speechText": "contribution",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "6badb6e9766d41ecececb4cfcff3ffc5e2b4c22a1a9f4f580725f13c0e30f2ba",
+    "sha256": "e1189dd9e556a81f0fcd4364284bfe47b29225588a66e46b90cc255b1392aa5d",
+    "bytes": 11952
+  },
+  "en11-04-07": {
+    "text": "current",
+    "speechText": "current",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "89d837c3e5ac108737cb10055fed5abea534675d50496c18b809f6a9d770fa97",
+    "sha256": "8d21fc640bfb70dd344cad9b7edbfc3759bc3db37b0cf7d7bd14c314d2b22c53",
+    "bytes": 11232
+  },
+  "en11-04-08": {
+    "text": "development",
+    "speechText": "development",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "5bc2f4ee0ac8667169548baed28441f8ee212fc8bb0fbc3876093b4d31e428dc",
+    "sha256": "005272930134059d490aaff4920ed68668fe1039bcb51e50bcee738b9d68f4c9",
+    "bytes": 11664
+  },
+  "en11-04-10": {
+    "text": "honour",
+    "speechText": "honour",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "61b7cdf1c844943c6ea85f128a23d6bc40a9464f7d5a9b874f6a4c50fbe3d0c3",
+    "sha256": "4b1b290ca689f21c04fdaf2ddce132e54e3b489554869fdb33927431ce18e61f",
+    "bytes": 11232
+  },
+  "en11-04-11": {
+    "text": "issue",
+    "speechText": "issue",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "0f9dcdef6cb4b4aa91b1d4fb848c3872d512040908b34a6d0fc0a76f91eff37a",
+    "sha256": "8945631cd3bc2b1b5fee1d53723d3dbfdd8c191b22e1c55296d58b51b6d5c96e",
+    "bytes": 11232
+  },
+  "en11-04-09": {
+    "text": "eye-opening",
+    "speechText": "eye-opening",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "4c522ab6691bc0921203348c847aa3c4d23cde13719c3e887c7f534084666ca2",
+    "sha256": "3c7d941cf6a9a640f1d2a0d1615c0aff011f017f2bca6ec7ab788a948f8ec0a5",
+    "bytes": 11232
+  },
+  "en11-04-06": {
+    "text": "cultural exchange",
+    "speechText": "cultural exchange",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "54e8a133ba6092d30cf6bd9d4dda2d03e1590565453251272ab6b429bf4e52e0",
+    "sha256": "465f6f15b70ed7c1066145a2dd3b029040ec23ca0424c8eaf58d35601c3eed80",
+    "bytes": 14400
+  },
+  "en11-04-12": {
+    "text": "leadership skills",
+    "speechText": "leadership skills",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "a8a34f8c1f56f6a8c205da3f70e77bc7159e29f872b5929ba18698527193a304",
+    "sha256": "c8f5a386855b2936dd4f5e6d6a4f5567a12cce33df35c24a9432680a1f480229",
+    "bytes": 13968
+  },
+  "en11-04-13": {
+    "text": "live-stream",
+    "speechText": "live-stream",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "d1cb56b8c4340ecda825836cfd52ea70cc1dde067da5f912daa0e5c82257c350",
+    "sha256": "aa34f94e86e9cba8061104cfeb88ebe8b40992676121e84568b11efb2c196de7",
+    "bytes": 11376
+  },
+  "en11-04-14": {
+    "text": "politics",
+    "speechText": "politics",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "f35f784170c11d454aeb029296c445f2aa43a89b38db671d1134414edd022336",
+    "sha256": "9a760253eba6f2361364a6c8771cf5a90ff90c7c9bf6c440a8b0183027a84291",
+    "bytes": 11664
+  },
+  "en11-04-18": {
+    "text": "qualify",
+    "speechText": "qualify",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "d5957381f445c480feb1c1d5e54a9c997a0df31512d871e5c71909e47f1aad55",
+    "sha256": "5b37242e7eb5530d6a76986f5df06bb1035848a3bdd9ba31445b8beb06188591",
+    "bytes": 11232
+  },
+  "en11-04-16": {
+    "text": "proposal",
+    "speechText": "proposal",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "68232c3ad50aa1afe09d4269d7c87617e08c22ba52b3233c5fa269a44f0c0ca8",
+    "sha256": "7853a487be2d80fee27a01a3e6fe37cabd81aceae30e04034943c81c80f34da5",
+    "bytes": 11232
+  },
+  "en11-04-19": {
+    "text": "region",
+    "speechText": "region",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "1bf6c2602101299f9c17684a831f7f909f5e83a233e6d04cbac84b698336a4dc",
+    "sha256": "6e14ca687567c2987243ede4d017f974ce2e579f77c81cacaea4aacd89f07b54",
+    "bytes": 11232
+  },
+  "en11-04-20": {
+    "text": "relation",
+    "speechText": "relation",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "86601c691ef813efd2fa4704a1bdeae1714c4b32f8df8593cc5cb7ffe1a75637",
+    "sha256": "077d514e79a9c68f89b896e27e37880d07e82635a629b7b3c29f47c2b1b706d5",
+    "bytes": 11232
+  },
+  "en11-04-23": {
+    "text": "strengthen",
+    "speechText": "strengthen",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "2b9352e4fda0e2a4a577f873b5bc3a817bb51d157087abb536a24180cb674eae",
+    "sha256": "afa6592073c837c17877bc6f46d6db5b88347507b67ffbd61347b024c38be815",
+    "bytes": 11520
+  },
+  "en11-04-21": {
+    "text": "represent",
+    "speechText": "represent",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "0ba9fbe234d5fe4d333628774654c3bec5a63aef7fef742323a78006557a0b22",
+    "sha256": "58393a50d4777df3ae69b6e451decc2afc814e998284d0f79dc127a6c957bb9b",
+    "bytes": 11664
+  },
+  "en11-04-25": {
+    "text": "take part (in)",
+    "speechText": "take part in",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "1152f3b5e93353c8be6b9136cb2de5479f4479099689e38f8d1b1fc239743b49",
+    "sha256": "e2a58878ff03603ae8ef291669b5da67036d45e38f12ad664891568679e59447",
+    "bytes": 11952
+  },
+  "en11-04-27": {
+    "text": "youth",
+    "speechText": "youth",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "c17640ae57a5a72912db9fb68a1c63effb094853c15dffcedd0c993de4143480",
+    "sha256": "09646e869b998dfc95ceb6f77039492096d84e1cbdff134ee74ed5e6c339baa6",
+    "bytes": 11232
+  },
+  "en11-05-01": {
+    "text": "atmosphere",
+    "speechText": "atmosphere",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "5e2e57e8c08736eb12c29a066eaa7f370cfc9e446377d60389eb909f9afdbb43",
+    "sha256": "84723645c7fa6e80081a5fba7fc57ca58827af821592799fe65fe90aa730d781",
+    "bytes": 11232
+  },
+  "en11-04-22": {
+    "text": "representative",
+    "speechText": "representative",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "16540fa23508dc14c8d567327d50263c6284ff377051ecbff246ebd2da63254d",
+    "sha256": "b8c71d06d49b66774d41e42482fadc200948866df6def0a86ee0776f458033dd",
+    "bytes": 13104
+  },
+  "en11-05-04": {
+    "text": "coal",
+    "speechText": "coal",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "b4fb31e8f264e5823073f2645bc87cb756e7f6b241874e864157dcc2c41ebe30",
+    "sha256": "255a320f691abcd0551e296494f3bc969b24089ab857f139498a1d0b82e868c5",
+    "bytes": 11232
+  },
+  "en11-05-05": {
+    "text": "consequence",
+    "speechText": "consequence",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "5367f06835a03d9c5300b507f9c7fe325eef48cf75e5dbd8ac82e947dd55d166",
+    "sha256": "6879fc23b5a714807cba0a39c9f1b4801bc46f51043bf702ca6fe39968845bb0",
+    "bytes": 11952
+  },
+  "en11-05-07": {
+    "text": "deforestation",
+    "speechText": "deforestation",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "47330a151640177b7060b45ce3dd5a0423ce99b2033c02e013d305b2aada2859",
+    "sha256": "cc0b38177f17c2beddc22eb5c269c3290c9b3255d1354637e7e8cdc8ad223b78",
+    "bytes": 13392
+  },
+  "en11-05-06": {
+    "text": "cut down",
+    "speechText": "cut down",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "f1c556dbb9b665ea87880a60d0e39157967d2dcc647d6369989bbe55466a75c5",
+    "sha256": "f1965c794d2223795d15eb3eae990b56e6c596000364e5e1b24deee3d2b773f0",
+    "bytes": 11232
+  },
+  "en11-05-11": {
+    "text": "farmland",
+    "speechText": "farmland",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "1e33ddac5c3c188a879ea134813201451418616f6f95c98d4b064b10a5b8ad95",
+    "sha256": "e564fdf4225ee0ee2dcd13731a2a81aaafc5803240d3ad138b3744c85159a641",
+    "bytes": 11232
+  },
+  "en11-05-10": {
+    "text": "farming",
+    "speechText": "farming",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "31630dc45dd524ce974a4fbfaa56d81dcda67486bc582d36e09e60268eea0463",
+    "sha256": "f50152d842769b68002d4255753a2f5f905fab4f4632ffe8ed142956da9ef9d9",
+    "bytes": 11232
+  },
+  "en11-05-08": {
+    "text": "emission",
+    "speechText": "emission",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "634f498e9a821d38e8303a2746719a8b987103f6fbf0e98750ae74c08d6aa7ee",
+    "sha256": "0ab784203097d9e6dbe6ba87ff54003e9f5a903372d2fd9cf65989aa9d334873",
+    "bytes": 11232
+  },
+  "en11-05-12": {
+    "text": "fossil fuel",
+    "speechText": "fossil fuel",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "f390ca2ff40bae9390aa910bae5bcc34e7edfe812c807e9a1e88716fd1ad3ee0",
+    "sha256": "42f82294f970030b00cf8d20299c8c978cb4bc0ffaa6c7381ba7c8c43d4b575a",
+    "bytes": 12528
+  },
+  "en11-05-14": {
+    "text": "heat-trapping",
+    "speechText": "heat-trapping",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "c94d84c127b74b7588fed95dc0b5c95798197b0c795b1e8197b001d6532aa971",
+    "sha256": "aa785528f6596fe15a1f1d2f3b5a59457a3805bd429003a267d0220fed4099ba",
+    "bytes": 11808
+  },
+  "en11-05-18": {
+    "text": "methane",
+    "speechText": "methane",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "49c4331fbb5f097a617ceeeef623311e36f7320b3a4bab7173434d57495ca715",
+    "sha256": "7bacb7b83b22d1073ce1c0b7dfa1a5ca21ddf03820a382973901bc4f3108c901",
+    "bytes": 11232
+  },
+  "en11-05-15": {
+    "text": "human activity",
+    "speechText": "human activity",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "a0bc7be13cd291045849065751e9ebb2b732eee5e5c3b056135ad9d690c07c29",
+    "sha256": "04485f92cd8c65b62576af2faf65f221b4e63c38ad32a02bf2f25c18bbbf098f",
+    "bytes": 13680
+  },
+  "en11-05-19": {
+    "text": "pollutant",
+    "speechText": "pollutant",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "88323d7c1053f896c90dc4a9a464c24379e9b8723eeeb8f7839fca8b3150992a",
+    "sha256": "4bc84707d2ff203f189d7a9423f9f346de369fa06aa76117ac2287a9e68f85ea",
+    "bytes": 11232
+  },
+  "en11-05-13": {
+    "text": "global warming",
+    "speechText": "global warming",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "43062dbd47fca4873b7e82122427f5c4f7906c8afa24bf638cedc8b1dd6405a7",
+    "sha256": "18c17540c5f60dc34533391f2ea910d5a8de71fba8c007bf5e0114e90755996d",
+    "bytes": 13104
+  },
+  "en11-05-22": {
+    "text": "sea level",
+    "speechText": "sea level",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "18c819feb192ef67794aeb107dcfdc53dd88b049ca3061cbc3c34ba08392c056",
+    "sha256": "b97295dcb701b0850d2dcefe6a8e48bda98a9f3f757876d617c217ea78d850fd",
+    "bytes": 11520
+  },
+  "en11-05-25": {
+    "text": "temperature",
+    "speechText": "temperature",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "7dcf260e908ec10943c89cf05d41530f532a5a1d32c4200ffe6c0b3f65ccafd2",
+    "sha256": "6177feec9394abe02aab1feddbfc5efcdb32e5b040512a201e2f1f0a2e3bd315",
+    "bytes": 11232
+  },
+  "en11-05-26": {
+    "text": "waste",
+    "speechText": "waste",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "afa2047154465e3b29407f60280b80df8c435fc4826b42c240f9232deafae8ba",
+    "sha256": "2aa923c4a32d73af6f4c5df6c286fb4a9035d5eeb079c3cc90cfa3b7120e1983",
+    "bytes": 11232
+  },
+  "en11-06-03": {
+    "text": "citadel",
+    "speechText": "citadel",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "133144f0fc4afd009a5526720a6961a265d8943ac42bea4de381831c68bd18f7",
+    "sha256": "e8beb039a5fa60e3acbb0fd31694c88067644a8ee99934ed648932bd1ad76029",
+    "bytes": 11232
+  },
+  "en11-05-24": {
+    "text": "soot",
+    "speechText": "soot",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "143c6352f8af042daf1b0ce2846d03a3c247c880395a2a55b2067bccce22e26b",
+    "sha256": "95508a6b03fa7e4661ff140438ff677f509c73469422dda003bc59b06c8595ef",
+    "bytes": 11232
+  },
+  "en11-06-06": {
+    "text": "festive",
+    "speechText": "festive",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "7de89068ab5deacc4c4edbb1f04f2d11a46450053652b5538a19e0639544385f",
+    "sha256": "dedd9d98eb52b289b596b2b3353c827ea79879d7f8f28b4554cb189b7a61ad51",
+    "bytes": 11232
+  },
+  "en11-06-05": {
+    "text": "crowdfunding",
+    "speechText": "crowdfunding",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "66761eca7f290145aa02c1d9c82af23222b42898189baed2cd5ca2d570872642",
+    "sha256": "fc3d4e5be146b8d8c17a816eb21db1dfa093e7c2bde0d7d82d723ae0c40246cd",
+    "bytes": 12528
+  },
+  "en11-06-09": {
+    "text": "heritage",
+    "speechText": "heritage",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "ea294292c043b5c5321b4f18180f53bbe4f2bd1a5090ebd61aa09079ff57db0e",
+    "sha256": "de7e1a2603ee9c23c07b1010028af33b6447dcb938eb359f18cd7f27c918cac1",
+    "bytes": 11232
+  },
+  "en11-06-12": {
+    "text": "imperial",
+    "speechText": "imperial",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "6f0e98a699d4336bad519db7301efcbd597d500fd38503cb8fedb00748c14a6e",
+    "sha256": "3e8a9b81271ff923856b5f70383b06523a42deba4f888457c2d29a21894ea42b",
+    "bytes": 11232
+  },
+  "en11-06-11": {
+    "text": "historical",
+    "speechText": "historical",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "5b48ffeb6bbc3c4a69bf065a97695d8056c103b562d5cbdcdc2ac4d74fbcf4ba",
+    "sha256": "61e267a5739046944297c2ec43f99f3afe41d3dda0401aa63f2352671c0455ee",
+    "bytes": 11952
+  },
+  "en11-06-14": {
+    "text": "limestone",
+    "speechText": "limestone",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "fbd0dd85a665c21c420bb21788703b0ceb743fb589fa66b20fbe2dadf2e3d152",
+    "sha256": "957f71c175258095f2346665a921f6d38afae99cabea35bb77d5c9cbe2262977",
+    "bytes": 11664
+  },
+  "en11-06-18": {
+    "text": "restore",
+    "speechText": "restore",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "c14c54692f37523f4a6f957152b637f23e3cf68104bd0655413382d12361c6a0",
+    "sha256": "355ff292ba620097a50cd069fbf25df839fc81b48d5acc8e813b012e845aad51",
+    "bytes": 11232
+  },
+  "en11-06-16": {
+    "text": "performing arts",
+    "speechText": "performing arts",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "0a96e34f526b84c5ff74a0d3c6dbc1de4ca4035892d90fc7041e66c007b9b0dd",
+    "sha256": "5fabd27ed966fec8157515e856f17f693e3fa33b1d467de697b3deacd16429a1",
+    "bytes": 13392
+  },
+  "en11-06-19": {
+    "text": "state",
+    "speechText": "state",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "adca2317c656b7c9edc0eb48e692cdf633e70b8c29d007c732c3031bac1a77d2",
+    "sha256": "31086a1eb0d302746cf4b1b2e5cc021145201117b883dc462c1af4a405ca0292",
+    "bytes": 11232
+  },
+  "en11-06-22": {
+    "text": "valley",
+    "speechText": "valley",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "a30832a5511824638003fda3cfbc302494a27cc9175dcf3cde704ab64200873e",
+    "sha256": "4544409aa7925423d0045f0fef4ad9a2af8727cbe4729d71d82ae2405b6688cf",
+    "bytes": 11232
+  },
+  "en11-06-21": {
+    "text": "trending",
+    "speechText": "trending",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "8b94a67218c382468b4ae0dfe1e28556022f47d9de27e8830635153cad26967a",
+    "sha256": "beaca17f8c01d91d63c8efbb64b1b259c9f6c88e52d91b0195317826b189f8d3",
+    "bytes": 11232
+  },
+  "en11-07-01": {
+    "text": "academic",
+    "speechText": "academic",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "cfa38c1183044aba549c446ba36ccd38f581f21dbae1994fcccfa7f44d4e90d0",
+    "sha256": "774f510de2c7f439656b69e91c07d98d5dc4d89fa83ba1c76416372d37d855b3",
+    "bytes": 11520
+  },
+  "en11-07-02": {
+    "text": "apprenticeship",
+    "speechText": "apprenticeship",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "0df4f9ae56d40eb48ad38ade39984c7dd450493da557e689d149a9b782c2e747",
+    "sha256": "dcf4fe6c78bdad62637d6a63e74a146b27ac7c262fdec8b77ced42c7948de31d",
+    "bytes": 11808
+  },
+  "en11-07-03": {
+    "text": "bachelor's degree",
+    "speechText": "bachelor's degree",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "00461a758e71f09101cb8e99010f7e79895b299293179a4fc4833b3da76402d7",
+    "sha256": "25987ce44db0be6acb49244188e551d15733456fc259d400432fa45426fdbe6e",
+    "bytes": 13536
+  },
+  "en11-07-05": {
+    "text": "doctorate",
+    "speechText": "doctorate",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "2c9d59a6a9bf8827107fe6b689377b02d3b6826be192f734cf2740d4090fc2fd",
+    "sha256": "77efe2b23b5cb67ef64cc21872ff1220a37b6eb05d50cdcf06974a9e5cb59301",
+    "bytes": 11232
+  },
+  "en11-07-07": {
+    "text": "formal",
+    "speechText": "formal",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "9262b644176bc40e9070a1f600919f72b844393dd74d8873cca2a2bdf389722d",
+    "sha256": "c7b50a16a0ed94e5a7c24991575b6957c621b75384c60440b8865237ee7454fc",
+    "bytes": 11232
+  },
+  "en11-07-08": {
+    "text": "graduation",
+    "speechText": "graduation",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "d9fd011471c36a09ba2ae19db5192a5da91427fc9448d4bf60af5563f0638210",
+    "sha256": "0da03945a89b16c43a27a417236a877294f52cfbfcc4624ebb56939e46f742d4",
+    "bytes": 11952
+  },
+  "en11-07-09": {
+    "text": "higher education",
+    "speechText": "higher education",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "e8dd711bf089b4bb58341ee114b228d13de2707697cac5b9a085cca4fda07d27",
+    "sha256": "93b2bc65030e9f570455f0766228cae9254f43525a296991fa68bd627c8d2396",
+    "bytes": 14112
+  },
+  "en11-07-10": {
+    "text": "institution",
+    "speechText": "institution",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "02ab07c4b56715b83caccedcc7bef68b1128ee80937dcc8395b3a7d1412b4f82",
+    "sha256": "53079433440325ef605e295d253d5342cf6c478e10270b4c70ca1a3147e29af6",
+    "bytes": 12528
+  },
+  "en11-07-11": {
+    "text": "manage",
+    "speechText": "manage",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "88387cd19fd4d87cf0bd6514737a07aaf4ce9f1720932993c4c85f0e41eebfa7",
+    "sha256": "31eeab17472dac7fd9279c87213ab8a30094cc4385d603f3ee274a901aac3df5",
+    "bytes": 11232
+  },
+  "en11-07-12": {
+    "text": "master's degree",
+    "speechText": "master's degree",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "4e01444a6b7f3a0250f9148843b6988e15b10114d799017ed1a303019289e39c",
+    "sha256": "daabf9b2e7da1fc1446828fc83cae259a5f00cad9a3b320fa5e6eb0436c1f17c",
+    "bytes": 13392
+  },
+  "en11-07-14": {
+    "text": "professional",
+    "speechText": "professional",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "b7cbbfc5be2372481a03497130ca96d823cdadf0db363e6fb0031f65409be6fc",
+    "sha256": "79942dd02ba2322bee0a0e6565f998c4773c6d6d6cf4818f75c76c18c5944a1e",
+    "bytes": 11232
+  },
+  "en11-07-15": {
+    "text": "qualification",
+    "speechText": "qualification",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "944b19e3cc48e81c3acf97a14b63cde11cd5dfc7622b5c189cc79408cfab1129",
+    "sha256": "216d5a2769880f648140c97a300eb44713dae972a94355d1327ab95a251a047b",
+    "bytes": 12816
+  },
+  "en11-07-16": {
+    "text": "school-leaver",
+    "speechText": "school-leaver",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "62c5366e37e7c0b1e8b33bddc0ba1fcc8196c51dbf17af577431de0d9deb0da9",
+    "sha256": "1f043f03883c4d78d9bd35826e2a7e9c981fb173c3403cfd6915b021300a1277",
+    "bytes": 11952
+  },
+  "en11-07-18": {
+    "text": "vocational school",
+    "speechText": "vocational school",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "b127dc1445b6ac92893df786f4c7b751ca32ee92f3e7ea5cae3c45961ae2decc",
+    "sha256": "033bfce93c5950db4413a852ec60a4db53856673e6a12971e98484c8f0e31ad9",
+    "bytes": 14256
+  },
+  "en11-08-03": {
+    "text": "combine",
+    "speechText": "combine",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "82b681d6cfe955b116393262e6c1c7187a202697d22da2da7e68d1fc01783687",
+    "sha256": "9b7afce3e59135b83462c5e0b19ffa1ef28eb4e6374ed3dfe9c0e140e0afedb3",
+    "bytes": 11232
+  },
+  "en11-07-17": {
+    "text": "sixth-form college",
+    "speechText": "sixth-form college",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "201e790320538292ca8894075db99877cc83ee0e6877faeae398ed2f8f0bf3c5",
+    "sha256": "3844c68778153ba1d46a13f184d49c5708ab52f8e75439004c6dc6abc47f7278",
+    "bytes": 14400
+  },
+  "en11-08-01": {
+    "text": "achieve",
+    "speechText": "achieve",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "ac40d568cf4c3744260ca91452a3eeab0f3cc5987803c6cb3742c9035b91b1b5",
+    "sha256": "4f4a45efc8554a5916ebd6e7f452afafd306264d0acdf65ab85fbcd1df3c739b",
+    "bytes": 11232
+  },
+  "en11-08-04": {
+    "text": "come up with",
+    "speechText": "come up with",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "36952c636cca5b3a87f2809815a702409e45e12ecf19cad00904ad12a103bbe7",
+    "sha256": "3f1f6be6d0da3a3eed41e3f7760ddd00c3eba388cced5f28092f2054d463a567",
+    "bytes": 11376
+  },
+  "en11-08-07": {
+    "text": "deal with",
+    "speechText": "deal with",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "e62c6d7454666d5ff9715ac4ed9683822002d3b26fd74e1316aad497c4a2017a",
+    "sha256": "2c71678b4adf271ac99ee83862c8e9bdd31a677cd13549155f5fd17e04f0b04b",
+    "bytes": 11232
+  },
+  "en11-08-11": {
+    "text": "independence",
+    "speechText": "independence",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "3506a58e7322d793e69f7e8057105a0d2d728b9a2dae98745d8d39e3b336b562",
+    "sha256": "62a875913ef1e33b9a8dbb22aa8a55e63974c7446eeee5275881cdf4c3e5f1cd",
+    "bytes": 12672
+  },
+  "en11-08-10": {
+    "text": "get into the habit of",
+    "speechText": "get into the habit of",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "1954a402067c08aeb636759e8a459b1e68ed369bc176378d0b31a55037b08bb7",
+    "sha256": "65990721f609c40fe7ae9b76767f4eaf17e0c37381c287ab615747c8a42abc2a",
+    "bytes": 14832
+  },
+  "en11-08-08": {
+    "text": "decision-making skills",
+    "speechText": "decision-making skills",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "6b9de85fd8939e6879b7c7c478acf26da56eafc5583ae9d227314f3cba25cde9",
+    "sha256": "39b686a05580d56f33c8a785acdfcf413d612c67a98d9a0ecb43bd4aa589a7bf",
+    "bytes": 15840
+  },
+  "en11-08-13": {
+    "text": "learner",
+    "speechText": "learner",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "3386538897eaf6b1eb94dca92a81f95b5a285e4e3c7d740f4dca9858223a8329",
+    "sha256": "9d475835960eecb8f4a9bec35de0b24b0a0f28f13fc4d4f88c419b4ec993f78e",
+    "bytes": 11232
+  },
+  "en11-08-14": {
+    "text": "learning goal",
+    "speechText": "learning goal",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "18a9e009b38e899226fa5e9d5cfc287fbfc05ab24737c5332aeda9ac6293065e",
+    "sha256": "b7e6ff0f27ca42b63bb7d006e9adf276b0fb39261e3f35fc5952ed842d79d5cf",
+    "bytes": 12240
+  },
+  "en11-08-16": {
+    "text": "make use of",
+    "speechText": "make use of",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "220c811ffa9eef0ab3e8d042e918313cfcc233d5ec9f75ade84107fb7c53fddd",
+    "sha256": "b59d6666860bfd649fa01d3286ea49e6fb2917881a0a80246c0a79db42e886f2",
+    "bytes": 11664
+  },
+  "en11-08-15": {
+    "text": "life skill",
+    "speechText": "life skill",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "5c216c248f8231fbfe415d92f8893370e736ba5e203d316ac1daa1975452c5dd",
+    "sha256": "7880412553d2cd0eb5d6454dca8ffcab5912fb59b4bd92abdfa592e396aec46d",
+    "bytes": 11808
+  },
+  "en11-08-17": {
+    "text": "manage",
+    "speechText": "manage",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "88387cd19fd4d87cf0bd6514737a07aaf4ce9f1720932993c4c85f0e41eebfa7",
+    "sha256": "cba47a0209278b98e0b4df5854ba207522edf4ff0ef8df0aa9513e6934ad57ea",
+    "bytes": 11232
+  },
+  "en11-08-18": {
+    "text": "measure",
+    "speechText": "measure",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "08f7e58707abafb2d8fb36e53af5258fd7dfd1e562655bbddb6e896df04cdc95",
+    "sha256": "dc9e668731bb6e7bee203795714df04be31fa027b30f59f0f8106656f21d56d7",
+    "bytes": 11232
+  },
+  "en11-08-23": {
+    "text": "rice cooker",
+    "speechText": "rice cooker",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "8c6250db6175e27dd6fae770a5acdeb5e16f60e0c58982faf8dbf54160f7c247",
+    "sha256": "0e6ecd33ac3d776005bafdd27fcca94005f7f571d7bcb021d4b5f33d1a475832",
+    "bytes": 11664
+  },
+  "en11-08-22": {
+    "text": "responsible",
+    "speechText": "responsible",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "eae729c6113f383faa04b2c4d464e88f2d9ef4c992a58daa062465065b46f994",
+    "sha256": "83c8fd05f906e026321448373a57c04cabaa4aba89e147d8f12249e8e57882ac",
+    "bytes": 11808
+  },
+  "en11-08-19": {
+    "text": "money-management skills",
+    "speechText": "money-management skills",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "8596f3e064965321466c3f4de84d1388656a3f0eab88f0c59fc20946d4668ca6",
+    "sha256": "89f0a5086ee46e772836edf689e7e4637cdfd7da9bdee39ebb4c909d0b407763",
+    "bytes": 16128
+  },
+  "en11-08-20": {
+    "text": "remove",
+    "speechText": "remove",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "a952d59f4cd217b1bbacd634ad4f1c968db6db35f35d58f0ffad299f49740dbf",
+    "sha256": "8f7a92b8cfa66a71c96ac4df29c7566091036278e3f2dbe49078fa12f06bf2c4",
+    "bytes": 11232
+  },
+  "en11-08-24": {
+    "text": "self-motivated",
+    "speechText": "self-motivated",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "5db33555cf570a7d9b4a4fae8c34586d2c1785306ca9ae01a9679ce603ac4460",
+    "sha256": "95abdc93a6bcfbdb1122340dd8a2e5b0ce15da9260b9526b590535cf1520e559",
+    "bytes": 14256
+  },
+  "en11-08-25": {
+    "text": "self-study",
+    "speechText": "self-study",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "2fadc31eaf1bb647df3c1b447f3e8e219cd610e3ae0211ae60a6ba0476b3fa09",
+    "sha256": "4f2f1996154668e756ed9a290038ba49dafe5c02b22d06e37afe8f133fdc167f",
+    "bytes": 12240
+  },
+  "en11-08-26": {
+    "text": "time-management skills",
+    "speechText": "time-management skills",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "736f4bbea072bdd6c5801b11eb424631c5c6abee82d73500c64f8c5238eaa100",
+    "sha256": "61f2931706ae962c94ccff8dbec0ca7fe7e8c78691d3f6c9ff6da4b260567bbc",
+    "bytes": 15696
+  },
+  "en11-09-01": {
+    "text": "admit",
+    "speechText": "admit",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "79a5243bacced50326c3803050cc6dcc77ba351fe17793d3408269c631ebe1ce",
+    "sha256": "3ee732418e57c32788247a60110a185910c075883a45e210bd70ffee59324a34",
+    "bytes": 11232
+  },
+  "en11-09-02": {
+    "text": "alcohol",
+    "speechText": "alcohol",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "73d04326b1ac384066368ced22f183520f0b6c85bbe18c779e00648f04c7a648",
+    "sha256": "143891ba73a76f148c89fab81a555420be477f93585d93057c1707f661734d24",
+    "bytes": 11232
+  },
+  "en11-09-05": {
+    "text": "awareness",
+    "speechText": "awareness",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "db1eb0655e5b8d72028492dff416c6e822bcdab94340de5d886e5ca84cf7d5dc",
+    "sha256": "7fb8b5de21f054e0a8b76b833a75270338110404fd56ec93582403712fffe15c",
+    "bytes": 11232
+  },
+  "en11-09-08": {
+    "text": "campaign",
+    "speechText": "campaign",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "8e0ec630d5616a03fb283e1800a33e46b2d1f0af5e7490bcfd1b43304cd5f7cb",
+    "sha256": "ca0a12c4c775ee3338efca2ca53e1f5370df0819f8e7de907ede9c5ab95db3ae",
+    "bytes": 11232
+  },
+  "en11-09-09": {
+    "text": "crime",
+    "speechText": "crime",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "747ec74b4a424b39a7281e94256c62d210348d9ebce8f3724148f0853975f191",
+    "sha256": "0c7c194f3f6da56e0ef1bfa56a49ec9f3b4f2926ff9132707966815ae00cd8a6",
+    "bytes": 11232
+  },
+  "en11-09-11": {
+    "text": "depression",
+    "speechText": "depression",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "f025772854e35d5b875dc78543d4f12bb7b8777e80e4b6bd89ae2559bc888611",
+    "sha256": "693be387650398a2e16d7473e296b04a1ea6eaca35b6c550f7dc8a9d1fd0ef1c",
+    "bytes": 11232
+  },
+  "en11-09-13": {
+    "text": "lie",
+    "speechText": "lie",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "ae07ae58a25ddd05724abb8dd36311b07992642d0a924af115c8ae83aa522885",
+    "sha256": "8f6c94a69896bb736952b7e3c2295355484f18d48bf68ca1911831cfe3f48d19",
+    "bytes": 11232
+  },
+  "en11-09-12": {
+    "text": "hang out",
+    "speechText": "hang out",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "cf0a9e67ee6c7c2b0e4cd331b380c5007c73ef0a0bc1170c15be3c988527f5be",
+    "sha256": "5e693042169a1482670b38ecb0f788ad418a1747df960c5605d122e9d371dfc8",
+    "bytes": 11232
+  },
+  "en11-09-14": {
+    "text": "make fun of",
+    "speechText": "make fun of",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "d16918c3bfd57237bdd0323264a895224dc6025a073a594087b5b61e8ee289c4",
+    "sha256": "4b7c39666da7fa77cb078cfa3bdaea6a719f5e3b662832bbdc28e56f0945a715",
+    "bytes": 12240
+  },
+  "en11-09-15": {
+    "text": "obey",
+    "speechText": "obey",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "f1707f42cc247dee2ad815296cbc896308971b0b23c22648befeb54bb6483299",
+    "sha256": "a83994c75c9bb7f6a1a815b66498a7c9505a8dff1396a5378c337588d42cfedd",
+    "bytes": 11232
+  },
+  "en11-09-16": {
+    "text": "offensive",
+    "speechText": "offensive",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "0117bc02d6eda5c7b73c05fb31d9124582d58eefa4ee733cfdc90b7010d9c47b",
+    "sha256": "d74b92170331f8bb27f7dd8b86fbba391441a6b5ef9196d13a8b95c47c059463",
+    "bytes": 11232
+  },
+  "en11-09-17": {
+    "text": "overpopulation",
+    "speechText": "overpopulation",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "da99dd7937a0218755e9f965be97f82baca76aa497fad18201262a0124e3e390",
+    "sha256": "27082d30360014cabeea5a1301e31b7c06caadeee1f62e837e4a9ec86752df67",
+    "bytes": 13824
+  },
+  "en11-09-18": {
+    "text": "peer pressure",
+    "speechText": "peer pressure",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "09c3e25098963afb26c3052eefb26ea855fe52479a6c08bf80697922fa7fcb69",
+    "sha256": "b9b5f3452e249a9b4b54ca5143e629e7d7b6e41ea0317f8d3f4a1e44131a7fbb",
+    "bytes": 11376
+  },
+  "en11-09-20": {
+    "text": "poverty",
+    "speechText": "poverty",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "fc694563d13978e5d77d22f289f2c65c7fadf13f02c01826dc4f7c52bd307d7c",
+    "sha256": "473dc1c7cb0bf7dca463131253d332bc578aec4013826fecc3d3e70a33f9a227",
+    "bytes": 11232
+  },
+  "en11-09-21": {
+    "text": "self-confidence",
+    "speechText": "self-confidence",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "c841530191b2a4d21e2ba1f7f6bcd6306ee39a2bbdb909e9a62607d7b4083af0",
+    "sha256": "6bd1c2ebf3be355903304388582b635696b4d50c4f1ff0e0aa7990955e1a6fae",
+    "bytes": 14112
+  },
+  "en11-09-22": {
+    "text": "skip",
+    "speechText": "skip",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "c0dde1eaaa7b67209e9da70ba639febe80768b5988ba1add090dfe177a1bbd32",
+    "sha256": "6c90f43b0f80c5ff682332256e2eabedd8d0c859aa068beacc119abc04ff1024",
+    "bytes": 11232
+  },
+  "en11-09-23": {
+    "text": "stand up to",
+    "speechText": "stand up to",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "cbe3d2846e08b1aa3f2e9dffa4c8a8b00b149be08dfee1073508120a9427174b",
+    "sha256": "642fdc0d9782ca49bdf3b3cef1b2654279962b29e8244afb41acbbc2ee767921",
+    "bytes": 12528
+  },
+  "en11-09-24": {
+    "text": "struggle",
+    "speechText": "struggle",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "89443a9f9b4d753775f0e78da4cb0bbe36260fc3202b7c923c05da82d02df1d4",
+    "sha256": "dea3682f929786ce09ac89e3469ad28eedbca2444f18dd32e802d9e41d7828d8",
+    "bytes": 11232
+  },
+  "en11-09-06": {
+    "text": "body shaming",
+    "speechText": "body shaming",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "2e869c17c98272cb140112c0d990f7b694933c17c33c979ec848057610c87c90",
+    "sha256": "092fb058c2befc0cc799630a8d81ee4e28471a58b64755c8b6f1cd0d3dc84afc",
+    "bytes": 12528
+  },
+  "en11-09-04": {
+    "text": "ashamed",
+    "speechText": "ashamed",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "27387772459ecc634c7cf5a0d609a4bdb3a22b181ec55916c2f21698257186d6",
+    "sha256": "a03ef732779130bb68cd85197af7b693bb07da5706c5c6030537b51589a3b253",
+    "bytes": 11232
+  },
+  "en11-09-25": {
+    "text": "the odd one out",
+    "speechText": "the odd one out",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "44432895cef77221be0a8809e6992ba313c4c37b5f4a293126739f82b9dbd89a",
+    "sha256": "c8d27715174dd0af3ba0e97d7e4759aee3e1106b7250f055e862e9f7e7130860",
+    "bytes": 13536
+  },
+  "en11-09-10": {
+    "text": "cyberbullying",
+    "speechText": "cyberbullying",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "669b000e1644f9cb16e163d93f1e4bd769a2c74dac42aab011afa5e9ac4bae80",
+    "sha256": "7c7b846ed5fd1a2b5f3f6532ebf6889672043346c4ccf3f1db594a3b555336ef",
+    "bytes": 12816
+  },
+  "en11-10-02": {
+    "text": "conservation",
+    "speechText": "conservation",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "3b5606f946481abcce6bacc8a974128c70d5402446559f701937c21834acb4dc",
+    "sha256": "33cd70332f971b5ac04d40fe39c505c9e69dad5c0e86812ec6ea808904c8b8ca",
+    "bytes": 12384
+  },
+  "en11-09-27": {
+    "text": "verbal",
+    "speechText": "verbal",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "390f57d48e5254d1055d0919abd54c82d6c1706a5febc1fb20e1fae1b27a68a3",
+    "sha256": "a77a04132e6577ed396d6d8b5c1e352a2f096af831770f7556a770b627a9ed1a",
+    "bytes": 11232
+  },
+  "en11-09-26": {
+    "text": "the poverty line",
+    "speechText": "the poverty line",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "929705678bb3802bb351869d16640d5603f889abe736fd2d16f39fdaf489ec5b",
+    "sha256": "3bb85500ca0ce4c347fd13d468244e5060cfffa567c28c0e06b3316660418412",
+    "bytes": 13104
+  },
+  "en11-10-07": {
+    "text": "endangered",
+    "speechText": "endangered",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "54ae43b7aec1cde09304ba477d6d8c8214c42bce1855b07d8511a8aab57ea2c3",
+    "sha256": "b8b13434d53d62ae0d7a8f19e6c0c4272f62dfcb421e88cc731309317242b9b4",
+    "bytes": 11232
+  },
+  "en11-10-04": {
+    "text": "delta",
+    "speechText": "delta",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "7525fb90cadc971f6917e2814c65fa7b7407e1bc4e30f8023654b051853b6ff6",
+    "sha256": "bab42b71c98d5bba4fcc1182cc368bcffc4498b9b089b93dccfa4dbeb4e47081",
+    "bytes": 11232
+  },
+  "en11-10-13": {
+    "text": "living things",
+    "speechText": "living things",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "eeed03676b0532a6e5603d35f30c68ef361b9f0baeca5ba39bb13c4f6f30d22c",
+    "sha256": "0fa56140dec6f8eb4e9573bf7078821feb34c73e55751428ca3a8f838ed115e8",
+    "bytes": 12384
+  },
+  "en11-10-14": {
+    "text": "mammal",
+    "speechText": "mammal",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "8fc3ac539e43f10fb788a690fd8780a1b026283d0cc8f2b7b11b4d5a15a18eea",
+    "sha256": "acf271d3c4e27261d2b130c66e6fafc21f5d3826f4d5e02857115a0de4bbfbe1",
+    "bytes": 11232
+  },
+  "en11-10-15": {
+    "text": "national park",
+    "speechText": "national park",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "b3a6352e63a009f954d53ffc0b6b19dda14a228e95eb9d9907447c39d6ac4d58",
+    "sha256": "2c9e0da791283b43387c595b2600abd0892a57ec2ce25fdded1e2a7c69910d3f",
+    "bytes": 12816
+  },
+  "en11-10-22": {
+    "text": "wildlife",
+    "speechText": "wildlife",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "9b19e00ccb3d4b5fc755cd3b5cb18f98fa94771187ad07cc89f321c064e8d834",
+    "sha256": "b81b4a452522805c45aaf1fc277077a99dfc3bdbbdc3fc56289a7046ba7e7e2d",
+    "bytes": 11520
+  },
+  "en11-10-21": {
+    "text": "tropical forest",
+    "speechText": "tropical forest",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "baffd5cd447f53bb56da724c68c847d023eaca75de0f6fa2676ffb67138d4c1c",
+    "sha256": "2b7ad21014764319127822854aacd48a7eee9bdeeedf3578b6a2214bebefe9b2",
+    "bytes": 13968
+  },
+  "en11-10-17": {
+    "text": "natural resources",
+    "speechText": "natural resources",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "c4f2eb2402ab6accaa3e3883f96a76159d6c1915342251a0e4b3b2ddce584af5",
+    "sha256": "572007a9b052086dfdd9f012346551c559847738f5db59cf0f1de0fde53575f7",
+    "bytes": 14976
+  },
+  "en11-10-18": {
+    "text": "pangolin",
+    "speechText": "pangolin",
+    "voice": "en-GB-SoniaNeural",
+    "textHash": "6bf0148ddb66f772494da789dd52cc597cbfdbe6259703ff2b501b659a639f2a",
+    "sha256": "be0856424061b9cbf67e63eac4def6fe1c9fd71bd5d5d9f5a344b48480c91050",
+    "bytes": 11232
   }
 }
